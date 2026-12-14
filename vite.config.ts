@@ -30,6 +30,15 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,webp}'],
+        // Soʻz rasmlari (~2500 ta, ~25 MB) oldindan yuklanmaydi: dars ochilganda olinadi va keshda qoladi.
+        globIgnores: ['**/content/*/img/**'],
+        runtimeCaching: [
+          {
+            urlPattern: ({ url }) => /\/content\/[^/]+\/img\//.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'soz-rasmlari', expiration: { maxEntries: 3000 } }
+          }
+        ],
         // Kontent paketlari alohida boʻlaklarda (0.23.0); chegara zaxira uchun 4 MiB qoldirildi.
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024
       }

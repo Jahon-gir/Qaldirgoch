@@ -2509,6 +2509,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-feld.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2579,6 +2584,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-erdbeere.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2615,6 +2625,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-apfel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2651,6 +2666,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-korb.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2687,6 +2707,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-traktor.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2723,6 +2748,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-gewaechshaus.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2759,6 +2789,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-sonnencreme.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2795,6 +2830,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-tier.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2831,6 +2871,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-kuh.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2867,6 +2912,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-schwein.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2903,6 +2953,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-huhn.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2939,6 +2994,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-stall.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2975,6 +3035,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-futter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3079,6 +3144,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-baum.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3115,6 +3185,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-traube.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3219,6 +3294,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-schere.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3255,6 +3335,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-pflanze.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3325,6 +3410,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-reihe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3360,6 +3450,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-anhaenger.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3395,6 +3490,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-pflanzenschutzmittel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3430,6 +3530,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-atemschutzmaske.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3465,6 +3570,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-duenger.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3500,6 +3610,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-scheune.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3535,6 +3650,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-hitze.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3570,6 +3690,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-schatten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3639,6 +3764,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-ernte.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3675,6 +3805,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-spargel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3711,6 +3846,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-gurke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3747,6 +3887,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-tomate.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3817,6 +3962,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-steige.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3853,6 +4003,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-regen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3889,6 +4044,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-pferd.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3925,6 +4085,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-schaf.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3961,6 +4126,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-weide.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3997,6 +4167,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-heu.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4033,6 +4208,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-kalb.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4103,6 +4283,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-mistgabel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4139,6 +4324,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-kirsche.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4175,6 +4365,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-ast.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4211,6 +4406,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-leiter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4247,6 +4447,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-weinberg.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4283,6 +4488,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-biene.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4319,6 +4529,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-rasen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4355,6 +4570,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-handschuh.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4390,6 +4610,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-maehdrescher.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4425,6 +4650,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-schlauch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4460,6 +4690,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-pumpe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4495,6 +4730,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-diesel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4530,6 +4770,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-hut.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4565,6 +4810,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-zecke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4600,6 +4850,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-gewitter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4636,6 +4891,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-kiste.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4672,6 +4932,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-foerderband.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4776,6 +5041,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-druckstelle.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4812,6 +5082,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-schale.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4848,6 +5123,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-kilo.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4952,6 +5232,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-packhalle.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4988,6 +5273,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-salat.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5024,6 +5314,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-kartoffel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5060,6 +5355,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-zwiebel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5096,6 +5396,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-moehre.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5132,6 +5437,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-kuehlraum.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5168,6 +5478,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-wetter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5204,6 +5519,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-sonne.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5240,6 +5560,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-wind.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5276,6 +5601,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-frost.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5312,6 +5642,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-hagel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5484,6 +5819,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-fruehling.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5520,6 +5860,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-sommer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5556,6 +5901,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-herbst.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5592,6 +5942,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-winter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5628,6 +5983,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-regenjacke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5690,6 +6050,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-tierarzt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5854,6 +6219,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-geburt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5924,6 +6294,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-ferkel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5960,6 +6335,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-traenke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5996,6 +6376,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-ohrmarke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6032,6 +6417,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-bulle.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6102,6 +6492,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-desinfektionswanne.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6138,6 +6533,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-medikament.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6174,6 +6574,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-ei.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6209,6 +6614,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-saisonarbeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6244,6 +6654,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-saisonkraft.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6279,6 +6694,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-unterkunft.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6314,6 +6734,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-stundenlohn.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6349,6 +6774,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-vorarbeiter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6384,6 +6814,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-gruppe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6419,6 +6854,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-akkordlohn.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6454,6 +6894,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-arbeitskleidung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6489,6 +6934,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-trinkpause.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6524,6 +6974,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-trinkwasser.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6650,6 +7105,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-arbeitstag.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6685,6 +7145,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-ansprechpartner.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6720,6 +7185,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-paprika.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6755,6 +7225,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-beet.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6790,6 +7265,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-topf.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6826,6 +7306,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-erde.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6861,6 +7346,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-lueftung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6896,6 +7386,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-luftfeuchtigkeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7031,6 +7526,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-schnur.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7066,6 +7566,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-bluete.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7102,6 +7607,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-schaedling.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7137,6 +7647,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-temperatur.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7205,6 +7720,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-gaertnerei.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7241,6 +7761,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-milch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7276,6 +7801,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-melkstand.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7311,6 +7841,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-melkmaschine.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7346,6 +7881,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-euter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7381,6 +7921,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-zitze.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7416,6 +7961,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-milchtank.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7518,6 +8068,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-herde.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7553,6 +8108,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-faerse.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7588,6 +8148,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-kraftfutter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7623,6 +8188,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-einstreu.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7691,6 +8261,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-euterentzuendung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7726,6 +8301,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-milchprobe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7861,6 +8441,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-saatgut.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7897,6 +8482,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-setzling.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7933,6 +8523,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-loch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7969,6 +8564,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-abstand.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8039,6 +8639,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-spaten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8075,6 +8680,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-hacke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8111,6 +8721,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-unkraut.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8180,6 +8795,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-saemaschine.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8215,6 +8835,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-pflug.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8285,6 +8910,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-bewaesserung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8321,6 +8951,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-regner.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8357,6 +8992,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-troepfchenbewaesserung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8393,6 +9033,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-wasserhahn.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8429,6 +9074,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-ventil.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8567,6 +9217,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-druck.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8602,6 +9257,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-brunnen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8638,6 +9298,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-leitung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8673,6 +9338,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-graben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8743,6 +9413,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-duerre.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8813,6 +9488,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-zucchini.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8849,6 +9529,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-eimer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8885,6 +9570,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-kuerbis.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8955,6 +9645,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-ruecken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8991,6 +9686,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-ziege.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9027,6 +9727,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-hahn.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9063,6 +9768,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-stroh.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9099,6 +9809,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-schubkarre.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9135,6 +9850,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-gatter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9171,6 +9891,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-birne.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9207,6 +9932,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-stamm.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9277,6 +10007,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-zweig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9313,6 +10048,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-pflaume.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9348,6 +10088,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-gehoerschutz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9383,6 +10128,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-motorsaege.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9418,6 +10168,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-zapfwelle.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9486,6 +10241,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-reifen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9522,6 +10282,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-waage.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9558,6 +10323,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-gewicht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9628,6 +10398,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-groesse.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9664,6 +10439,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-palette.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9700,6 +10480,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-schnee.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9736,6 +10521,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-wolke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9806,6 +10596,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-wetterbericht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9842,6 +10637,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-blitz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9878,6 +10678,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-durchfall.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9914,6 +10719,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-spritze.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9950,6 +10760,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-wunde.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9986,6 +10801,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-klaue.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10055,6 +10875,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-erntehelfer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10090,6 +10915,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-arbeitserlaubnis.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10125,6 +10955,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-fahrdienst.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10160,6 +10995,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-gemeinschaftskueche.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10195,6 +11035,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-toilette.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10230,6 +11075,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-rose.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10298,6 +11148,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-folie.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10333,6 +11188,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-nuetzling.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10402,6 +11262,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-milchmenge.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10472,6 +11337,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-futtertisch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10508,6 +11378,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-gummistiefel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10544,6 +11419,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-antibiotikum.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10579,6 +11459,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-samen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10614,6 +11499,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-giesskanne.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10649,6 +11539,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-rechen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10684,6 +11579,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-wurzel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10753,6 +11653,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-wasserzaehler.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10789,6 +11694,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-duese.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10825,6 +11735,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-filter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10861,6 +11776,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-wassermenge.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10931,6 +11851,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-arbeitsschutzunterweisung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10967,6 +11892,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-schutzausruestung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11003,6 +11933,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-sonnenschutz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11039,6 +11974,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-hitzepause.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11075,6 +12015,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-sonnenstich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11111,6 +12056,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-wartezeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11215,6 +12165,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-einarbeitung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11251,6 +12206,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-arbeitsablauf.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11287,6 +12247,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-erntesaison.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11323,6 +12288,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-erntemenge.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11359,6 +12329,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-tagesleistung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11395,6 +12370,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-erntekiste.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11431,6 +12411,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-qualitaetsklasse.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11467,6 +12452,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-nachkontrolle.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11503,6 +12493,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-stundennachweis.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11641,6 +12636,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-bestandsbuch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11677,6 +12677,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-behandlungsplan.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11713,6 +12718,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-absetzfrist.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11749,6 +12759,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-koerpertemperatur.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11819,6 +12834,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-lahmheit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11855,6 +12875,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-appetitlosigkeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11891,6 +12916,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-brunst.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11927,6 +12957,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-isolierbox.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11963,6 +12998,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-tierseuche.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11999,6 +13039,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-hygieneschleuse.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12035,6 +13080,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-kadaver.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12071,6 +13121,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-tierkennzeichnung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12175,6 +13230,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-meldepflicht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12313,6 +13373,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-gesundheitszustand.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     }
   ]
