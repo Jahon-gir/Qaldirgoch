@@ -5,7 +5,8 @@ import { KO_COURSE } from '../../lang/ko'
 import { resultIdsOf } from '../../lang/registry'
 import { slugErrors } from '../../lang/words'
 import type { Exercise, L3 } from '../german/types'
-import { KO_LESSONS, KO_MODULES, koExercisesOf } from '.'
+// Bu fayl qoʻlda yozilgan asosiy darslarni (Hangul) tekshiradi; kasbiy paketlar — packs.test.ts
+import { KO_BASE_LESSONS as KO_LESSONS, KO_BASE_MODULES as KO_MODULES, koExercisesOf } from '.'
 
 const LANGS = ['uz', 'uz-Cyrl', 'ru'] as const
 const all = KO_LESSONS.flatMap((l) => koExercisesOf(l.id))
@@ -53,11 +54,11 @@ function l3Texts(e: Exercise): L3[] {
 const jamoOf = (s: string) => [...s].flatMap((c) => decompose(c) ?? [c])
 
 describe('koreys kontenti: tuzilma', () => {
-  it('darajalar: Hangul, TOPIK 1 (ochiq), TOPIK 2 (qulf)', () => {
+  it('darajalar: Hangul, TOPIK 1, TOPIK 2 (ikkalasi ochiq — kasbiy paketlar)', () => {
     expect(KO_COURSE.levels.map((l) => [l.id, l.locked, l.label?.uz])).toEqual([
       ['ko-H', false, 'Hangul'],
       ['ko-T1', false, 'TOPIK 1'],
-      ['ko-T2', true, 'TOPIK 2']
+      ['ko-T2', false, 'TOPIK 2']
     ])
   })
   it('modullar: ko-h-m1 va ko-h-m2 (6 darsdan), ko-t1-m1..m8 darssiz', () => {
@@ -96,7 +97,7 @@ describe('koreys kontenti: tuzilma', () => {
   it('har soʻzda slug (Revised Romanization, kichik lotin), id takrorlanmaydi', () => {
     expect(slugErrors(KO_COURSE)).toEqual([])
     for (const e of all) if (e.type === 'word') expect(e.slug, e.term).toMatch(/^[a-z]+$/)
-    expect(KO_COURSE.vocab.map((w) => w.id)).toEqual([
+    expect(KO_COURSE.vocab.filter((w) => w.id.startsWith('ko-h-')).map((w) => w.id)).toEqual([
       'ko-h-m1-ai', 'ko-h-m1-oi',
       'ko-h-m1-na', 'ko-h-m1-nara', 'ko-h-m1-eomeoni', 'ko-h-m1-abeoji', 'ko-h-m1-gogi', 'ko-h-m1-bada', 'ko-h-m1-moja', 'ko-h-m1-jido',
       'ko-h-m1-hana', 'ko-h-m1-dubu', 'ko-h-m1-radio', 'ko-h-m1-saja',

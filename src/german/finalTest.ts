@@ -20,9 +20,10 @@ export type Scope = string // modul id (masalan "a1-m1") yoki "level-A1" (boshqa
 export type Question = { kind: 'word'; method: ExerciseKind; wordId: string } | { kind: 'gap'; mode: 'choice' | 'write'; gapId: string }
 
 export const LEVEL_PREFIX = 'level-'
-/** Soha yakuniy testi: "field-<yoʻnalish>" (masalan "field-care"); natija "test:field-care". */
+/** Soha yakuniy testi: "field-<yoʻnalish>" (masalan "field-care"); natija "test:field-care". Boshqa kurs — prefiks bilan: "ko-field-care". */
 export const FIELD_PREFIX = 'field-'
-export const fieldScope = (d: Direction) => `${FIELD_PREFIX}${d}`
+const fieldPrefixOf = (courseId: CourseId) => `${courseId === 'de' ? '' : `${courseId}-`}${FIELD_PREFIX}`
+export const fieldScope = (d: Direction, courseId: CourseId = 'de') => `${fieldPrefixOf(courseId)}${d}`
 /** lv — daraja id'si (nemischa "A1"; boshqa kurslar "ko-T1"). */
 export const levelScope = (lv: string) => `${LEVEL_PREFIX}${lv}`
 export const testId = (scope: Scope) => testResultId(scope)
@@ -75,8 +76,9 @@ export type ScopeInfo = {
 
 /** Doiradagi modullar: modul — oʻzi; daraja — shu darajadagi koʻrinadigan modullar (soni kontentdan). */
 export function scopeInfo(scope: Scope, direction: Direction, course: Course = DE_COURSE): ScopeInfo | null {
-  if (scope.startsWith(FIELD_PREFIX)) {
-    const field = scope.slice(FIELD_PREFIX.length) as Direction
+  const fp = fieldPrefixOf(course.id)
+  if (scope.startsWith(fp)) {
+    const field = scope.slice(fp.length) as Direction
     if (field === 'general' || !course.directions?.includes(field)) return null
     const mods = visibleModules(field, course.modules).filter((m) => m.direction === field)
     if (!mods.length) return null

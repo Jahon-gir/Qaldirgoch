@@ -142,14 +142,13 @@ describe('nemischa marshrutlar oʻzgarmagan', () => {
 })
 
 describe('koreys kurs ekrani /til/ko', () => {
-  it('bayroq va nom, ogohlantirish, darajalar, yoʻnalish yoʻq, 1-modul ochiq, qolganlari "Tez orada"', () => {
+  it('bayroq va nom, ogohlantirish, darajalar (TOPIK 1–2 — kasbiy vaziyatlar), 1-modul ochiq, TOPIK 1 rejasi "Tez orada"', () => {
     seed()
     renderApp(['/til', '/til/ko'])
     expect(screen.getByRole('heading', { name: 'Koreys tili' })).toBeTruthy()
     expect(screen.getByText('Ilova til kursini toʻldiradi, almashtirmaydi. Darslar tekshiruvda.')).toBeTruthy()
-    expect(screen.queryByText(/Yoʻnalish:/)).toBeNull()
     const levels = within(screen.getByRole('group', { name: 'Darajalar' })).getAllByRole('button')
-    expect(levels.map((b) => b.textContent)).toEqual(['Hangul0/12', 'TOPIK 10/0', 'TOPIK 2keyin'])
+    expect(levels.map((b) => b.textContent)).toEqual(['Hangul0/12', 'TOPIK 10/36', 'TOPIK 20/90'])
     expect(screen.getByRole('link', { name: /Harflar/ }).getAttribute('href')).toBe('/til/ko/modul/ko-h-m1')
     expect(screen.getByText('Oʻqish qoidalari')).toBeTruthy()
     expect(screen.getByRole('link', { name: 'Davom etish' }).getAttribute('href')).toBe('/til/ko/dars/ko-h-m1-l1')

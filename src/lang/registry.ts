@@ -11,11 +11,13 @@ export const courseOf = (id: CourseId): Course => COURSES.find((c) => c.id === i
 
 export { courseIdOfLesson, courseIdOfWord, testResultId } from './courseIds'
 
-type ResultSource = Pick<Course, 'lessons' | 'modules' | 'levels'> & Partial<Pick<Course, 'directions'>>
+type ResultSource = Pick<Course, 'lessons' | 'modules' | 'levels'> & Partial<Pick<Course, 'directions' | 'id'>>
 
 /** Kursning saqlanadigan natija id'lari: darslar + modul testlari + daraja testlari + soha testlari ("test:field-care"). */
 export function resultIdsOf(c: ResultSource): string[] {
-  const fields = (c.directions ?? []).filter((d) => d !== 'general').map((d) => testResultId(`field-${d}`))
+  // Soha testi: nemischa "test:field-care", boshqa kurs "test:ko-field-care" (finalTest.fieldScope bilan bir xil)
+  const pre = !c.id || c.id === 'de' ? '' : `${c.id}-`
+  const fields = (c.directions ?? []).filter((d) => d !== 'general').map((d) => testResultId(`${pre}field-${d}`))
   return [...c.lessons.map((l) => l.id), ...c.modules.map((m) => testResultId(m.id)), ...c.levels.map((lv) => testResultId(`level-${lv.id}`)), ...fields]
 }
 export const wordIdsOf = (c: Pick<Course, 'vocab'>): string[] => c.vocab.map((w) => w.id)
