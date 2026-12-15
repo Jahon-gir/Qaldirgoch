@@ -2886,6 +2886,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-strom.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2946,6 +2951,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-kabel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2981,6 +2991,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-steckdose.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3016,6 +3031,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-schalter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3051,6 +3071,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-lampe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3119,6 +3144,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-handschuh.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3154,6 +3184,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-baustelle.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3189,6 +3224,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-zement.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3224,6 +3264,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-ziegel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3259,6 +3304,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-schubkarre.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3294,6 +3344,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-schaufel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3329,6 +3384,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-geruest.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3364,6 +3424,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-kran.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3432,6 +3497,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-rohr.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3467,6 +3537,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-heizung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3502,6 +3577,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-wasserhahn.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3537,6 +3617,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-waschbecken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3572,6 +3657,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-dichtung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3607,6 +3697,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-schraubenschluessel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3701,6 +3796,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-farbe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3737,6 +3837,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-pinsel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3773,6 +3878,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-farbrolle.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3809,6 +3919,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-wand.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3845,6 +3960,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-decke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3881,6 +4001,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-fliese.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3917,6 +4042,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-kleber.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3988,6 +4118,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-meter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4025,6 +4160,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-zentimeter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4167,6 +4307,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-wasserwaage.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4204,6 +4349,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-brett.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4241,6 +4391,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-holz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4404,6 +4559,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/asboblar-meissel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4439,6 +4599,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-leitung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4474,6 +4639,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-sicherung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4509,6 +4679,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-spannung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4544,6 +4719,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-stecker.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4579,6 +4759,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-beton.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4614,6 +4799,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-sand.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4649,6 +4839,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-mauer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4717,6 +4912,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-dusche.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4752,6 +4952,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-ventil.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4787,6 +4992,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-abfluss.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4856,6 +5066,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-tapete.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4892,6 +5107,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-spachtel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4928,6 +5148,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-fuge.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4964,6 +5189,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-klebeband.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5001,6 +5231,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-laenge.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5143,6 +5378,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/asboblar-hobel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5180,6 +5420,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/asboblar-taschenlampe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5215,6 +5460,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-kurzschluss.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5250,6 +5500,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-sicherungskasten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5318,6 +5573,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-bagger.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5353,6 +5613,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-fundament.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5388,6 +5653,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-maurerkelle.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5423,6 +5693,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-badewanne.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5458,6 +5733,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-heizkoerper.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5493,6 +5773,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-druck.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5529,6 +5814,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-grundierung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5565,6 +5855,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-abdeckfolie.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5601,6 +5896,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-fliesenschneider.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5638,6 +5938,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-hoehe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5675,6 +5980,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-breite.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5712,6 +6022,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-ecke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5748,6 +6063,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-tischler.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5784,6 +6104,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-werkbank.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5820,6 +6145,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-kreissaege.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5856,6 +6186,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-schutzbrille.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5892,6 +6227,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-gehoerschutz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5928,6 +6268,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-schleifpapier.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5998,6 +6343,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-leim.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6034,6 +6384,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-schraubzwinge.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6070,6 +6425,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-splitter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6140,6 +6500,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-loch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6176,6 +6541,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-fenster.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6212,6 +6582,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-schrank.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6248,6 +6623,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-spanplatte.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6283,6 +6663,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-heizkessel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6318,6 +6703,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-waermepumpe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6353,6 +6743,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-klimaanlage.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6388,6 +6783,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-thermostat.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6423,6 +6823,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-gas.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6483,6 +6888,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-schornstein.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6518,6 +6928,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-wartung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6553,6 +6968,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-filter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6588,6 +7008,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-fussbodenheizung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6689,6 +7114,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-ersatzteil.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6757,6 +7187,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-kunde.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6792,6 +7227,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-dach.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6827,6 +7267,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-dachdecker.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6862,6 +7307,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-dachziegel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6897,6 +7347,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-dachrinne.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6932,6 +7387,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-dachlatte.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6967,6 +7427,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-dachfenster.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7002,6 +7467,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-flachdach.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7037,6 +7507,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-daemmung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7105,6 +7580,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-absturzsicherung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7140,6 +7620,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-auffanggurt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7175,6 +7660,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-seil.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7243,6 +7733,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-sturm.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7313,6 +7808,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-kundin.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7350,6 +7850,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-hausbesitzer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7387,6 +7892,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-klingel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7494,6 +8004,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-schuhueberzieher.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7531,6 +8046,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-teppich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7568,6 +8088,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-keller.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7604,6 +8129,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-zaehler.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7640,6 +8170,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-badezimmer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7677,6 +8212,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-laerm.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7784,6 +8324,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-stundenzettel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7856,6 +8401,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-bauplan.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7893,6 +8443,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-grundriss.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7930,6 +8485,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-skizze.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7967,6 +8527,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-massstab.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8004,6 +8569,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-bleistift.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8110,6 +8680,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-quadratmeter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8146,6 +8721,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-flaeche.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8183,6 +8763,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-tiefe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8220,6 +8805,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-abstand.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8256,6 +8846,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-durchmesser.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8293,6 +8888,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-zollstock.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8330,6 +8930,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-stockwerk.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8367,6 +8972,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-erdgeschoss.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8435,6 +9045,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-draht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8470,6 +9085,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-ader.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8505,6 +9125,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-klemme.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8540,6 +9165,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-abisolierzange.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8575,6 +9205,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-abzweigdose.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8610,6 +9245,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-leerrohr.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8645,6 +9285,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-messgeraet.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8680,6 +9325,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-spannungspruefer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8715,6 +9365,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-erdung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8750,6 +9405,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-schutzleiter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8785,6 +9445,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-fi-schalter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8853,6 +9518,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-warnschild.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8923,6 +9593,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/asboblar-bohrer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8960,6 +9635,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/asboblar-feile.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8997,6 +9677,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/asboblar-cuttermesser.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9034,6 +9719,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/asboblar-akku.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9137,6 +9827,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-verlaengerungskabel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9172,6 +9867,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-stromschlag.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9207,6 +9907,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-gluehbirne.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9275,6 +9980,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-moertel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9310,6 +10020,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-eimer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9345,6 +10060,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-absperrung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9413,6 +10133,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-bauleiter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9448,6 +10173,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-toilette.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9549,6 +10279,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-wasserschaden.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9584,6 +10319,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-rohrzange.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9654,6 +10394,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-anstrich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9690,6 +10435,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-silikon.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9760,6 +10510,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-fleck.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9797,6 +10552,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-millimeter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9973,6 +10733,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-tuer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10009,6 +10774,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-schublade.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10045,6 +10815,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-saegeblatt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10081,6 +10856,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-scharnier.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10117,6 +10897,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-staub.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10152,6 +10937,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-temperatur.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10253,6 +11043,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-abgas.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10288,6 +11083,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-stoerung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10323,6 +11123,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-schnee.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10358,6 +11163,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-regen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10393,6 +11203,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-blech.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10428,6 +11243,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-kante.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10533,6 +11353,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-schluessel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10605,6 +11430,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-kostenvoranschlag.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10677,6 +11507,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-kubikmeter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10714,6 +11549,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-obergeschoss.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10751,6 +11591,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-zeichnung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10788,6 +11633,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-winkel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10825,6 +11675,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-treppe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10893,6 +11748,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-schlitz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10928,6 +11788,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-zaehlerschrank.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10996,6 +11861,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-isolierung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11033,6 +11903,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-bautagebuch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11070,6 +11945,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-aufmass.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11107,6 +11987,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-regiebericht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11144,6 +12029,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-maengelanzeige.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11181,6 +12071,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-abnahme.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11218,6 +12113,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-nachtrag.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11255,6 +12155,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-stundennachweis.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11292,6 +12197,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-bauabschnitt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11329,6 +12239,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-baufortschritt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11366,6 +12281,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-verzoegerung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11403,6 +12323,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-materialverbrauch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11440,6 +12365,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-witterung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11477,6 +12407,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-gewerk.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11514,6 +12449,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-polier.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11621,6 +12561,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-nacharbeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11693,6 +12638,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-gefahrenstelle.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11765,6 +12715,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-kundengespraech.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11802,6 +12757,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-angebot.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11839,6 +12799,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-rechnung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11876,6 +12841,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-gewaehrleistung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11913,6 +12883,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-mangel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11950,6 +12925,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-abnahmeprotokoll.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11987,6 +12967,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-bedienungsanleitung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12024,6 +13009,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-wartungsvertrag.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12061,6 +13051,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-inbetriebnahme.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12168,6 +13163,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-sicherheitshinweis.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12205,6 +13205,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-garantie.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12242,6 +13247,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-hersteller.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12279,6 +13289,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-restarbeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12386,6 +13401,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-rueckfrage.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {

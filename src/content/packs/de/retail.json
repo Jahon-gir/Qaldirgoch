@@ -2508,6 +2508,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kasse.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2543,6 +2548,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-preis.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2603,6 +2613,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kassenbon.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2671,6 +2686,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-wechselgeld.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2706,6 +2726,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-tuete.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2741,6 +2766,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-angebot.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2809,6 +2839,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-haltbarkeitsdatum.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2844,6 +2879,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-preisschild.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2879,6 +2919,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-abteilung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2914,6 +2959,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-packung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2949,6 +2999,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-einkaufswagen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2984,6 +3039,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-kundin.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3127,6 +3187,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-groesse.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3162,6 +3227,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-umkleidekabine.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3197,6 +3267,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-umtausch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3232,6 +3307,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-reklamation.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3267,6 +3347,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-karte.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3302,6 +3387,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-anlieferung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3370,6 +3460,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-menge.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3438,6 +3533,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-kuehlregal.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3473,6 +3573,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-tiefkuehlware.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3508,6 +3613,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-rollcontainer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3543,6 +3653,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-ordnung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3578,6 +3693,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-rabatt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3613,6 +3733,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kassiererin.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3648,6 +3773,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-schlange.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3683,6 +3813,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-ausweis.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3718,6 +3853,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-pfand.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3786,6 +3926,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-quittung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3821,6 +3966,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-obst.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3856,6 +4006,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-gemuese.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3891,6 +4046,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-getraenk.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3926,6 +4086,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-dose.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3961,6 +4126,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-regal.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3996,6 +4166,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-ware.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4114,6 +4289,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-farbe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4281,6 +4461,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-kuehlkette.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4316,6 +4501,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-lieferant.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4384,6 +4574,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-lager.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4419,6 +4614,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-karton.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4454,6 +4654,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-cuttermesser.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4489,6 +4694,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-liste.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4525,6 +4735,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-kleid.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4561,6 +4776,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-rock.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4597,6 +4817,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-t-shirt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4633,6 +4858,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-hose.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4669,6 +4899,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-jeans.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4705,6 +4940,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-mantel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4741,6 +4981,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-kleiderbuegel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4905,6 +5150,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-sicherungsetikett.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4941,6 +5191,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-spiegel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5037,6 +5292,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-backware.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5073,6 +5333,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-fleischtheke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5109,6 +5374,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-milchprodukt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5145,6 +5415,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-kaese.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5181,6 +5456,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-brot.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5217,6 +5497,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-reis.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5253,6 +5538,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-nudel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5289,6 +5579,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-konserve.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5325,6 +5620,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-suessigkeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5361,6 +5661,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-drogerie.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5397,6 +5702,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-tiefkuehltruhe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5433,6 +5743,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-getraenkekiste.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5529,6 +5844,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-mehl.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5564,6 +5884,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-kartenzahlung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5599,6 +5924,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-geheimzahl.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5667,6 +5997,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-geldschein.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5702,6 +6037,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-muenze.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5737,6 +6077,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-gutschein.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5772,6 +6117,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-summe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5840,6 +6190,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-kassenabschluss.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5908,6 +6263,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-falschgeld.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6018,6 +6378,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-kassenschublade.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6053,6 +6418,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-diebstahl.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6088,6 +6458,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-ladendetektiv.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6123,6 +6498,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-kamera.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6158,6 +6538,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-alarm.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6259,6 +6644,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-tasche.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6294,6 +6684,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-marktleiter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6329,6 +6724,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-polizei.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6414,6 +6814,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-ueberfall.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6449,6 +6854,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-scherbe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6484,6 +6894,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-erste-hilfe-kasten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6519,6 +6934,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-notausgang.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6554,6 +6974,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-broetchen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6589,6 +7014,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-vollkornbrot.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6624,6 +7054,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-brezel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6659,6 +7094,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-kuchen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6694,6 +7134,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-croissant.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6729,6 +7174,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-theke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6764,6 +7214,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-zange.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6898,6 +7353,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-brotschneidemaschine.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6933,6 +7393,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-stueck.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7068,6 +7533,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-inventur.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7138,6 +7608,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-bestand.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7174,6 +7649,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-scanner.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7210,6 +7690,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-zaehlliste.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7246,6 +7731,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-barcode.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7282,6 +7772,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-artikelnummer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7352,6 +7847,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-differenz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7422,6 +7922,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-schwund.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7492,6 +7997,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-trittleiter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7528,6 +8038,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-stueckzahl.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7598,6 +8113,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-beschwerde.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7634,6 +8154,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-garantie.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7704,6 +8229,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-kaufbeleg.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7740,6 +8270,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-rueckgabe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7810,6 +8345,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-originalverpackung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7880,6 +8420,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-frist.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7950,6 +8495,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-gutschrift.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8088,6 +8638,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-kundenservice.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8124,6 +8679,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-oeffnungszeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8228,6 +8788,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-schluessel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8264,6 +8829,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-alarmanlage.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8300,6 +8870,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-licht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8404,6 +8979,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-ladenschluss.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8440,6 +9020,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-rundgang.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8476,6 +9061,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-eingangstuer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8512,6 +9102,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-tresor.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8582,6 +9177,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-fluchtweg.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8618,6 +9218,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-rollgitter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8653,6 +9258,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kleingeld.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8688,6 +9298,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kassenband.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8723,6 +9338,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-warentrenner.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8890,6 +9510,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-flasche.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9090,6 +9715,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-empfehlung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9125,6 +9755,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-kunde.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9160,6 +9795,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-lieferschein.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9195,6 +9835,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-palette.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9230,6 +9875,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-hubwagen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9298,6 +9948,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-kuehlraum.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9334,6 +9989,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-jacke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9370,6 +10030,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-pullover.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9440,6 +10105,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-socke.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9510,6 +10180,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-ei.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9546,6 +10221,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-wurst.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9582,6 +10262,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-tiernahrung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9618,6 +10303,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-gang.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9654,6 +10344,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-gewuerz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9689,6 +10384,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-ec-karte.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9724,6 +10424,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-rechnung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9759,6 +10464,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-betrag.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9827,6 +10537,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-kreditkarte.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9862,6 +10577,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-ladendieb.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9930,6 +10650,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-sicherheitsdienst.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9998,6 +10723,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-pfuetze.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10033,6 +10763,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-baguette.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10101,6 +10836,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-backofen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10136,6 +10876,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-koernerbroetchen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10239,6 +10984,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-mindestmenge.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10309,6 +11059,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-ergebnis.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10345,6 +11100,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-lagerfach.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10381,6 +11141,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-mangel.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10451,6 +11216,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-erstattung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10589,6 +11359,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-hintertuer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10625,6 +11400,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-code.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10695,6 +11475,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-fenster.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10731,6 +11516,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-beratung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10767,6 +11557,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-beratungsgespraech.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10803,6 +11598,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-sortiment.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10839,6 +11639,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-alternative.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10909,6 +11714,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-qualitaet.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10945,6 +11755,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-lieferzeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11015,6 +11830,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-bestellung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11051,6 +11871,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-abholung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11087,6 +11912,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-kundenwunsch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11123,6 +11953,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-filialleiter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11261,6 +12096,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-gebrauchsanweisung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11297,6 +12137,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-unterschied.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11401,6 +12246,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-jugendschutz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11437,6 +12287,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-kulanz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11473,6 +12328,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-reparaturauftrag.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11509,6 +12369,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-seriennummer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11613,6 +12478,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-fehlerbeschreibung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11649,6 +12519,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-einsendung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11685,6 +12560,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-hersteller.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11721,6 +12601,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-bearbeitungszeit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11859,6 +12744,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-gewaehrleistungsanspruch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11895,6 +12785,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-kostenvoranschlag.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11931,6 +12826,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-gebrauchsspur.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11967,6 +12867,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-kundenzufriedenheit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
