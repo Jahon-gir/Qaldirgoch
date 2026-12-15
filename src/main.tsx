@@ -13,6 +13,9 @@ import { InstallProvider } from './pwa/InstallProvider'
 import App from './App'
 import { PhoneRoot } from './phone/PhoneRoot'
 
+// 0.32.0 dagi eski (kesilishi notoʻgʻri) soʻz rasmlari keshi oʻchiriladi
+if (typeof caches !== 'undefined') void caches.delete('soz-rasmlari').catch(() => {})
+
 // Rus/kirill tanlangan boʻlsa — avval oʻsha lugʻat (kichik boʻlak), keyin chizish
 void preloadSavedLang().then(() =>
   createRoot(document.getElementById('root')!).render(

@@ -120,6 +120,17 @@ function LessonRunner({ lesson }: { lesson: Lesson }) {
   const [summary, setSummary] = useState<ReturnType<typeof summarize> | null>(null)
   const [confirmExit, setConfirmExit] = useState(false)
 
+  // Dars ochilishi bilan uning soʻz rasmlari oldindan yuklanadi — kartaga kelganda kutib qolmaslik uchun
+  useEffect(() => {
+    for (const e of exercises) {
+      if (e.type === 'word' && e.image) {
+        const img = new Image()
+        img.decoding = 'async'
+        img.src = e.image.src
+      }
+    }
+  }, [lesson.id])
+
   // Yangi qadam yuqoridan ochilsin (effekt hech narsa qaytarmaydi)
   useEffect(() => {
     window.scrollTo(0, 0)

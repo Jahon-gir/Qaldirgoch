@@ -30,7 +30,7 @@ export function WordStep({ ex, speech, onDone }: { ex: WordExercise; speech: Spe
     <div className="flex flex-1 flex-col gap-4">
       <div className="flex flex-col items-center gap-3 pt-2 text-center">
         {ex.image && !imgFailed ? (
-          <img src={ex.image.src} alt="" width={160} height={160} loading="lazy" decoding="async" onError={() => setImgFailed(true)} className="h-40 w-40 rounded-card bg-surface object-contain" />
+          <img src={ex.image.src} alt="" width={160} height={160} decoding="async" onError={() => setImgFailed(true)} className="h-40 w-40 rounded-card bg-surface object-contain" />
         ) : (
           <span className={`flex h-24 w-24 items-center justify-center rounded-full ${ex.safety ? 'bg-danger-soft text-danger-text' : 'bg-accent-soft text-accent-strong'}`}>{Icon && <Icon size={48} aria-hidden />}</span>
         )}
