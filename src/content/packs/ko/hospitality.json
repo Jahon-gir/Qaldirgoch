@@ -1,0 +1,7985 @@
+{
+  "schema": 1,
+  "course": "ko",
+  "field": "hospitality",
+  "title": {
+    "uz": "Mehmonxona va oshxona",
+    "uz-Cyrl": "Меҳмонхона ва ошхона",
+    "ru": "Гостиницы и кухня"
+  },
+  "order": 4,
+  "situations": [
+    {
+      "id": "oshxona",
+      "title": {
+        "uz": "Oshxonada",
+        "uz-Cyrl": "Ошхонада",
+        "ru": "На кухне"
+      },
+      "order": 1,
+      "level": "ko-T1"
+    },
+    {
+      "id": "xizmat",
+      "title": {
+        "uz": "Mehmonlarga xizmat",
+        "uz-Cyrl": "Меҳмонларга хизмат",
+        "ru": "Обслуживание гостей"
+      },
+      "order": 2,
+      "level": "ko-T1"
+    },
+    {
+      "id": "gigiyena",
+      "title": {
+        "uz": "Gigiyena va tozalik",
+        "uz-Cyrl": "Гигиена ва тозалик",
+        "ru": "Гигиена и чистота"
+      },
+      "order": 3,
+      "level": "ko-T1"
+    },
+    {
+      "id": "mehmonxona",
+      "title": {
+        "uz": "Mehmonxonada",
+        "uz-Cyrl": "Меҳмонхонада",
+        "ru": "В гостинице"
+      },
+      "order": 4,
+      "level": "ko-T1"
+    },
+    {
+      "id": "masalliq",
+      "title": {
+        "uz": "Masalliqlar",
+        "uz-Cyrl": "Масаллиқлар",
+        "ru": "Продукты"
+      },
+      "order": 5,
+      "level": "ko-T1"
+    },
+    {
+      "id": "xona-tozalash",
+      "title": {
+        "uz": "Xonani tozalash",
+        "uz-Cyrl": "Хонани тозалаш",
+        "ru": "Уборка номера"
+      },
+      "order": 6,
+      "level": "ko-T1"
+    },
+    {
+      "id": "bar",
+      "title": {
+        "uz": "Bar va ichimliklar",
+        "uz-Cyrl": "Бар ва ичимликлар",
+        "ru": "Бар и напитки"
+      },
+      "order": 7,
+      "level": "ko-T1"
+    },
+    {
+      "id": "bufet",
+      "title": {
+        "uz": "Bufet va tadbirlar",
+        "uz-Cyrl": "Буфет ва тадбирлар",
+        "ru": "Буфет и мероприятия"
+      },
+      "order": 8,
+      "level": "ko-T1"
+    },
+    {
+      "id": "buyurtma",
+      "title": {
+        "uz": "Buyurtma qabul qilish",
+        "uz-Cyrl": "Буюртма қабул қилиш",
+        "ru": "Приём заказа"
+      },
+      "order": 9,
+      "level": "ko-T1"
+    },
+    {
+      "id": "allergen",
+      "title": {
+        "uz": "Allergenlar",
+        "uz-Cyrl": "Аллергенлар",
+        "ru": "Аллергены"
+      },
+      "order": 10,
+      "level": "ko-T1"
+    },
+    {
+      "id": "idish",
+      "title": {
+        "uz": "Idish yuvish",
+        "uz-Cyrl": "Идиш ювиш",
+        "ru": "Мойка посуды"
+      },
+      "order": 11,
+      "level": "ko-T1"
+    },
+    {
+      "id": "qabulxona",
+      "title": {
+        "uz": "Qabulxonada",
+        "uz-Cyrl": "Қабулхонада",
+        "ru": "На ресепшене"
+      },
+      "order": 12,
+      "level": "ko-T1"
+    },
+    {
+      "id": "shikoyat",
+      "title": {
+        "uz": "Mehmon shikoyati va uni hal qilish",
+        "uz-Cyrl": "Меҳмон шикояти ва уни ҳал қилиш",
+        "ru": "Жалоба гостя и её решение"
+      },
+      "order": 13,
+      "level": "ko-T2"
+    },
+    {
+      "id": "jamoa-rejasi",
+      "title": {
+        "uz": "Smena oldidan yigʻilish va jamoa rejasi",
+        "uz-Cyrl": "Смена олдидан йиғилиш ва жамоа режаси",
+        "ru": "Брифинг перед сменой и план команды"
+      },
+      "order": 14,
+      "level": "ko-T2"
+    }
+  ],
+  "words": [
+    {
+      "id": "ko-hospitality-oshxona-messer",
+      "slug": "messer",
+      "term": "칼",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "pichoq",
+        "uz-Cyrl": "пичоқ",
+        "ru": "нож"
+      },
+      "pron": {
+        "uz": "kal",
+        "uz-Cyrl": "кал",
+        "ru": "кал"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-messer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-schneidebrett",
+      "slug": "schneidebrett",
+      "term": "도마",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "taxtakach",
+        "uz-Cyrl": "тахтакач",
+        "ru": "разделочная доска"
+      },
+      "pron": {
+        "uz": "doʻ-ma",
+        "uz-Cyrl": "дў-ма",
+        "ru": "до-ма"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-schneidebrett.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-topf",
+      "slug": "topf",
+      "term": "냄비",
+      "icon": "soup",
+      "tr": {
+        "uz": "qozon, kastryul",
+        "uz-Cyrl": "қозон, кастрюль",
+        "ru": "кастрюля"
+      },
+      "pron": {
+        "uz": "nem-bi",
+        "uz-Cyrl": "нем-би",
+        "ru": "нэм-би"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-topf.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-pfanne",
+      "slug": "pfanne",
+      "term": "프라이팬",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "tova",
+        "uz-Cyrl": "това",
+        "ru": "сковорода"
+      },
+      "pron": {
+        "uz": "peu-ra-i-pen",
+        "uz-Cyrl": "пэу-ра-и-пен",
+        "ru": "пы-ра-и-пэн"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-pfanne.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-herd",
+      "slug": "herd",
+      "term": "가스레인지",
+      "icon": "flame",
+      "tr": {
+        "uz": "plita",
+        "uz-Cyrl": "плита",
+        "ru": "плита"
+      },
+      "pron": {
+        "uz": "ga-seu-re-in-ji",
+        "uz-Cyrl": "га-сэу-ре-ин-жи",
+        "ru": "га-сы-рэ-ин-джи"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-herd.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-ofen",
+      "slug": "ofen",
+      "term": "오븐",
+      "icon": "flame",
+      "tr": {
+        "uz": "pech, duxovka",
+        "uz-Cyrl": "печь, духовка",
+        "ru": "духовка, печь"
+      },
+      "pron": {
+        "uz": "oʻ-beun",
+        "uz-Cyrl": "ў-бэун",
+        "ru": "о-бын"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-ofen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-schneiden",
+      "slug": "schneiden",
+      "term": "썰다",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "kesmoq, toʻgʻramoq",
+        "uz-Cyrl": "кесмоқ, тўғрамоқ",
+        "ru": "резать"
+      },
+      "pron": {
+        "uz": "ssol-da",
+        "uz-Cyrl": "ссол-да",
+        "ru": "ссол-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-oshxona-zwiebel",
+      "slug": "zwiebel",
+      "term": "양파",
+      "icon": "salad",
+      "tr": {
+        "uz": "piyoz",
+        "uz-Cyrl": "пиёз",
+        "ru": "лук (луковица)"
+      },
+      "pron": {
+        "uz": "yang-pa",
+        "uz-Cyrl": "янг-па",
+        "ru": "янг-па"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-zwiebel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-gast",
+      "slug": "gast",
+      "term": "손님",
+      "icon": "user",
+      "tr": {
+        "uz": "mehmon",
+        "uz-Cyrl": "меҳмон",
+        "ru": "гость"
+      },
+      "pron": {
+        "uz": "soʻn-nim",
+        "uz-Cyrl": "сўн-ним",
+        "ru": "сон-ним"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-gast.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-speisekarte",
+      "slug": "speisekarte",
+      "term": "메뉴판",
+      "icon": "book",
+      "tr": {
+        "uz": "menyu",
+        "uz-Cyrl": "меню",
+        "ru": "меню"
+      },
+      "pron": {
+        "uz": "me-nyu-pan",
+        "uz-Cyrl": "ме-ню-пан",
+        "ru": "мэ-ню-пан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-speisekarte.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-was-moechten-sie-trinken",
+      "slug": "was-moechten-sie-trinken",
+      "term": "음료는 뭘로 하시겠어요?",
+      "icon": "coffee",
+      "tr": {
+        "uz": "Nima ichasiz?",
+        "uz-Cyrl": "Нима ичасиз?",
+        "ru": "Что будете пить?"
+      },
+      "pron": {
+        "uz": "eum-nyoʻ-neun mvol-loʻ ha-si-ge-sso-yoʻ?",
+        "uz-Cyrl": "эум-нйў-нэун мвол-лў ҳа-си-ге-ссо-йў?",
+        "ru": "ым-нё-нын мвол-ло ха-си-гэ-ссо-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-xizmat-guten-appetit",
+      "slug": "guten-appetit",
+      "term": "맛있게 드세요!",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "Yoqimli ishtaha!",
+        "uz-Cyrl": "Ёқимли иштаҳа!",
+        "ru": "Приятного аппетита!"
+      },
+      "pron": {
+        "uz": "ma-sit-kke deu-se-yoʻ!",
+        "uz-Cyrl": "ма-сит-кке дэу-се-йў!",
+        "ru": "ма-сит-ккэ ды-сэ-ё!"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-xizmat-teller",
+      "slug": "teller",
+      "term": "접시",
+      "icon": "bowl",
+      "tr": {
+        "uz": "tarelka",
+        "uz-Cyrl": "тарелка",
+        "ru": "тарелка"
+      },
+      "pron": {
+        "uz": "jop-ssi",
+        "uz-Cyrl": "жоп-сси",
+        "ru": "джоп-сси"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-teller.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-glas",
+      "slug": "glas",
+      "term": "유리잔",
+      "icon": "glass",
+      "tr": {
+        "uz": "stakan",
+        "uz-Cyrl": "стакан",
+        "ru": "стакан"
+      },
+      "pron": {
+        "uz": "yu-ri-jan",
+        "uz-Cyrl": "ю-ри-жан",
+        "ru": "ю-ри-джан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-glas.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-rechnung",
+      "slug": "rechnung",
+      "term": "계산서",
+      "icon": "receipt",
+      "tr": {
+        "uz": "hisob (chek)",
+        "uz-Cyrl": "ҳисоб (чек)",
+        "ru": "счёт"
+      },
+      "pron": {
+        "uz": "ge-san-so",
+        "uz-Cyrl": "ге-сан-со",
+        "ru": "гэ-сан-со"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-rechnung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-einen-moment-bitte",
+      "slug": "einen-moment-bitte",
+      "term": "잠시만 기다려 주세요.",
+      "icon": "clock",
+      "tr": {
+        "uz": "Bir daqiqa, iltimos.",
+        "uz-Cyrl": "Бир дақиқа, илтимос.",
+        "ru": "Одну минуту, пожалуйста."
+      },
+      "pron": {
+        "uz": "jam-si-man gi-da-ryo ju-se-yoʻ.",
+        "uz-Cyrl": "жам-си-ман ги-да-рё жу-се-йў.",
+        "ru": "джам-си-ман ги-да-рё джу-сэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-gigiyena-waschen-sie-sich-die-haende",
+      "slug": "waschen-sie-sich-die-haende",
+      "term": "손을 씻으세요.",
+      "icon": "droplet",
+      "tr": {
+        "uz": "Qoʻlingizni yuving.",
+        "uz-Cyrl": "Қўлингизни ювинг.",
+        "ru": "Помойте руки."
+      },
+      "pron": {
+        "uz": "soʻ-neul ssi-seu-se-yoʻ.",
+        "uz-Cyrl": "сў-нэул сси-сэу-се-йў.",
+        "ru": "со-ныл сси-сы-сэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-gigiyena-schuerze",
+      "slug": "schuerze",
+      "term": "앞치마",
+      "icon": "shirt",
+      "tr": {
+        "uz": "fartuk",
+        "uz-Cyrl": "фартук",
+        "ru": "фартук"
+      },
+      "pron": {
+        "uz": "ap-chi-ma",
+        "uz-Cyrl": "ап-чи-ма",
+        "ru": "ап-чи-ма"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-schuerze.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-kuehlschrank",
+      "slug": "kuehlschrank",
+      "term": "냉장고",
+      "icon": "meat",
+      "tr": {
+        "uz": "muzlatkich",
+        "uz-Cyrl": "музлаткич",
+        "ru": "холодильник"
+      },
+      "pron": {
+        "uz": "neng-jang-goʻ",
+        "uz-Cyrl": "ненг-жанг-гў",
+        "ru": "нэнг-джанг-го"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-kuehlschrank.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-sauber",
+      "slug": "sauber",
+      "term": "깨끗한",
+      "icon": "check",
+      "tr": {
+        "uz": "toza",
+        "uz-Cyrl": "тоза",
+        "ru": "чистый"
+      },
+      "pron": {
+        "uz": "kke-kkeu-tan",
+        "uz-Cyrl": "кке-ккэу-тан",
+        "ru": "ккэ-ккы-тан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-gigiyena-schmutzig",
+      "slug": "schmutzig",
+      "term": "더러운",
+      "icon": "droplet",
+      "tr": {
+        "uz": "iflos",
+        "uz-Cyrl": "ифлос",
+        "ru": "грязный"
+      },
+      "pron": {
+        "uz": "do-ro-un",
+        "uz-Cyrl": "до-ро-ун",
+        "ru": "до-ро-ун"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-gigiyena-muell",
+      "slug": "muell",
+      "term": "쓰레기",
+      "icon": "trash",
+      "tr": {
+        "uz": "axlat, chiqindi",
+        "uz-Cyrl": "ахлат, чиқинди",
+        "ru": "мусор"
+      },
+      "pron": {
+        "uz": "sseu-re-gi",
+        "uz-Cyrl": "ссэу-ре-ги",
+        "ru": "ссы-рэ-ги"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-muell.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-abgelaufen",
+      "slug": "abgelaufen",
+      "term": "유통 기한이 지난",
+      "icon": "milk",
+      "tr": {
+        "uz": "muddati oʻtgan",
+        "uz-Cyrl": "муддати ўтган",
+        "ru": "просроченный"
+      },
+      "pron": {
+        "uz": "yu-toʻng gi-ha-ni ji-nan",
+        "uz-Cyrl": "ю-тўнг ги-ҳа-ни жи-нан",
+        "ru": "ю-тонг ги-ха-ни джи-нан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-gigiyena-allergie",
+      "slug": "allergie",
+      "term": "알레르기",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "allergiya",
+        "uz-Cyrl": "аллергия",
+        "ru": "аллергия"
+      },
+      "pron": {
+        "uz": "al-le-reu-gi",
+        "uz-Cyrl": "ал-ле-рэу-ги",
+        "ru": "ал-лэ-ры-ги"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-allergie.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-rezeption",
+      "slug": "rezeption",
+      "term": "프런트",
+      "icon": "building",
+      "tr": {
+        "uz": "qabulxona (resepshn)",
+        "uz-Cyrl": "қабулхона (ресепшн)",
+        "ru": "ресепшн"
+      },
+      "pron": {
+        "uz": "peu-ron-teu",
+        "uz-Cyrl": "пэу-рон-тэу",
+        "ru": "пы-рон-ты"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-rezeption.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-zimmer",
+      "slug": "zimmer",
+      "term": "객실",
+      "icon": "bed",
+      "tr": {
+        "uz": "xona",
+        "uz-Cyrl": "хона",
+        "ru": "номер, комната"
+      },
+      "pron": {
+        "uz": "gek-ssil",
+        "uz-Cyrl": "гек-ссил",
+        "ru": "гэк-ссил"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-zimmer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-schluessel",
+      "slug": "schluessel",
+      "term": "열쇠",
+      "icon": "key",
+      "tr": {
+        "uz": "kalit",
+        "uz-Cyrl": "калит",
+        "ru": "ключ"
+      },
+      "pron": {
+        "uz": "yol-sve",
+        "uz-Cyrl": "ёл-све",
+        "ru": "ёл-свэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-schluessel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-bettwaesche",
+      "slug": "bettwaesche",
+      "term": "침구",
+      "icon": "bed",
+      "tr": {
+        "uz": "choyshab",
+        "uz-Cyrl": "чойшаб",
+        "ru": "постельное бельё"
+      },
+      "pron": {
+        "uz": "chim-gu",
+        "uz-Cyrl": "чим-гу",
+        "ru": "чим-гу"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-bettwaesche.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-reservieren",
+      "slug": "reservieren",
+      "term": "예약하다",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "bron qilmoq",
+        "uz-Cyrl": "брон қилмоқ",
+        "ru": "бронировать"
+      },
+      "pron": {
+        "uz": "ye-ya-ka-da",
+        "uz-Cyrl": "е-я-ка-да",
+        "ru": "е-я-ка-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-anreise",
+      "slug": "anreise",
+      "term": "체크인",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "kelish kuni",
+        "uz-Cyrl": "келиш куни",
+        "ru": "заезд"
+      },
+      "pron": {
+        "uz": "che-keu-in",
+        "uz-Cyrl": "че-кэу-ин",
+        "ru": "чэ-кы-ин"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-anreise.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-abreise",
+      "slug": "abreise",
+      "term": "체크아웃",
+      "icon": "door-exit",
+      "tr": {
+        "uz": "ketish kuni",
+        "uz-Cyrl": "кетиш куни",
+        "ru": "выезд"
+      },
+      "pron": {
+        "uz": "che-keu-a-ut",
+        "uz-Cyrl": "че-кэу-а-ут",
+        "ru": "чэ-кы-а-ут"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-abreise.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-kann-ich-ihnen-helfen",
+      "slug": "kann-ich-ihnen-helfen",
+      "term": "무엇을 도와드릴까요?",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "Sizga yordam bera olamanmi?",
+        "uz-Cyrl": "Сизга ёрдам бера оламанми?",
+        "ru": "Чем могу помочь?"
+      },
+      "pron": {
+        "uz": "mu-o-seul doʻ-va-deu-ril-kka-yoʻ?",
+        "uz-Cyrl": "му-о-сэул дў-ва-дэу-рил-кка-йў?",
+        "ru": "му-о-сыл до-ва-ды-рил-кка-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-masalliq-fleisch",
+      "slug": "fleisch",
+      "term": "고기",
+      "icon": "meat",
+      "tr": {
+        "uz": "goʻsht",
+        "uz-Cyrl": "гўшт",
+        "ru": "мясо"
+      },
+      "pron": {
+        "uz": "goʻ-gi",
+        "uz-Cyrl": "гў-ги",
+        "ru": "го-ги"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-fleisch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-schweinefleisch",
+      "slug": "schweinefleisch",
+      "term": "돼지고기",
+      "icon": "pig",
+      "tr": {
+        "uz": "choʻchqa goʻshti",
+        "uz-Cyrl": "чўчқа гўшти",
+        "ru": "свинина"
+      },
+      "pron": {
+        "uz": "dve-ji-goʻ-gi",
+        "uz-Cyrl": "две-жи-гў-ги",
+        "ru": "двэ-джи-го-ги"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-schweinefleisch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-haehnchen",
+      "slug": "haehnchen",
+      "term": "닭고기",
+      "icon": "meat",
+      "tr": {
+        "uz": "tovuq goʻshti",
+        "uz-Cyrl": "товуқ гўшти",
+        "ru": "курица"
+      },
+      "pron": {
+        "uz": "dak-kkoʻ-gi",
+        "uz-Cyrl": "дак-ккў-ги",
+        "ru": "дак-кко-ги"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-haehnchen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-reis",
+      "slug": "reis",
+      "term": "쌀",
+      "icon": "bowl",
+      "tr": {
+        "uz": "guruch",
+        "uz-Cyrl": "гуруч",
+        "ru": "рис"
+      },
+      "pron": {
+        "uz": "ssal",
+        "uz-Cyrl": "ссал",
+        "ru": "ссал"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-reis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-kartoffel",
+      "slug": "kartoffel",
+      "term": "감자",
+      "icon": "salad",
+      "tr": {
+        "uz": "kartoshka",
+        "uz-Cyrl": "картошка",
+        "ru": "картофель"
+      },
+      "pron": {
+        "uz": "gam-ja",
+        "uz-Cyrl": "гам-жа",
+        "ru": "гам-джа"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-kartoffel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-gemuese",
+      "slug": "gemuese",
+      "term": "채소",
+      "icon": "salad",
+      "tr": {
+        "uz": "sabzavot",
+        "uz-Cyrl": "сабзавот",
+        "ru": "овощи"
+      },
+      "pron": {
+        "uz": "che-soʻ",
+        "uz-Cyrl": "че-сў",
+        "ru": "чэ-со"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-gemuese.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-salz",
+      "slug": "salz",
+      "term": "소금",
+      "icon": "salad",
+      "tr": {
+        "uz": "tuz",
+        "uz-Cyrl": "туз",
+        "ru": "соль"
+      },
+      "pron": {
+        "uz": "soʻ-geum",
+        "uz-Cyrl": "сў-гэум",
+        "ru": "со-гым"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-salz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-ei",
+      "slug": "ei",
+      "term": "달걀",
+      "icon": "egg",
+      "tr": {
+        "uz": "tuxum",
+        "uz-Cyrl": "тухум",
+        "ru": "яйцо"
+      },
+      "pron": {
+        "uz": "dal-gyal",
+        "uz-Cyrl": "дал-гял",
+        "ru": "дал-гял"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-ei.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-putzen",
+      "slug": "putzen",
+      "term": "청소하다",
+      "icon": "droplet",
+      "tr": {
+        "uz": "tozalamoq",
+        "uz-Cyrl": "тозаламоқ",
+        "ru": "убирать, чистить"
+      },
+      "pron": {
+        "uz": "chong-soʻ-ha-da",
+        "uz-Cyrl": "чонг-сў-ҳа-да",
+        "ru": "чонг-со-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-staubsauger",
+      "slug": "staubsauger",
+      "term": "청소기",
+      "icon": "home",
+      "tr": {
+        "uz": "changyutgich",
+        "uz-Cyrl": "чангютгич",
+        "ru": "пылесос"
+      },
+      "pron": {
+        "uz": "chong-soʻ-gi",
+        "uz-Cyrl": "чонг-сў-ги",
+        "ru": "чонг-со-ги"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-staubsauger.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-eimer",
+      "slug": "eimer",
+      "term": "양동이",
+      "icon": "droplet",
+      "tr": {
+        "uz": "chelak",
+        "uz-Cyrl": "челак",
+        "ru": "ведро"
+      },
+      "pron": {
+        "uz": "yang-doʻng-i",
+        "uz-Cyrl": "янг-дўнг-и",
+        "ru": "янг-донг-и"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-eimer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-putzmittel",
+      "slug": "putzmittel",
+      "term": "세제",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "tozalash vositasi",
+        "uz-Cyrl": "тозалаш воситаси",
+        "ru": "моющее средство"
+      },
+      "pron": {
+        "uz": "se-je",
+        "uz-Cyrl": "се-же",
+        "ru": "сэ-джэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-putzmittel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-spiegel",
+      "slug": "spiegel",
+      "term": "거울",
+      "icon": "eye",
+      "tr": {
+        "uz": "koʻzgu (oyna)",
+        "uz-Cyrl": "кўзгу (ойна)",
+        "ru": "зеркало"
+      },
+      "pron": {
+        "uz": "go-ul",
+        "uz-Cyrl": "го-ул",
+        "ru": "го-ул"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-spiegel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-kissen",
+      "slug": "kissen",
+      "term": "베개",
+      "icon": "bed",
+      "tr": {
+        "uz": "yostiq",
+        "uz-Cyrl": "ёстиқ",
+        "ru": "подушка"
+      },
+      "pron": {
+        "uz": "be-ge",
+        "uz-Cyrl": "бе-ге",
+        "ru": "бэ-гэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-kissen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-boden",
+      "slug": "boden",
+      "term": "바닥",
+      "icon": "home",
+      "tr": {
+        "uz": "pol",
+        "uz-Cyrl": "пол",
+        "ru": "пол"
+      },
+      "pron": {
+        "uz": "ba-dak",
+        "uz-Cyrl": "ба-дак",
+        "ru": "ба-дак"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-boden.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-bitte-nicht-stoeren",
+      "slug": "bitte-nicht-stoeren",
+      "term": "방해하지 마세요.",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "Iltimos, bezovta qilmang.",
+        "uz-Cyrl": "Илтимос, безовта қилманг.",
+        "ru": "Пожалуйста, не беспокоить."
+      },
+      "pron": {
+        "uz": "bang-he-ha-ji ma-se-yoʻ.",
+        "uz-Cyrl": "банг-ҳе-ҳа-жи ма-се-йў.",
+        "ru": "банг-хэ-ха-джи ма-сэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-oshxona-kochen",
+      "slug": "kochen",
+      "term": "요리하다",
+      "icon": "soup",
+      "tr": {
+        "uz": "pishirmoq",
+        "uz-Cyrl": "пиширмоқ",
+        "ru": "варить, готовить"
+      },
+      "pron": {
+        "uz": "yoʻ-ri-ha-da",
+        "uz-Cyrl": "йў-ри-ҳа-да",
+        "ru": "ё-ри-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-oshxona-braten",
+      "slug": "braten",
+      "term": "굽다",
+      "icon": "flame",
+      "tr": {
+        "uz": "qovurmoq",
+        "uz-Cyrl": "қовурмоқ",
+        "ru": "жарить"
+      },
+      "pron": {
+        "uz": "gup-tta",
+        "uz-Cyrl": "гуп-тта",
+        "ru": "гуп-тта"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-oshxona-schuessel",
+      "slug": "schuessel",
+      "term": "그릇",
+      "icon": "bowl",
+      "tr": {
+        "uz": "kosa (togʻora)",
+        "uz-Cyrl": "коса (тоғора)",
+        "ru": "миска"
+      },
+      "pron": {
+        "uz": "geu-reut",
+        "uz-Cyrl": "гэу-рэут",
+        "ru": "гы-рыт"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-schuessel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-kelle",
+      "slug": "kelle",
+      "term": "국자",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "choʻmich",
+        "uz-Cyrl": "чўмич",
+        "ru": "половник"
+      },
+      "pron": {
+        "uz": "guk-jja",
+        "uz-Cyrl": "гук-жжа",
+        "ru": "гук-чча"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-kelle.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-bestellen",
+      "slug": "bestellen",
+      "term": "주문하다",
+      "icon": "book",
+      "tr": {
+        "uz": "buyurtma bermoq",
+        "uz-Cyrl": "буюртма бермоқ",
+        "ru": "заказывать"
+      },
+      "pron": {
+        "uz": "ju-mun-ha-da",
+        "uz-Cyrl": "жу-мун-ҳа-да",
+        "ru": "джу-мун-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-xizmat-tisch",
+      "slug": "tisch",
+      "term": "테이블",
+      "icon": "home",
+      "tr": {
+        "uz": "stol",
+        "uz-Cyrl": "стол",
+        "ru": "стол"
+      },
+      "pron": {
+        "uz": "te-i-beul",
+        "uz-Cyrl": "те-и-бэул",
+        "ru": "тэ-и-был"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-tisch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-getraenk",
+      "slug": "getraenk",
+      "term": "음료",
+      "icon": "glass",
+      "tr": {
+        "uz": "ichimlik",
+        "uz-Cyrl": "ичимлик",
+        "ru": "напиток"
+      },
+      "pron": {
+        "uz": "eum-nyoʻ",
+        "uz-Cyrl": "эум-нйў",
+        "ru": "ым-нё"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-getraenk.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-trinkgeld",
+      "slug": "trinkgeld",
+      "term": "팁",
+      "icon": "receipt",
+      "tr": {
+        "uz": "choychaqa",
+        "uz-Cyrl": "чойчақа",
+        "ru": "чаевые"
+      },
+      "pron": {
+        "uz": "tip",
+        "uz-Cyrl": "тип",
+        "ru": "тип"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-trinkgeld.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-haarnetz",
+      "slug": "haarnetz",
+      "term": "헤어 네트",
+      "icon": "user",
+      "tr": {
+        "uz": "soch toʻri",
+        "uz-Cyrl": "соч тўри",
+        "ru": "сетка для волос"
+      },
+      "pron": {
+        "uz": "he-o ne-teu",
+        "uz-Cyrl": "ҳе-о не-тэу",
+        "ru": "хэ-о нэ-ты"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-haarnetz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-desinfizieren",
+      "slug": "desinfizieren",
+      "term": "소독하다",
+      "icon": "droplet",
+      "tr": {
+        "uz": "dezinfeksiya qilmoq",
+        "uz-Cyrl": "дезинфекция қилмоқ",
+        "ru": "дезинфицировать"
+      },
+      "pron": {
+        "uz": "soʻ-doʻ-ka-da",
+        "uz-Cyrl": "сў-дў-ка-да",
+        "ru": "со-до-ка-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-gigiyena-spuelmittel",
+      "slug": "spuelmittel",
+      "term": "주방 세제",
+      "icon": "droplet",
+      "tr": {
+        "uz": "idish yuvish vositasi",
+        "uz-Cyrl": "идиш ювиш воситаси",
+        "ru": "средство для мытья посуды"
+      },
+      "pron": {
+        "uz": "ju-bang se-je",
+        "uz-Cyrl": "жу-банг се-же",
+        "ru": "джу-банг сэ-джэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-spuelmittel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-spuelmaschine",
+      "slug": "spuelmaschine",
+      "term": "식기세척기",
+      "icon": "droplet",
+      "tr": {
+        "uz": "idish yuvish mashinasi",
+        "uz-Cyrl": "идиш ювиш машинаси",
+        "ru": "посудомоечная машина"
+      },
+      "pron": {
+        "uz": "sik-kki-se-chok-kki",
+        "uz-Cyrl": "сик-кки-се-чок-кки",
+        "ru": "сик-кки-сэ-чок-кки"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-spuelmaschine.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-einzelzimmer",
+      "slug": "einzelzimmer",
+      "term": "싱글룸",
+      "icon": "bed",
+      "tr": {
+        "uz": "bir kishilik xona",
+        "uz-Cyrl": "бир кишилик хона",
+        "ru": "одноместный номер"
+      },
+      "pron": {
+        "uz": "sing-geul-lum",
+        "uz-Cyrl": "синг-гэул-лум",
+        "ru": "синг-гыл-лум"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-einzelzimmer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-doppelzimmer",
+      "slug": "doppelzimmer",
+      "term": "더블룸",
+      "icon": "bed",
+      "tr": {
+        "uz": "ikki kishilik xona",
+        "uz-Cyrl": "икки кишилик хона",
+        "ru": "двухместный номер"
+      },
+      "pron": {
+        "uz": "do-beul-lum",
+        "uz-Cyrl": "до-бэул-лум",
+        "ru": "до-был-лум"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-doppelzimmer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-minibar",
+      "slug": "minibar",
+      "term": "미니바",
+      "icon": "glass",
+      "tr": {
+        "uz": "minibar",
+        "uz-Cyrl": "минибар",
+        "ru": "мини-бар"
+      },
+      "pron": {
+        "uz": "mi-ni-ba",
+        "uz-Cyrl": "ми-ни-ба",
+        "ru": "ми-ни-ба"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-minibar.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-auschecken",
+      "slug": "auschecken",
+      "term": "체크아웃하다",
+      "icon": "door-exit",
+      "tr": {
+        "uz": "xonani topshirib chiqmoq",
+        "uz-Cyrl": "хонани топшириб чиқмоқ",
+        "ru": "выселяться"
+      },
+      "pron": {
+        "uz": "che-keu-a-u-ta-da",
+        "uz-Cyrl": "че-кэу-а-у-та-да",
+        "ru": "чэ-кы-а-у-та-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-masalliq-milch",
+      "slug": "milch",
+      "term": "우유",
+      "icon": "milk",
+      "tr": {
+        "uz": "sut",
+        "uz-Cyrl": "сут",
+        "ru": "молоко"
+      },
+      "pron": {
+        "uz": "u-yu",
+        "uz-Cyrl": "у-ю",
+        "ru": "у-ю"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-milch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-butter",
+      "slug": "butter",
+      "term": "버터",
+      "icon": "milk",
+      "tr": {
+        "uz": "sariyogʻ",
+        "uz-Cyrl": "сариёғ",
+        "ru": "сливочное масло"
+      },
+      "pron": {
+        "uz": "bo-to",
+        "uz-Cyrl": "бо-то",
+        "ru": "бо-то"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-butter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-mehl",
+      "slug": "mehl",
+      "term": "밀가루",
+      "icon": "bowl",
+      "tr": {
+        "uz": "un",
+        "uz-Cyrl": "ун",
+        "ru": "мука"
+      },
+      "pron": {
+        "uz": "mil-ga-ru",
+        "uz-Cyrl": "мил-га-ру",
+        "ru": "мил-га-ру"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-mehl.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-zucker",
+      "slug": "zucker",
+      "term": "설탕",
+      "icon": "cookie",
+      "tr": {
+        "uz": "shakar",
+        "uz-Cyrl": "шакар",
+        "ru": "сахар"
+      },
+      "pron": {
+        "uz": "sol-tang",
+        "uz-Cyrl": "сол-танг",
+        "ru": "сол-танг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-zucker.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-bad",
+      "slug": "bad",
+      "term": "욕실",
+      "icon": "bath",
+      "tr": {
+        "uz": "hammom (vannaxona)",
+        "uz-Cyrl": "ҳаммом (ваннахона)",
+        "ru": "ванная комната"
+      },
+      "pron": {
+        "uz": "yoʻk-ssil",
+        "uz-Cyrl": "йўк-ссил",
+        "ru": "ёк-ссил"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-bad.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-lappen",
+      "slug": "lappen",
+      "term": "걸레",
+      "icon": "droplet",
+      "tr": {
+        "uz": "latta",
+        "uz-Cyrl": "латта",
+        "ru": "тряпка"
+      },
+      "pron": {
+        "uz": "gol-le",
+        "uz-Cyrl": "гол-ле",
+        "ru": "гол-лэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-lappen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-wischen",
+      "slug": "wischen",
+      "term": "닦다",
+      "icon": "droplet",
+      "tr": {
+        "uz": "artmoq (yuvib artmoq)",
+        "uz-Cyrl": "артмоқ (ювиб артмоқ)",
+        "ru": "вытирать, мыть (пол)"
+      },
+      "pron": {
+        "uz": "dak-tta",
+        "uz-Cyrl": "дак-тта",
+        "ru": "дак-тта"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-waeschewagen",
+      "slug": "waeschewagen",
+      "term": "세탁물 카트",
+      "icon": "home",
+      "tr": {
+        "uz": "kir aravasi",
+        "uz-Cyrl": "кир араваси",
+        "ru": "тележка для белья"
+      },
+      "pron": {
+        "uz": "se-tang-mul ka-teu",
+        "uz-Cyrl": "се-танг-мул ка-тэу",
+        "ru": "сэ-танг-мул ка-ты"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-waeschewagen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-rezept",
+      "slug": "rezept",
+      "term": "레시피",
+      "icon": "book",
+      "tr": {
+        "uz": "retsept",
+        "uz-Cyrl": "рецепт",
+        "ru": "рецепт"
+      },
+      "pron": {
+        "uz": "re-si-pi",
+        "uz-Cyrl": "ре-си-пи",
+        "ru": "рэ-си-пи"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-rezept.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-wuerzen",
+      "slug": "wuerzen",
+      "term": "양념하다",
+      "icon": "salad",
+      "tr": {
+        "uz": "ziravor solmoq",
+        "uz-Cyrl": "зиравор солмоқ",
+        "ru": "приправлять"
+      },
+      "pron": {
+        "uz": "yang-nyom-ha-da",
+        "uz-Cyrl": "янг-нём-ҳа-да",
+        "ru": "янг-нём-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-oshxona-fritteuse",
+      "slug": "fritteuse",
+      "term": "튀김기",
+      "icon": "flame",
+      "tr": {
+        "uz": "frityurnitsa",
+        "uz-Cyrl": "фритюрница",
+        "ru": "фритюрница"
+      },
+      "pron": {
+        "uz": "tvi-gim-gi",
+        "uz-Cyrl": "тви-гим-ги",
+        "ru": "тви-гим-ги"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-fritteuse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-reservierung",
+      "slug": "reservierung",
+      "term": "예약",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "bron",
+        "uz-Cyrl": "брон",
+        "ru": "бронирование"
+      },
+      "pron": {
+        "uz": "ye-yak",
+        "uz-Cyrl": "е-як",
+        "ru": "е-як"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-reservierung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-vorspeise",
+      "slug": "vorspeise",
+      "term": "전채 요리",
+      "icon": "salad",
+      "tr": {
+        "uz": "gazak (birinchi taom)",
+        "uz-Cyrl": "газак (биринчи таом)",
+        "ru": "закуска"
+      },
+      "pron": {
+        "uz": "jon-che yoʻ-ri",
+        "uz-Cyrl": "жон-че йў-ри",
+        "ru": "джон-чэ ё-ри"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-vorspeise.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-nachspeise",
+      "slug": "nachspeise",
+      "term": "디저트",
+      "icon": "cookie",
+      "tr": {
+        "uz": "shirinlik (desert)",
+        "uz-Cyrl": "ширинлик (десерт)",
+        "ru": "десерт"
+      },
+      "pron": {
+        "uz": "di-jo-teu",
+        "uz-Cyrl": "ди-жо-тэу",
+        "ru": "ди-джо-ты"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-nachspeise.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-einweghandschuh",
+      "slug": "einweghandschuh",
+      "term": "일회용 장갑",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "bir martalik qoʻlqop",
+        "uz-Cyrl": "бир марталик қўлқоп",
+        "ru": "одноразовая перчатка"
+      },
+      "pron": {
+        "uz": "il-hve-yoʻng jang-gap",
+        "uz-Cyrl": "ил-ҳве-йўнг жанг-гап",
+        "ru": "ил-хвэ-ёнг джанг-гап"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-einweghandschuh.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-roh",
+      "slug": "roh",
+      "term": "날것의",
+      "icon": "meat",
+      "tr": {
+        "uz": "xom",
+        "uz-Cyrl": "хом",
+        "ru": "сырой"
+      },
+      "pron": {
+        "uz": "nal-go-sui",
+        "uz-Cyrl": "нал-го-суи",
+        "ru": "нал-го-сый"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-gigiyena-kuehlen",
+      "slug": "kuehlen",
+      "term": "냉장하다",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "sovutmoq",
+        "uz-Cyrl": "совутмоқ",
+        "ru": "охлаждать"
+      },
+      "pron": {
+        "uz": "neng-jang-ha-da",
+        "uz-Cyrl": "ненг-жанг-ҳа-да",
+        "ru": "нэнг-джанг-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-gepaeck",
+      "slug": "gepaeck",
+      "term": "짐",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "yuk (bagaj)",
+        "uz-Cyrl": "юк (багаж)",
+        "ru": "багаж"
+      },
+      "pron": {
+        "uz": "jim",
+        "uz-Cyrl": "жим",
+        "ru": "джим"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-gepaeck.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-fruehstueck",
+      "slug": "fruehstueck",
+      "term": "조식",
+      "icon": "coffee",
+      "tr": {
+        "uz": "nonushta",
+        "uz-Cyrl": "нонушта",
+        "ru": "завтрак"
+      },
+      "pron": {
+        "uz": "joʻ-sik",
+        "uz-Cyrl": "жў-сик",
+        "ru": "джо-сик"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-fruehstueck.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-beschwerde",
+      "slug": "beschwerde",
+      "term": "불만",
+      "icon": "messages",
+      "tr": {
+        "uz": "shikoyat",
+        "uz-Cyrl": "шикоят",
+        "ru": "жалоба"
+      },
+      "pron": {
+        "uz": "bul-man",
+        "uz-Cyrl": "бул-ман",
+        "ru": "бул-ман"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-beschwerde.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-fisch",
+      "slug": "fisch",
+      "term": "생선",
+      "icon": "meat",
+      "tr": {
+        "uz": "baliq",
+        "uz-Cyrl": "балиқ",
+        "ru": "рыба"
+      },
+      "pron": {
+        "uz": "seng-son",
+        "uz-Cyrl": "сенг-сон",
+        "ru": "сэнг-сон"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-fisch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-oel",
+      "slug": "oel",
+      "term": "식용유",
+      "icon": "droplet",
+      "tr": {
+        "uz": "oʻsimlik yogʻi",
+        "uz-Cyrl": "ўсимлик ёғи",
+        "ru": "растительное масло"
+      },
+      "pron": {
+        "uz": "si-gyoʻng-yu",
+        "uz-Cyrl": "си-гйўнг-ю",
+        "ru": "си-гёнг-ю"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-oel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-pfeffer",
+      "slug": "pfeffer",
+      "term": "후추",
+      "icon": "salad",
+      "tr": {
+        "uz": "murch",
+        "uz-Cyrl": "мурч",
+        "ru": "перец"
+      },
+      "pron": {
+        "uz": "hu-chu",
+        "uz-Cyrl": "ҳу-чу",
+        "ru": "ху-чу"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-pfeffer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-handtuch",
+      "slug": "handtuch",
+      "term": "수건",
+      "icon": "bath",
+      "tr": {
+        "uz": "sochiq",
+        "uz-Cyrl": "сочиқ",
+        "ru": "полотенце"
+      },
+      "pron": {
+        "uz": "su-gon",
+        "uz-Cyrl": "су-гон",
+        "ru": "су-гон"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-handtuch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-toilettenpapier",
+      "slug": "toilettenpapier",
+      "term": "화장지",
+      "icon": "toilet-paper",
+      "tr": {
+        "uz": "hojatxona qogʻozi",
+        "uz-Cyrl": "ҳожатхона қоғози",
+        "ru": "туалетная бумага"
+      },
+      "pron": {
+        "uz": "hva-jang-ji",
+        "uz-Cyrl": "ҳва-жанг-жи",
+        "ru": "хва-джанг-джи"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-toilettenpapier.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-fundsache",
+      "slug": "fundsache",
+      "term": "분실물",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "topilgan buyum",
+        "uz-Cyrl": "топилган буюм",
+        "ru": "найденная вещь"
+      },
+      "pron": {
+        "uz": "bun-sil-mul",
+        "uz-Cyrl": "бун-сил-мул",
+        "ru": "бун-сил-мул"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-fundsache.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-theke",
+      "slug": "theke",
+      "term": "바 카운터",
+      "icon": "glass",
+      "tr": {
+        "uz": "peshtaxta (bar stoyka)",
+        "uz-Cyrl": "пештахта (бар стойка)",
+        "ru": "барная стойка"
+      },
+      "pron": {
+        "uz": "ba ka-un-to",
+        "uz-Cyrl": "ба ка-ун-то",
+        "ru": "ба ка-ун-то"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-theke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-kaffee",
+      "slug": "kaffee",
+      "term": "커피",
+      "icon": "coffee",
+      "tr": {
+        "uz": "qahva",
+        "uz-Cyrl": "қаҳва",
+        "ru": "кофе"
+      },
+      "pron": {
+        "uz": "ko-pi",
+        "uz-Cyrl": "ко-пи",
+        "ru": "ко-пи"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-kaffee.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-kaffeemaschine",
+      "slug": "kaffeemaschine",
+      "term": "커피 머신",
+      "icon": "coffee",
+      "tr": {
+        "uz": "qahva mashinasi",
+        "uz-Cyrl": "қаҳва машинаси",
+        "ru": "кофемашина"
+      },
+      "pron": {
+        "uz": "ko-pi mo-sin",
+        "uz-Cyrl": "ко-пи мо-син",
+        "ru": "ко-пи мо-син"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-kaffeemaschine.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-tasse",
+      "slug": "tasse",
+      "term": "찻잔",
+      "icon": "coffee",
+      "tr": {
+        "uz": "finjon",
+        "uz-Cyrl": "финжон",
+        "ru": "чашка"
+      },
+      "pron": {
+        "uz": "chat-jjan",
+        "uz-Cyrl": "чат-жжан",
+        "ru": "чат-ччан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-tasse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-flasche",
+      "slug": "flasche",
+      "term": "병",
+      "icon": "glass",
+      "tr": {
+        "uz": "shisha (butilka)",
+        "uz-Cyrl": "шиша (бутилка)",
+        "ru": "бутылка"
+      },
+      "pron": {
+        "uz": "byong",
+        "uz-Cyrl": "бёнг",
+        "ru": "бёнг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-flasche.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-saft",
+      "slug": "saft",
+      "term": "주스",
+      "icon": "apple",
+      "tr": {
+        "uz": "sharbat",
+        "uz-Cyrl": "шарбат",
+        "ru": "сок"
+      },
+      "pron": {
+        "uz": "ju-seu",
+        "uz-Cyrl": "жу-сэу",
+        "ru": "джу-сы"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-saft.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-mineralwasser",
+      "slug": "mineralwasser",
+      "term": "생수",
+      "icon": "droplet",
+      "tr": {
+        "uz": "mineral suv",
+        "uz-Cyrl": "минерал сув",
+        "ru": "минеральная вода"
+      },
+      "pron": {
+        "uz": "seng-su",
+        "uz-Cyrl": "сенг-су",
+        "ru": "сэнг-су"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-mineralwasser.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-bier",
+      "slug": "bier",
+      "term": "맥주",
+      "icon": "glass",
+      "tr": {
+        "uz": "pivo",
+        "uz-Cyrl": "пиво",
+        "ru": "пиво"
+      },
+      "pron": {
+        "uz": "mek-jju",
+        "uz-Cyrl": "мек-жжу",
+        "ru": "мэк-ччу"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-bier.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-wein",
+      "slug": "wein",
+      "term": "와인",
+      "icon": "glass",
+      "tr": {
+        "uz": "vino",
+        "uz-Cyrl": "вино",
+        "ru": "вино"
+      },
+      "pron": {
+        "uz": "va-in",
+        "uz-Cyrl": "ва-ин",
+        "ru": "ва-ин"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-wein.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-eiswuerfel",
+      "slug": "eiswuerfel",
+      "term": "얼음",
+      "icon": "droplet",
+      "tr": {
+        "uz": "muz boʻlakchasi",
+        "uz-Cyrl": "муз бўлакчаси",
+        "ru": "кубик льда"
+      },
+      "pron": {
+        "uz": "o-reum",
+        "uz-Cyrl": "о-рэум",
+        "ru": "о-рым"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-eiswuerfel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-einschenken",
+      "slug": "einschenken",
+      "term": "따르다",
+      "icon": "glass",
+      "tr": {
+        "uz": "quymoq (ichimlik)",
+        "uz-Cyrl": "қуймоқ (ичимлик)",
+        "ru": "наливать"
+      },
+      "pron": {
+        "uz": "tta-reu-da",
+        "uz-Cyrl": "тта-рэу-да",
+        "ru": "тта-ры-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bar-alkoholfrei",
+      "slug": "alkoholfrei",
+      "term": "무알코올",
+      "icon": "check",
+      "tr": {
+        "uz": "alkogolsiz",
+        "uz-Cyrl": "алкоголсиз",
+        "ru": "безалкогольный"
+      },
+      "pron": {
+        "uz": "mu-al-koʻ-oʻl",
+        "uz-Cyrl": "му-ал-кў-ўл",
+        "ru": "му-ал-ко-ол"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bar-mit-oder-ohne-kohlensaeure",
+      "slug": "mit-oder-ohne-kohlensaeure",
+      "term": "탄산 있는 걸로 드릴까요, 없는 걸로 드릴까요?",
+      "icon": "droplet",
+      "tr": {
+        "uz": "Gazlimi yoki gazsizmi?",
+        "uz-Cyrl": "Газлими ёки газсизми?",
+        "ru": "С газом или без газа?"
+      },
+      "pron": {
+        "uz": "tan-san in-neun gol-loʻ deu-ril-kka-yoʻ, om-neun gol-loʻ deu-ril-kka-yoʻ?",
+        "uz-Cyrl": "тан-сан ин-нэун гол-лў дэу-рил-кка-йў, ом-нэун гол-лў дэу-рил-кка-йў?",
+        "ru": "тан-сан ин-нын гол-ло ды-рил-кка-ё, ом-нын гол-ло ды-рил-кка-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bar-zahlen-sie-bar-oder-mit-karte",
+      "slug": "zahlen-sie-bar-oder-mit-karte",
+      "term": "현금으로 하시겠어요, 카드로 하시겠어요?",
+      "icon": "receipt",
+      "tr": {
+        "uz": "Naqd toʻlaysizmi yoki karta bilan?",
+        "uz-Cyrl": "Нақд тўлайсизми ёки карта билан?",
+        "ru": "Вы платите наличными или картой?"
+      },
+      "pron": {
+        "uz": "hyon-geu-meu-roʻ ha-si-ge-sso-yoʻ, ka-deu-roʻ ha-si-ge-sso-yoʻ?",
+        "uz-Cyrl": "ҳён-гэу-мэу-рў ҳа-си-ге-ссо-йў, ка-дэу-рў ҳа-си-ге-ссо-йў?",
+        "ru": "хён-гы-мы-ро ха-си-гэ-ссо-ё, ка-ды-ро ха-си-гэ-ссо-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bar-tablett",
+      "slug": "tablett",
+      "term": "쟁반",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "patnis",
+        "uz-Cyrl": "патнис",
+        "ru": "поднос"
+      },
+      "pron": {
+        "uz": "jeng-ban",
+        "uz-Cyrl": "женг-бан",
+        "ru": "джэнг-бан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-tablett.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-buffet",
+      "slug": "buffet",
+      "term": "뷔페",
+      "icon": "bowl",
+      "tr": {
+        "uz": "bufet (shved stoli)",
+        "uz-Cyrl": "буфет (швед столи)",
+        "ru": "шведский стол"
+      },
+      "pron": {
+        "uz": "bvi-pe",
+        "uz-Cyrl": "бви-пе",
+        "ru": "бви-пэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-buffet.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-auffuellen",
+      "slug": "auffuellen",
+      "term": "채우다",
+      "icon": "repeat",
+      "tr": {
+        "uz": "toʻldirib qoʻymoq",
+        "uz-Cyrl": "тўлдириб қўймоқ",
+        "ru": "пополнять"
+      },
+      "pron": {
+        "uz": "che-u-da",
+        "uz-Cyrl": "че-у-да",
+        "ru": "чэ-у-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bufet-besteck",
+      "slug": "besteck",
+      "term": "수저",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "qoshiq-sanchqi (oshxona anjomi)",
+        "uz-Cyrl": "қошиқ-санчқи (ошхона анжоми)",
+        "ru": "столовые приборы"
+      },
+      "pron": {
+        "uz": "su-jo",
+        "uz-Cyrl": "су-жо",
+        "ru": "су-джо"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-besteck.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-tischdecke",
+      "slug": "tischdecke",
+      "term": "식탁보",
+      "icon": "home",
+      "tr": {
+        "uz": "dasturxon",
+        "uz-Cyrl": "дастурхон",
+        "ru": "скатерть"
+      },
+      "pron": {
+        "uz": "sik-tak-ppoʻ",
+        "uz-Cyrl": "сик-так-ппў",
+        "ru": "сик-так-ппо"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-tischdecke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-eindecken",
+      "slug": "eindecken",
+      "term": "상을 차리다",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "stolni bezatmoq (servirovka)",
+        "uz-Cyrl": "столни безатмоқ (сервировка)",
+        "ru": "накрывать на стол"
+      },
+      "pron": {
+        "uz": "sang-eul cha-ri-da",
+        "uz-Cyrl": "санг-эул ча-ри-да",
+        "ru": "санг-ыл ча-ри-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bufet-warmhalteplatte",
+      "slug": "warmhalteplatte",
+      "term": "보온판",
+      "icon": "flame",
+      "tr": {
+        "uz": "isitib turuvchi plita",
+        "uz-Cyrl": "иситиб турувчи плита",
+        "ru": "подогревательная плита"
+      },
+      "pron": {
+        "uz": "boʻ-oʻn-pan",
+        "uz-Cyrl": "бў-ўн-пан",
+        "ru": "бо-он-пан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-warmhalteplatte.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-veranstaltung",
+      "slug": "veranstaltung",
+      "term": "행사",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "tadbir",
+        "uz-Cyrl": "тадбир",
+        "ru": "мероприятие"
+      },
+      "pron": {
+        "uz": "heng-sa",
+        "uz-Cyrl": "ҳенг-са",
+        "ru": "хэнг-са"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-veranstaltung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-saal",
+      "slug": "saal",
+      "term": "홀",
+      "icon": "building",
+      "tr": {
+        "uz": "zal",
+        "uz-Cyrl": "зал",
+        "ru": "зал"
+      },
+      "pron": {
+        "uz": "hoʻl",
+        "uz-Cyrl": "ҳўл",
+        "ru": "хол"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-saal.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-hochzeit",
+      "slug": "hochzeit",
+      "term": "결혼식",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "toʻy",
+        "uz-Cyrl": "тўй",
+        "ru": "свадьба"
+      },
+      "pron": {
+        "uz": "gyol-hoʻn-sik",
+        "uz-Cyrl": "гёл-ҳўн-сик",
+        "ru": "гёл-хон-сик"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-hochzeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-broetchen",
+      "slug": "broetchen",
+      "term": "작은 빵",
+      "icon": "cookie",
+      "tr": {
+        "uz": "bulochka",
+        "uz-Cyrl": "булочка",
+        "ru": "булочка"
+      },
+      "pron": {
+        "uz": "ja-geun ppang",
+        "uz-Cyrl": "жа-гэун ппанг",
+        "ru": "джа-гын ппанг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-broetchen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-marmelade",
+      "slug": "marmelade",
+      "term": "잼",
+      "icon": "grape",
+      "tr": {
+        "uz": "murabbo",
+        "uz-Cyrl": "мураббо",
+        "ru": "джем"
+      },
+      "pron": {
+        "uz": "jem",
+        "uz-Cyrl": "жем",
+        "ru": "джэм"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-marmelade.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-ruehrei",
+      "slug": "ruehrei",
+      "term": "스크램블드 에그",
+      "icon": "egg",
+      "tr": {
+        "uz": "quymoq (tuxum)",
+        "uz-Cyrl": "қуймоқ (тухум)",
+        "ru": "яичница-болтунья"
+      },
+      "pron": {
+        "uz": "seu-keu-rem-beul-deu e-geu",
+        "uz-Cyrl": "сэу-кэу-рем-бэул-дэу э-гэу",
+        "ru": "сы-кы-рэм-был-ды э-гы"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-ruehrei.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-joghurt",
+      "slug": "joghurt",
+      "term": "요구르트",
+      "icon": "milk",
+      "tr": {
+        "uz": "yogurt",
+        "uz-Cyrl": "йогурт",
+        "ru": "йогурт"
+      },
+      "pron": {
+        "uz": "yoʻ-gu-reu-teu",
+        "uz-Cyrl": "йў-гу-рэу-тэу",
+        "ru": "ё-гу-ры-ты"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-joghurt.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-abraeumen",
+      "slug": "abraeumen",
+      "term": "상을 치우다",
+      "icon": "trash",
+      "tr": {
+        "uz": "stolni yigʻishtirmoq",
+        "uz-Cyrl": "столни йиғиштирмоқ",
+        "ru": "убирать со стола"
+      },
+      "pron": {
+        "uz": "sang-eul chi-u-da",
+        "uz-Cyrl": "санг-эул чи-у-да",
+        "ru": "санг-ыл чи-у-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bufet-schild",
+      "slug": "schild",
+      "term": "안내판",
+      "icon": "file-text",
+      "tr": {
+        "uz": "yorliq (tablichka)",
+        "uz-Cyrl": "ёрлиқ (табличка)",
+        "ru": "табличка"
+      },
+      "pron": {
+        "uz": "an-ne-pan",
+        "uz-Cyrl": "ан-не-пан",
+        "ru": "ан-нэ-пан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-schild.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-bestellung",
+      "slug": "bestellung",
+      "term": "주문",
+      "icon": "receipt",
+      "tr": {
+        "uz": "buyurtma",
+        "uz-Cyrl": "буюртма",
+        "ru": "заказ"
+      },
+      "pron": {
+        "uz": "ju-mun",
+        "uz-Cyrl": "жу-мун",
+        "ru": "джу-мун"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-bestellung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-hauptgericht",
+      "slug": "hauptgericht",
+      "term": "메인 요리",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "asosiy taom",
+        "uz-Cyrl": "асосий таом",
+        "ru": "основное блюдо"
+      },
+      "pron": {
+        "uz": "me-in yoʻ-ri",
+        "uz-Cyrl": "ме-ин йў-ри",
+        "ru": "мэ-ин ё-ри"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-hauptgericht.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-beilage",
+      "slug": "beilage",
+      "term": "곁들이 음식",
+      "icon": "salad",
+      "tr": {
+        "uz": "garnir",
+        "uz-Cyrl": "гарнир",
+        "ru": "гарнир"
+      },
+      "pron": {
+        "uz": "gyot-tteu-ri eum-sik",
+        "uz-Cyrl": "гёт-ттэу-ри эум-сик",
+        "ru": "гёт-тты-ри ым-сик"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-beilage.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-tagesgericht",
+      "slug": "tagesgericht",
+      "term": "오늘의 요리",
+      "icon": "chef-hat",
+      "tr": {
+        "uz": "kunning taomi",
+        "uz-Cyrl": "куннинг таоми",
+        "ru": "блюдо дня"
+      },
+      "pron": {
+        "uz": "oʻ-neu-rui yoʻ-ri",
+        "uz-Cyrl": "ў-нэу-руи йў-ри",
+        "ru": "о-ны-рый ё-ри"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-tagesgericht.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-vegetarisch",
+      "slug": "vegetarisch",
+      "term": "채식의",
+      "icon": "leaf",
+      "tr": {
+        "uz": "vegetarian (goʻshtsiz)",
+        "uz-Cyrl": "вегетариан (гўштсиз)",
+        "ru": "вегетарианский"
+      },
+      "pron": {
+        "uz": "che-si-gui",
+        "uz-Cyrl": "че-си-гуи",
+        "ru": "чэ-си-гый"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-buyurtma-empfehlen",
+      "slug": "empfehlen",
+      "term": "추천하다",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "tavsiya qilmoq",
+        "uz-Cyrl": "тавсия қилмоқ",
+        "ru": "рекомендовать"
+      },
+      "pron": {
+        "uz": "chu-chon-ha-da",
+        "uz-Cyrl": "чу-чон-ҳа-да",
+        "ru": "чу-чон-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-buyurtma-haben-sie-schon-gewaehlt",
+      "slug": "haben-sie-schon-gewaehlt",
+      "term": "주문하시겠어요?",
+      "icon": "messages",
+      "tr": {
+        "uz": "Tanlab boʻldingizmi?",
+        "uz-Cyrl": "Танлаб бўлдингизми?",
+        "ru": "Вы уже выбрали?"
+      },
+      "pron": {
+        "uz": "ju-mun-ha-si-ge-sso-yoʻ?",
+        "uz-Cyrl": "жу-мун-ҳа-си-ге-ссо-йў?",
+        "ru": "джу-мун-ха-си-гэ-ссо-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-buyurtma-portion",
+      "slug": "portion",
+      "term": "1인분",
+      "icon": "bowl",
+      "tr": {
+        "uz": "porsiya",
+        "uz-Cyrl": "порция",
+        "ru": "порция"
+      },
+      "pron": {
+        "uz": "1-in-bun",
+        "uz-Cyrl": "1-ин-бун",
+        "ru": "1-ин-бун"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-portion.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-scharf",
+      "slug": "scharf",
+      "term": "매운",
+      "icon": "flame",
+      "tr": {
+        "uz": "achchiq",
+        "uz-Cyrl": "аччиқ",
+        "ru": "острый"
+      },
+      "pron": {
+        "uz": "me-un",
+        "uz-Cyrl": "ме-ун",
+        "ru": "мэ-ун"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-buyurtma-kellner",
+      "slug": "kellner",
+      "term": "웨이터",
+      "icon": "user",
+      "tr": {
+        "uz": "ofitsiant",
+        "uz-Cyrl": "официант",
+        "ru": "официант"
+      },
+      "pron": {
+        "uz": "ve-i-to",
+        "uz-Cyrl": "ве-и-то",
+        "ru": "вэ-и-то"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-kellner.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-kellnerin",
+      "slug": "kellnerin",
+      "term": "웨이트리스",
+      "icon": "woman",
+      "tr": {
+        "uz": "ofitsiant (ayol)",
+        "uz-Cyrl": "официант (аёл)",
+        "ru": "официантка"
+      },
+      "pron": {
+        "uz": "ve-i-teu-ri-seu",
+        "uz-Cyrl": "ве-и-тэу-ри-сэу",
+        "ru": "вэ-и-ты-ри-сы"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-kellnerin.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-bon",
+      "slug": "bon",
+      "term": "주문서",
+      "icon": "receipt",
+      "tr": {
+        "uz": "buyurtma cheki (oshxonaga)",
+        "uz-Cyrl": "буюртма чеки (ошхонага)",
+        "ru": "чек заказа (на кухню)"
+      },
+      "pron": {
+        "uz": "ju-mun-so",
+        "uz-Cyrl": "жу-мун-со",
+        "ru": "джу-мун-со"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-bon.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-servieren",
+      "slug": "servieren",
+      "term": "서빙하다",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "(taomni) tortmoq",
+        "uz-Cyrl": "(таомни) тортмоқ",
+        "ru": "подавать (блюдо)"
+      },
+      "pron": {
+        "uz": "so-bing-ha-da",
+        "uz-Cyrl": "со-бинг-ҳа-да",
+        "ru": "со-бинг-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-buyurtma-kommt-sofort",
+      "slug": "kommt-sofort",
+      "term": "바로 갖다 드릴게요!",
+      "icon": "clock",
+      "tr": {
+        "uz": "Hozir keladi!",
+        "uz-Cyrl": "Ҳозир келади!",
+        "ru": "Сейчас принесу!"
+      },
+      "pron": {
+        "uz": "ba-roʻ gat-tta deu-ril-ge-yoʻ!",
+        "uz-Cyrl": "ба-рў гат-тта дэу-рил-ге-йў!",
+        "ru": "ба-ро гат-тта ды-рил-гэ-ё!"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-buyurtma-hat-es-geschmeckt",
+      "slug": "hat-es-geschmeckt",
+      "term": "맛있게 드셨어요?",
+      "icon": "mood-smile",
+      "tr": {
+        "uz": "Mazali boʻldimi?",
+        "uz-Cyrl": "Мазали бўлдими?",
+        "ru": "Вам понравилось?"
+      },
+      "pron": {
+        "uz": "ma-sit-kke deu-syo-sso-yoʻ?",
+        "uz-Cyrl": "ма-сит-кке дэу-сё-ссо-йў?",
+        "ru": "ма-сит-ккэ ды-сё-ссо-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-allergen-allergen",
+      "slug": "allergen",
+      "term": "알레르기 유발 물질",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "allergen",
+        "uz-Cyrl": "аллерген",
+        "ru": "аллерген"
+      },
+      "pron": {
+        "uz": "al-le-reu-gi yu-bal mul-jil",
+        "uz-Cyrl": "ал-ле-рэу-ги ю-бал мул-жил",
+        "ru": "ал-лэ-ры-ги ю-бал мул-джил"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-allergen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-nuss",
+      "slug": "nuss",
+      "term": "견과류",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "yongʻoq",
+        "uz-Cyrl": "ёнғоқ",
+        "ru": "орех"
+      },
+      "pron": {
+        "uz": "gyon-gva-ryu",
+        "uz-Cyrl": "гён-гва-рю",
+        "ru": "гён-гва-рю"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-nuss.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-erdnuss",
+      "slug": "erdnuss",
+      "term": "땅콩",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "yeryongʻoq",
+        "uz-Cyrl": "ерёнғоқ",
+        "ru": "арахис"
+      },
+      "pron": {
+        "uz": "ttang-koʻng",
+        "uz-Cyrl": "ттанг-кўнг",
+        "ru": "ттанг-конг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-erdnuss.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-gluten",
+      "slug": "gluten",
+      "term": "글루텐",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "gluten (bugʻdoy oqsili)",
+        "uz-Cyrl": "глютен (буғдой оқсили)",
+        "ru": "глютен"
+      },
+      "pron": {
+        "uz": "geul-lu-ten",
+        "uz-Cyrl": "гэул-лу-тен",
+        "ru": "гыл-лу-тэн"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-gluten.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-laktose",
+      "slug": "laktose",
+      "term": "유당",
+      "icon": "milk",
+      "tr": {
+        "uz": "laktoza (sut shakari)",
+        "uz-Cyrl": "лактоза (сут шакари)",
+        "ru": "лактоза"
+      },
+      "pron": {
+        "uz": "yu-dang",
+        "uz-Cyrl": "ю-данг",
+        "ru": "ю-данг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-laktose.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-glutenfrei",
+      "slug": "glutenfrei",
+      "term": "글루텐 프리",
+      "icon": "check",
+      "tr": {
+        "uz": "glutensiz",
+        "uz-Cyrl": "глютенсиз",
+        "ru": "без глютена"
+      },
+      "pron": {
+        "uz": "geul-lu-ten peu-ri",
+        "uz-Cyrl": "гэул-лу-тен пэу-ри",
+        "ru": "гыл-лу-тэн пы-ри"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-allergen-laktosefrei",
+      "slug": "laktosefrei",
+      "term": "유당 없는",
+      "icon": "milk",
+      "tr": {
+        "uz": "laktozasiz",
+        "uz-Cyrl": "лактозасиз",
+        "ru": "без лактозы"
+      },
+      "pron": {
+        "uz": "yu-dang om-neun",
+        "uz-Cyrl": "ю-данг ом-нэун",
+        "ru": "ю-данг ом-нын"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-allergen-enthalten",
+      "slug": "enthalten",
+      "term": "들어 있다",
+      "icon": "file-text",
+      "tr": {
+        "uz": "tarkibida boʻlmoq",
+        "uz-Cyrl": "таркибида бўлмоқ",
+        "ru": "содержать"
+      },
+      "pron": {
+        "uz": "deu-ro it-tta",
+        "uz-Cyrl": "дэу-ро ит-тта",
+        "ru": "ды-ро ит-тта"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-allergen-zutat",
+      "slug": "zutat",
+      "term": "재료",
+      "icon": "file-text",
+      "tr": {
+        "uz": "masalliq (tarkibiy qism)",
+        "uz-Cyrl": "масаллиқ (таркибий қисм)",
+        "ru": "ингредиент"
+      },
+      "pron": {
+        "uz": "je-ryoʻ",
+        "uz-Cyrl": "же-рйў",
+        "ru": "джэ-рё"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-zutat.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-enthaelt-das-nuesse",
+      "slug": "enthaelt-das-nuesse",
+      "term": "이거 견과류 들어 있어요?",
+      "icon": "help",
+      "tr": {
+        "uz": "Bunda yongʻoq bormi?",
+        "uz-Cyrl": "Бунда ёнғоқ борми?",
+        "ru": "Здесь есть орехи?"
+      },
+      "pron": {
+        "uz": "i-go gyon-gva-ryu deu-ro i-sso-yoʻ?",
+        "uz-Cyrl": "и-го гён-гва-рю дэу-ро и-ссо-йў?",
+        "ru": "и-го гён-гва-рю ды-ро и-ссо-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-allergen-der-gast-ist-allergisch",
+      "slug": "der-gast-ist-allergisch",
+      "term": "손님이 알레르기가 있어요.",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "Mehmonning allergiyasi bor.",
+        "uz-Cyrl": "Меҳмоннинг аллергияси бор.",
+        "ru": "У гостя аллергия."
+      },
+      "pron": {
+        "uz": "soʻn-ni-mi al-le-reu-gi-ga i-sso-yoʻ.",
+        "uz-Cyrl": "сўн-ни-ми ал-ле-рэу-ги-га и-ссо-йў.",
+        "ru": "сон-ни-ми ал-лэ-ры-ги-га и-ссо-ё."
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-allergen-sellerie",
+      "slug": "sellerie",
+      "term": "셀러리",
+      "icon": "leaf",
+      "tr": {
+        "uz": "selderey",
+        "uz-Cyrl": "сельдерей",
+        "ru": "сельдерей"
+      },
+      "pron": {
+        "uz": "sel-lo-ri",
+        "uz-Cyrl": "сел-ло-ри",
+        "ru": "сэл-ло-ри"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-sellerie.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-sesam",
+      "slug": "sesam",
+      "term": "참깨",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "kunjut",
+        "uz-Cyrl": "кунжут",
+        "ru": "кунжут"
+      },
+      "pron": {
+        "uz": "cham-kke",
+        "uz-Cyrl": "чам-кке",
+        "ru": "чам-ккэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-sesam.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-getrennt",
+      "slug": "getrennt",
+      "term": "따로",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "alohida",
+        "uz-Cyrl": "алоҳида",
+        "ru": "отдельно"
+      },
+      "pron": {
+        "uz": "tta-roʻ",
+        "uz-Cyrl": "тта-рў",
+        "ru": "тта-ро"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-allergen-atemnot",
+      "slug": "atemnot",
+      "term": "호흡 곤란",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "nafas qisishi",
+        "uz-Cyrl": "нафас қисиши",
+        "ru": "удушье (одышка)"
+      },
+      "pron": {
+        "uz": "hoʻ-heup goʻl-lan",
+        "uz-Cyrl": "ҳў-ҳэуп гўл-лан",
+        "ru": "хо-хып гол-лан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-atemnot.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-spuelen",
+      "slug": "spuelen",
+      "term": "설거지하다",
+      "icon": "droplet",
+      "tr": {
+        "uz": "(idish) yuvmoq",
+        "uz-Cyrl": "(идиш) ювмоқ",
+        "ru": "мыть (посуду)"
+      },
+      "pron": {
+        "uz": "sol-go-ji-ha-da",
+        "uz-Cyrl": "сол-го-жи-ҳа-да",
+        "ru": "сол-го-джи-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-spuele",
+      "slug": "spuele",
+      "term": "개수대",
+      "icon": "droplet",
+      "tr": {
+        "uz": "yuvish chanogʻi (rakovina)",
+        "uz-Cyrl": "ювиш чаноғи (раковина)",
+        "ru": "мойка (раковина)"
+      },
+      "pron": {
+        "uz": "ge-su-de",
+        "uz-Cyrl": "ге-су-де",
+        "ru": "гэ-су-дэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-spuele.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-geschirr",
+      "slug": "geschirr",
+      "term": "식기",
+      "icon": "bowl",
+      "tr": {
+        "uz": "idish-tovoq",
+        "uz-Cyrl": "идиш-товоқ",
+        "ru": "посуда"
+      },
+      "pron": {
+        "uz": "sik-kki",
+        "uz-Cyrl": "сик-кки",
+        "ru": "сик-кки"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-geschirr.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-abtrocknen",
+      "slug": "abtrocknen",
+      "term": "물기를 닦다",
+      "icon": "check",
+      "tr": {
+        "uz": "quritib artmoq",
+        "uz-Cyrl": "қуритиб артмоқ",
+        "ru": "вытирать насухо"
+      },
+      "pron": {
+        "uz": "mul-gi-reul dak-tta",
+        "uz-Cyrl": "мул-ги-рэул дак-тта",
+        "ru": "мул-ги-рыл дак-тта"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-geschirrtuch",
+      "slug": "geschirrtuch",
+      "term": "행주",
+      "icon": "square",
+      "tr": {
+        "uz": "idish sochiq",
+        "uz-Cyrl": "идиш сочиқ",
+        "ru": "кухонное полотенце"
+      },
+      "pron": {
+        "uz": "heng-ju",
+        "uz-Cyrl": "ҳенг-жу",
+        "ru": "хэнг-джу"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-geschirrtuch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-schwamm",
+      "slug": "schwamm",
+      "term": "수세미",
+      "icon": "square",
+      "tr": {
+        "uz": "gubka",
+        "uz-Cyrl": "губка",
+        "ru": "губка"
+      },
+      "pron": {
+        "uz": "su-se-mi",
+        "uz-Cyrl": "су-се-ми",
+        "ru": "су-сэ-ми"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-schwamm.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-heiss",
+      "slug": "heiss",
+      "term": "뜨거운",
+      "icon": "flame",
+      "tr": {
+        "uz": "qaynoq (juda issiq)",
+        "uz-Cyrl": "қайноқ (жуда иссиқ)",
+        "ru": "горячий"
+      },
+      "pron": {
+        "uz": "tteu-go-un",
+        "uz-Cyrl": "ттэу-го-ун",
+        "ru": "тты-го-ун"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-regal",
+      "slug": "regal",
+      "term": "선반",
+      "icon": "square",
+      "tr": {
+        "uz": "javon",
+        "uz-Cyrl": "жавон",
+        "ru": "полка (стеллаж)"
+      },
+      "pron": {
+        "uz": "son-ban",
+        "uz-Cyrl": "сон-бан",
+        "ru": "сон-бан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-regal.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-stapeln",
+      "slug": "stapeln",
+      "term": "쌓다",
+      "icon": "repeat",
+      "tr": {
+        "uz": "taxlamoq (ustma-ust)",
+        "uz-Cyrl": "тахламоқ (устма-уст)",
+        "ru": "складывать стопкой"
+      },
+      "pron": {
+        "uz": "ssa-ta",
+        "uz-Cyrl": "сса-та",
+        "ru": "сса-та"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-korb",
+      "slug": "korb",
+      "term": "바구니",
+      "icon": "square",
+      "tr": {
+        "uz": "savat",
+        "uz-Cyrl": "сават",
+        "ru": "корзина"
+      },
+      "pron": {
+        "uz": "ba-gu-ni",
+        "uz-Cyrl": "ба-гу-ни",
+        "ru": "ба-гу-ни"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-korb.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-scherbe",
+      "slug": "scherbe",
+      "term": "깨진 조각",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "siniq boʻlak",
+        "uz-Cyrl": "синиқ бўлак",
+        "ru": "осколок"
+      },
+      "pron": {
+        "uz": "kke-jin joʻ-gak",
+        "uz-Cyrl": "кке-жин жў-гак",
+        "ru": "ккэ-джин джо-гак"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-scherbe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-zerbrechen",
+      "slug": "zerbrechen",
+      "term": "깨지다",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "sinmoq",
+        "uz-Cyrl": "синмоқ",
+        "ru": "разбиться"
+      },
+      "pron": {
+        "uz": "kke-ji-da",
+        "uz-Cyrl": "кке-жи-да",
+        "ru": "ккэ-джи-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-einweichen",
+      "slug": "einweichen",
+      "term": "불리다",
+      "icon": "droplet",
+      "tr": {
+        "uz": "ivitib qoʻymoq",
+        "uz-Cyrl": "ивитиб қўймоқ",
+        "ru": "замачивать"
+      },
+      "pron": {
+        "uz": "bul-li-da",
+        "uz-Cyrl": "бул-ли-да",
+        "ru": "бул-ли-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-gummihandschuh",
+      "slug": "gummihandschuh",
+      "term": "고무장갑",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "rezina qoʻlqop",
+        "uz-Cyrl": "резина қўлқоп",
+        "ru": "резиновая перчатка"
+      },
+      "pron": {
+        "uz": "goʻ-mu-jang-gap",
+        "uz-Cyrl": "гў-му-жанг-гап",
+        "ru": "го-му-джанг-гап"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-gummihandschuh.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-verstopft",
+      "slug": "verstopft",
+      "term": "막힌",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "tiqilib qolgan",
+        "uz-Cyrl": "тиқилиб қолган",
+        "ru": "засорённый"
+      },
+      "pron": {
+        "uz": "ma-kin",
+        "uz-Cyrl": "ма-кин",
+        "ru": "ма-кин"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-qabulxona-einchecken",
+      "slug": "einchecken",
+      "term": "체크인하다",
+      "icon": "door-enter",
+      "tr": {
+        "uz": "roʻyxatdan oʻtib joylashmoq",
+        "uz-Cyrl": "рўйхатдан ўтиб жойлашмоқ",
+        "ru": "заселяться"
+      },
+      "pron": {
+        "uz": "che-keu-in-ha-da",
+        "uz-Cyrl": "че-кэу-ин-ҳа-да",
+        "ru": "чэ-кы-ин-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-qabulxona-schluesselkarte",
+      "slug": "schluesselkarte",
+      "term": "카드 키",
+      "icon": "key",
+      "tr": {
+        "uz": "kalit-karta",
+        "uz-Cyrl": "калит-карта",
+        "ru": "ключ-карта"
+      },
+      "pron": {
+        "uz": "ka-deu ki",
+        "uz-Cyrl": "ка-дэу ки",
+        "ru": "ка-ды ки"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-schluesselkarte.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-meldeschein",
+      "slug": "meldeschein",
+      "term": "숙박 등록 카드",
+      "icon": "file-text",
+      "tr": {
+        "uz": "mehmonning roʻyxat varaqasi",
+        "uz-Cyrl": "меҳмоннинг рўйхат варақаси",
+        "ru": "регистрационная карта гостя"
+      },
+      "pron": {
+        "uz": "suk-ppak deung-noʻk ka-deu",
+        "uz-Cyrl": "сук-ппак дэунг-нўк ка-дэу",
+        "ru": "сук-ппак дынг-нок ка-ды"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-meldeschein.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-uebernachtung",
+      "slug": "uebernachtung",
+      "term": "숙박",
+      "icon": "bed",
+      "tr": {
+        "uz": "tunash (tunab qolish)",
+        "uz-Cyrl": "тунаш (тунаб қолиш)",
+        "ru": "ночёвка (проживание)"
+      },
+      "pron": {
+        "uz": "suk-ppak",
+        "uz-Cyrl": "сук-ппак",
+        "ru": "сук-ппак"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-uebernachtung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-nacht",
+      "slug": "nacht",
+      "term": "밤",
+      "icon": "moon-stars",
+      "tr": {
+        "uz": "tun (kecha)",
+        "uz-Cyrl": "тун (кеча)",
+        "ru": "ночь"
+      },
+      "pron": {
+        "uz": "bam",
+        "uz-Cyrl": "бам",
+        "ru": "бам"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-nacht.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-ausgebucht",
+      "slug": "ausgebucht",
+      "term": "만실",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "hamma joy band",
+        "uz-Cyrl": "ҳамма жой банд",
+        "ru": "всё забронировано"
+      },
+      "pron": {
+        "uz": "man-sil",
+        "uz-Cyrl": "ман-сил",
+        "ru": "ман-сил"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-qabulxona-ist-noch-ein-zimmer-frei",
+      "slug": "ist-noch-ein-zimmer-frei",
+      "term": "빈방 있어요?",
+      "icon": "help",
+      "tr": {
+        "uz": "Boʻsh xona bormi?",
+        "uz-Cyrl": "Бўш хона борми?",
+        "ru": "Есть свободный номер?"
+      },
+      "pron": {
+        "uz": "bin-bang i-sso-yoʻ?",
+        "uz-Cyrl": "бин-банг и-ссо-йў?",
+        "ru": "бин-банг и-ссо-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-qabulxona-aufzug",
+      "slug": "aufzug",
+      "term": "엘리베이터",
+      "icon": "building",
+      "tr": {
+        "uz": "lift",
+        "uz-Cyrl": "лифт",
+        "ru": "лифт"
+      },
+      "pron": {
+        "uz": "el-li-be-i-to",
+        "uz-Cyrl": "эл-ли-бе-и-то",
+        "ru": "эл-ли-бэ-и-то"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-aufzug.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-stockwerk",
+      "slug": "stockwerk",
+      "term": "층",
+      "icon": "building",
+      "tr": {
+        "uz": "qavat",
+        "uz-Cyrl": "қават",
+        "ru": "этаж"
+      },
+      "pron": {
+        "uz": "cheung",
+        "uz-Cyrl": "чэунг",
+        "ru": "чынг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-stockwerk.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-weckruf",
+      "slug": "weckruf",
+      "term": "모닝콜",
+      "icon": "sunrise",
+      "tr": {
+        "uz": "uygʻotish qoʻngʻirogʻi",
+        "uz-Cyrl": "уйғотиш қўнғироғи",
+        "ru": "звонок-будильник"
+      },
+      "pron": {
+        "uz": "moʻ-ning-koʻl",
+        "uz-Cyrl": "мў-нинг-кўл",
+        "ru": "мо-нинг-кол"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-weckruf.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-wlan",
+      "slug": "wlan",
+      "term": "와이파이",
+      "icon": "world",
+      "tr": {
+        "uz": "Wi-Fi (simsiz internet)",
+        "uz-Cyrl": "Wi-Fi (симсиз интернет)",
+        "ru": "Wi-Fi"
+      },
+      "pron": {
+        "uz": "va-i-pa-i",
+        "uz-Cyrl": "ва-и-па-и",
+        "ru": "ва-и-па-и"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-wlan.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-passwort",
+      "slug": "passwort",
+      "term": "비밀번호",
+      "icon": "key",
+      "tr": {
+        "uz": "parol",
+        "uz-Cyrl": "пароль",
+        "ru": "пароль"
+      },
+      "pron": {
+        "uz": "bi-mil-bon-hoʻ",
+        "uz-Cyrl": "би-мил-бон-ҳў",
+        "ru": "би-мил-бон-хо"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-passwort.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-ausweis",
+      "slug": "ausweis",
+      "term": "신분증",
+      "icon": "id",
+      "tr": {
+        "uz": "shaxsni tasdiqlovchi hujjat",
+        "uz-Cyrl": "шахсни тасдиқловчи ҳужжат",
+        "ru": "удостоверение личности"
+      },
+      "pron": {
+        "uz": "sin-bun-jeung",
+        "uz-Cyrl": "син-бун-жэунг",
+        "ru": "син-бун-джынг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-ausweis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-buchung",
+      "slug": "buchung",
+      "term": "예약",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "bron",
+        "uz-Cyrl": "брон",
+        "ru": "бронирование"
+      },
+      "pron": {
+        "uz": "ye-yak",
+        "uz-Cyrl": "е-як",
+        "ru": "е-як"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-buchung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-wie-lange-bleiben-sie",
+      "slug": "wie-lange-bleiben-sie",
+      "term": "며칠 묵으세요?",
+      "icon": "clock",
+      "tr": {
+        "uz": "Qancha qolasiz?",
+        "uz-Cyrl": "Қанча қоласиз?",
+        "ru": "Как долго вы пробудете?"
+      },
+      "pron": {
+        "uz": "myo-chil mu-geu-se-yoʻ?",
+        "uz-Cyrl": "мё-чил му-гэу-се-йў?",
+        "ru": "мё-чил му-гы-сэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-oshxona-backblech",
+      "slug": "backblech",
+      "term": "오븐 팬",
+      "icon": "square",
+      "tr": {
+        "uz": "protiven (pishirish tunukasi)",
+        "uz-Cyrl": "противен (пишириш тунукаси)",
+        "ru": "противень"
+      },
+      "pron": {
+        "uz": "oʻ-beun pen",
+        "uz-Cyrl": "ў-бэун пен",
+        "ru": "о-бын пэн"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-backblech.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-schaelen",
+      "slug": "schaelen",
+      "term": "껍질을 벗기다",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "poʻstini archimoq",
+        "uz-Cyrl": "пўстини арчимоқ",
+        "ru": "чистить (от кожуры)"
+      },
+      "pron": {
+        "uz": "kkop-jji-reul bot-kki-da",
+        "uz-Cyrl": "ккоп-жжи-рэул бот-кки-да",
+        "ru": "ккоп-ччи-рыл бот-кки-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-oshxona-deckel",
+      "slug": "deckel",
+      "term": "뚜껑",
+      "icon": "soup",
+      "tr": {
+        "uz": "qopqoq",
+        "uz-Cyrl": "қопқоқ",
+        "ru": "крышка"
+      },
+      "pron": {
+        "uz": "ttu-kkong",
+        "uz-Cyrl": "тту-кконг",
+        "ru": "тту-кконг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-deckel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-oshxona-anbrennen",
+      "slug": "anbrennen",
+      "term": "타다",
+      "icon": "flame",
+      "tr": {
+        "uz": "kuyib qolmoq (tagiga olmoq)",
+        "uz-Cyrl": "куйиб қолмоқ (тагига олмоқ)",
+        "ru": "пригорать"
+      },
+      "pron": {
+        "uz": "ta-da",
+        "uz-Cyrl": "та-да",
+        "ru": "та-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-oshxona-koch",
+      "slug": "koch",
+      "term": "요리사",
+      "icon": "chef-hat",
+      "tr": {
+        "uz": "oshpaz",
+        "uz-Cyrl": "ошпаз",
+        "ru": "повар"
+      },
+      "pron": {
+        "uz": "yoʻ-ri-sa",
+        "uz-Cyrl": "йў-ри-са",
+        "ru": "ё-ри-са"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "oshxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/oshxona-koch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-serviette",
+      "slug": "serviette",
+      "term": "냅킨",
+      "icon": "square",
+      "tr": {
+        "uz": "salfetka",
+        "uz-Cyrl": "салфетка",
+        "ru": "салфетка"
+      },
+      "pron": {
+        "uz": "nep-kin",
+        "uz-Cyrl": "неп-кин",
+        "ru": "нэп-кин"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-serviette.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-ist-hier-noch-frei",
+      "slug": "ist-hier-noch-frei",
+      "term": "여기 비어 있어요?",
+      "icon": "armchair",
+      "tr": {
+        "uz": "Bu yer boʻshmi?",
+        "uz-Cyrl": "Бу ер бўшми?",
+        "ru": "Здесь свободно?"
+      },
+      "pron": {
+        "uz": "yo-gi bi-o i-sso-yoʻ?",
+        "uz-Cyrl": "ё-ги би-о и-ссо-йў?",
+        "ru": "ё-ги би-о и-ссо-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-xizmat-zusammen-oder-getrennt",
+      "slug": "zusammen-oder-getrennt",
+      "term": "같이 계산하세요, 따로 하세요?",
+      "icon": "receipt",
+      "tr": {
+        "uz": "Birga toʻlaysizmi yoki alohida?",
+        "uz-Cyrl": "Бирга тўлайсизми ёки алоҳида?",
+        "ru": "Вместе или раздельно?"
+      },
+      "pron": {
+        "uz": "ga-ti ge-san-ha-se-yoʻ, tta-roʻ ha-se-yoʻ?",
+        "uz-Cyrl": "га-ти ге-сан-ҳа-се-йў, тта-рў ҳа-се-йў?",
+        "ru": "га-ти гэ-сан-ха-сэ-ё, тта-ро ха-сэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-xizmat-stammgast",
+      "slug": "stammgast",
+      "term": "단골손님",
+      "icon": "user",
+      "tr": {
+        "uz": "doimiy mehmon",
+        "uz-Cyrl": "доимий меҳмон",
+        "ru": "постоянный гость"
+      },
+      "pron": {
+        "uz": "dan-goʻl-soʻn-nim",
+        "uz-Cyrl": "дан-гўл-сўн-ним",
+        "ru": "дан-гол-сон-ним"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-stammgast.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xizmat-terrasse",
+      "slug": "terrasse",
+      "term": "테라스",
+      "icon": "sun",
+      "tr": {
+        "uz": "ayvon (ochiq maydoncha)",
+        "uz-Cyrl": "айвон (очиқ майдонча)",
+        "ru": "терраса"
+      },
+      "pron": {
+        "uz": "te-ra-seu",
+        "uz-Cyrl": "те-ра-сэу",
+        "ru": "тэ-ра-сы"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "xizmat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-terrasse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-kerntemperatur",
+      "slug": "kerntemperatur",
+      "term": "중심 온도",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "ichki harorat (taom markazida)",
+        "uz-Cyrl": "ички ҳарорат (таом марказида)",
+        "ru": "температура внутри продукта"
+      },
+      "pron": {
+        "uz": "jung-sim oʻn-doʻ",
+        "uz-Cyrl": "жунг-сим ўн-дў",
+        "ru": "джунг-сим он-до"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-kerntemperatur.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-thermometer",
+      "slug": "thermometer",
+      "term": "온도계",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "termometr",
+        "uz-Cyrl": "термометр",
+        "ru": "термометр"
+      },
+      "pron": {
+        "uz": "oʻn-doʻ-ge",
+        "uz-Cyrl": "ўн-дў-ге",
+        "ru": "он-до-гэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-thermometer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-verdorben",
+      "slug": "verdorben",
+      "term": "상한",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "buzilgan (aynigan)",
+        "uz-Cyrl": "бузилган (айниган)",
+        "ru": "испорченный"
+      },
+      "pron": {
+        "uz": "sang-han",
+        "uz-Cyrl": "санг-ҳан",
+        "ru": "санг-хан"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-gigiyena-arbeitskleidung",
+      "slug": "arbeitskleidung",
+      "term": "작업복",
+      "icon": "shirt",
+      "tr": {
+        "uz": "ish kiyimi",
+        "uz-Cyrl": "иш кийими",
+        "ru": "рабочая одежда"
+      },
+      "pron": {
+        "uz": "ja-gop-ppoʻk",
+        "uz-Cyrl": "жа-гоп-ппўк",
+        "ru": "джа-гоп-ппок"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-arbeitskleidung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-gigiyena-abdecken",
+      "slug": "abdecken",
+      "term": "덮다",
+      "icon": "square",
+      "tr": {
+        "uz": "yopib qoʻymoq",
+        "uz-Cyrl": "ёпиб қўймоқ",
+        "ru": "накрывать"
+      },
+      "pron": {
+        "uz": "dop-tta",
+        "uz-Cyrl": "доп-тта",
+        "ru": "доп-тта"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "gigiyena",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-zimmerservice",
+      "slug": "zimmerservice",
+      "term": "룸서비스",
+      "icon": "bed",
+      "tr": {
+        "uz": "xonaga xizmat (ovqat olib chiqish)",
+        "uz-Cyrl": "хонага хизмат (овқат олиб чиқиш)",
+        "ru": "обслуживание в номерах"
+      },
+      "pron": {
+        "uz": "rum-so-bi-seu",
+        "uz-Cyrl": "рум-со-би-сэу",
+        "ru": "рум-со-би-сы"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-zimmerservice.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-hotel",
+      "slug": "hotel",
+      "term": "호텔",
+      "icon": "building",
+      "tr": {
+        "uz": "mehmonxona",
+        "uz-Cyrl": "меҳмонхона",
+        "ru": "отель"
+      },
+      "pron": {
+        "uz": "hoʻ-tel",
+        "uz-Cyrl": "ҳў-тел",
+        "ru": "хо-тэл"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-hotel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-aussicht",
+      "slug": "aussicht",
+      "term": "전망",
+      "icon": "mountain",
+      "tr": {
+        "uz": "manzara",
+        "uz-Cyrl": "манзара",
+        "ru": "вид (из окна)"
+      },
+      "pron": {
+        "uz": "jon-mang",
+        "uz-Cyrl": "жон-манг",
+        "ru": "джон-манг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-aussicht.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-foehn",
+      "slug": "foehn",
+      "term": "헤어드라이어",
+      "icon": "wave-sine",
+      "tr": {
+        "uz": "fen (soch quritgich)",
+        "uz-Cyrl": "фен (соч қуритгич)",
+        "ru": "фен"
+      },
+      "pron": {
+        "uz": "he-o-deu-ra-i-o",
+        "uz-Cyrl": "ҳе-о-дэу-ра-и-о",
+        "ru": "хэ-о-ды-ра-и-о"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-foehn.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-mehmonxona-halbpension",
+      "slug": "halbpension",
+      "term": "하프 보드",
+      "icon": "coffee",
+      "tr": {
+        "uz": "yarim pansion (nonushta + kechki ovqat)",
+        "uz-Cyrl": "ярим пансион (нонушта + кечки овқат)",
+        "ru": "полупансион"
+      },
+      "pron": {
+        "uz": "ha-peu boʻ-deu",
+        "uz-Cyrl": "ҳа-пэу бў-дэу",
+        "ru": "ха-пы бо-ды"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "mehmonxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/mehmonxona-halbpension.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-moehre",
+      "slug": "moehre",
+      "term": "당근",
+      "icon": "leaf",
+      "tr": {
+        "uz": "sabzi",
+        "uz-Cyrl": "сабзи",
+        "ru": "морковь"
+      },
+      "pron": {
+        "uz": "dang-geun",
+        "uz-Cyrl": "данг-гэун",
+        "ru": "данг-гын"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-moehre.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-tomate",
+      "slug": "tomate",
+      "term": "토마토",
+      "icon": "salad",
+      "tr": {
+        "uz": "pomidor",
+        "uz-Cyrl": "помидор",
+        "ru": "помидор"
+      },
+      "pron": {
+        "uz": "toʻ-ma-toʻ",
+        "uz-Cyrl": "тў-ма-тў",
+        "ru": "то-ма-то"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-tomate.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-rindfleisch",
+      "slug": "rindfleisch",
+      "term": "소고기",
+      "icon": "meat",
+      "tr": {
+        "uz": "mol goʻshti",
+        "uz-Cyrl": "мол гўшти",
+        "ru": "говядина"
+      },
+      "pron": {
+        "uz": "soʻ-goʻ-gi",
+        "uz-Cyrl": "сў-гў-ги",
+        "ru": "со-го-ги"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-rindfleisch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-knoblauch",
+      "slug": "knoblauch",
+      "term": "마늘",
+      "icon": "leaf",
+      "tr": {
+        "uz": "sarimsoq",
+        "uz-Cyrl": "саримсоқ",
+        "ru": "чеснок"
+      },
+      "pron": {
+        "uz": "ma-neul",
+        "uz-Cyrl": "ма-нэул",
+        "ru": "ма-ныл"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-knoblauch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-masalliq-sahne",
+      "slug": "sahne",
+      "term": "생크림",
+      "icon": "milk",
+      "tr": {
+        "uz": "qaymoq (slivka)",
+        "uz-Cyrl": "қаймоқ (сливка)",
+        "ru": "сливки"
+      },
+      "pron": {
+        "uz": "seng-keu-rim",
+        "uz-Cyrl": "сенг-кэу-рим",
+        "ru": "сэнг-кы-рим"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "masalliq",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/masalliq-sahne.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-bett",
+      "slug": "bett",
+      "term": "침대",
+      "icon": "bed",
+      "tr": {
+        "uz": "karavot (yotoq)",
+        "uz-Cyrl": "каравот (ётоқ)",
+        "ru": "кровать"
+      },
+      "pron": {
+        "uz": "chim-de",
+        "uz-Cyrl": "чим-де",
+        "ru": "чим-дэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-bett.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-beziehen",
+      "slug": "beziehen",
+      "term": "시트를 씌우다",
+      "icon": "bed",
+      "tr": {
+        "uz": "(choyshab) solmoq, almashtirmoq",
+        "uz-Cyrl": "(чойшаб) солмоқ, алмаштирмоқ",
+        "ru": "застилать (бельё)"
+      },
+      "pron": {
+        "uz": "si-teu-reul ssi-u-da",
+        "uz-Cyrl": "си-тэу-рэул сси-у-да",
+        "ru": "си-ты-рыл сси-у-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-abfalleimer",
+      "slug": "abfalleimer",
+      "term": "휴지통",
+      "icon": "trash",
+      "tr": {
+        "uz": "chiqindi chelagi",
+        "uz-Cyrl": "чиқинди челаги",
+        "ru": "мусорное ведро"
+      },
+      "pron": {
+        "uz": "hyu-ji-toʻng",
+        "uz-Cyrl": "ҳю-жи-тўнг",
+        "ru": "хю-джи-тонг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-abfalleimer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-glasreiniger",
+      "slug": "glasreiniger",
+      "term": "유리 세정제",
+      "icon": "droplet",
+      "tr": {
+        "uz": "oyna tozalagich",
+        "uz-Cyrl": "ойна тозалагич",
+        "ru": "средство для стёкол"
+      },
+      "pron": {
+        "uz": "yu-ri se-jong-je",
+        "uz-Cyrl": "ю-ри се-жонг-же",
+        "ru": "ю-ри сэ-джонг-джэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-glasreiniger.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-xona-tozalash-lueften",
+      "slug": "lueften",
+      "term": "환기하다",
+      "icon": "wave-sine",
+      "tr": {
+        "uz": "shamollatmoq",
+        "uz-Cyrl": "шамоллатмоқ",
+        "ru": "проветривать"
+      },
+      "pron": {
+        "uz": "hvan-gi-ha-da",
+        "uz-Cyrl": "ҳван-ги-ҳа-да",
+        "ru": "хван-ги-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "xona-tozalash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bar-tee",
+      "slug": "tee",
+      "term": "차",
+      "icon": "coffee",
+      "tr": {
+        "uz": "choy",
+        "uz-Cyrl": "чой",
+        "ru": "чай"
+      },
+      "pron": {
+        "uz": "cha",
+        "uz-Cyrl": "ча",
+        "ru": "ча"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-tee.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-strohhalm",
+      "slug": "strohhalm",
+      "term": "빨대",
+      "icon": "glass",
+      "tr": {
+        "uz": "trubochka (ichimlik uchun)",
+        "uz-Cyrl": "трубочка (ичимлик учун)",
+        "ru": "трубочка"
+      },
+      "pron": {
+        "uz": "ppal-de",
+        "uz-Cyrl": "ппал-де",
+        "ru": "ппал-дэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-strohhalm.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-alkohol",
+      "slug": "alkohol",
+      "term": "술",
+      "icon": "glass",
+      "tr": {
+        "uz": "alkogol (spirtli ichimlik)",
+        "uz-Cyrl": "алкогол (спиртли ичимлик)",
+        "ru": "алкоголь"
+      },
+      "pron": {
+        "uz": "sul",
+        "uz-Cyrl": "сул",
+        "ru": "сул"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-alkohol.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-zitrone",
+      "slug": "zitrone",
+      "term": "레몬",
+      "icon": "apple",
+      "tr": {
+        "uz": "limon",
+        "uz-Cyrl": "лимон",
+        "ru": "лимон"
+      },
+      "pron": {
+        "uz": "re-moʻn",
+        "uz-Cyrl": "ре-мўн",
+        "ru": "рэ-мон"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bar-zitrone.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bar-noch-einmal-dasselbe-bitte",
+      "slug": "noch-einmal-dasselbe-bitte",
+      "term": "같은 걸로 한 잔 더 주세요.",
+      "icon": "repeat",
+      "tr": {
+        "uz": "Yana oʻshandan, iltimos.",
+        "uz-Cyrl": "Яна ўшандан, илтимос.",
+        "ru": "Ещё раз то же самое, пожалуйста."
+      },
+      "pron": {
+        "uz": "ga-teun gol-loʻ han jan do ju-se-yoʻ.",
+        "uz-Cyrl": "га-тэун гол-лў ҳан жан до жу-се-йў.",
+        "ru": "га-тын гол-ло хан джан до джу-сэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach"
+      ],
+      "situation": "bar",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bufet-stehtisch",
+      "slug": "stehtisch",
+      "term": "스탠딩 테이블",
+      "icon": "square",
+      "tr": {
+        "uz": "baland stol (tik turib)",
+        "uz-Cyrl": "баланд стол (тик туриб)",
+        "ru": "высокий стол (фуршетный)"
+      },
+      "pron": {
+        "uz": "seu-ten-ding te-i-beul",
+        "uz-Cyrl": "сэу-тен-динг те-и-бэул",
+        "ru": "сы-тэн-динг тэ-и-был"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-stehtisch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-kuchen",
+      "slug": "kuchen",
+      "term": "케이크",
+      "icon": "cookie",
+      "tr": {
+        "uz": "pirog (shirin pishiriq)",
+        "uz-Cyrl": "пирог (ширин пишириқ)",
+        "ru": "пирог"
+      },
+      "pron": {
+        "uz": "ke-i-keu",
+        "uz-Cyrl": "ке-и-кэу",
+        "ru": "кэ-и-кы"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-kuchen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-aufbauen",
+      "slug": "aufbauen",
+      "term": "설치하다",
+      "icon": "tools",
+      "tr": {
+        "uz": "tayyorlab qoʻymoq (oʻrnatmoq)",
+        "uz-Cyrl": "тайёрлаб қўймоқ (ўрнатмоқ)",
+        "ru": "устанавливать, накрывать"
+      },
+      "pron": {
+        "uz": "sol-chi-ha-da",
+        "uz-Cyrl": "сол-чи-ҳа-да",
+        "ru": "сол-чи-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-bufet-obst",
+      "slug": "obst",
+      "term": "과일",
+      "icon": "apple",
+      "tr": {
+        "uz": "meva",
+        "uz-Cyrl": "мева",
+        "ru": "фрукты"
+      },
+      "pron": {
+        "uz": "gva-il",
+        "uz-Cyrl": "гва-ил",
+        "ru": "гва-ил"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-obst.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-bufet-servierzange",
+      "slug": "servierzange",
+      "term": "서빙 집게",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "qisqich (taom olish uchun)",
+        "uz-Cyrl": "қисқич (таом олиш учун)",
+        "ru": "щипцы для подачи"
+      },
+      "pron": {
+        "uz": "so-bing jip-kke",
+        "uz-Cyrl": "со-бинг жип-кке",
+        "ru": "со-бинг джип-ккэ"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "hotelfach",
+        "koch"
+      ],
+      "situation": "bufet",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-servierzange.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-suppe",
+      "slug": "suppe",
+      "term": "수프",
+      "icon": "soup",
+      "tr": {
+        "uz": "shoʻrva",
+        "uz-Cyrl": "шўрва",
+        "ru": "суп"
+      },
+      "pron": {
+        "uz": "su-peu",
+        "uz-Cyrl": "су-пэу",
+        "ru": "су-пы"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-suppe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-was-koennen-sie-empfehlen",
+      "slug": "was-koennen-sie-empfehlen",
+      "term": "뭘 추천해 주시겠어요?",
+      "icon": "message-circle",
+      "tr": {
+        "uz": "Nimani tavsiya qilasiz?",
+        "uz-Cyrl": "Нимани тавсия қиласиз?",
+        "ru": "Что вы можете порекомендовать?"
+      },
+      "pron": {
+        "uz": "mvol chu-chon-he ju-si-ge-sso-yoʻ?",
+        "uz-Cyrl": "мвол чу-чон-ҳе жу-си-ге-ссо-йў?",
+        "ru": "мвол чу-чон-хэ джу-си-гэ-ссо-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-buyurtma-sosse",
+      "slug": "sosse",
+      "term": "소스",
+      "icon": "soup",
+      "tr": {
+        "uz": "sous",
+        "uz-Cyrl": "соус",
+        "ru": "соус"
+      },
+      "pron": {
+        "uz": "soʻ-seu",
+        "uz-Cyrl": "сў-сэу",
+        "ru": "со-сы"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-sosse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-wunsch",
+      "slug": "wunsch",
+      "term": "요청 사항",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "istak",
+        "uz-Cyrl": "истак",
+        "ru": "пожелание"
+      },
+      "pron": {
+        "uz": "yoʻ-chong sa-hang",
+        "uz-Cyrl": "йў-чонг са-ҳанг",
+        "ru": "ё-чонг са-ханг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/buyurtma-wunsch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-buyurtma-ohne",
+      "slug": "ohne",
+      "term": "빼고",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "-siz (… qoʻshmasdan)",
+        "uz-Cyrl": "-сиз (… қўшмасдан)",
+        "ru": "без"
+      },
+      "pron": {
+        "uz": "ppe-goʻ",
+        "uz-Cyrl": "ппе-гў",
+        "ru": "ппэ-го"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice"
+      ],
+      "situation": "buyurtma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-allergen-unvertraeglichkeit",
+      "slug": "unvertraeglichkeit",
+      "term": "불내증",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "koʻtara olmaslik (intoleransiya)",
+        "uz-Cyrl": "кўтара олмаслик (интолерансия)",
+        "ru": "непереносимость"
+      },
+      "pron": {
+        "uz": "bul-le-jeung",
+        "uz-Cyrl": "бул-ле-жэунг",
+        "ru": "бул-лэ-джынг"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-unvertraeglichkeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-kennzeichnen",
+      "slug": "kennzeichnen",
+      "term": "표시하다",
+      "icon": "flag",
+      "tr": {
+        "uz": "belgilamoq",
+        "uz-Cyrl": "белгиламоқ",
+        "ru": "маркировать, отмечать"
+      },
+      "pron": {
+        "uz": "pyoʻ-si-ha-da",
+        "uz-Cyrl": "пйў-си-ҳа-да",
+        "ru": "пё-си-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-allergen-soja",
+      "slug": "soja",
+      "term": "콩",
+      "icon": "leaf",
+      "tr": {
+        "uz": "soya",
+        "uz-Cyrl": "соя",
+        "ru": "соя"
+      },
+      "pron": {
+        "uz": "koʻng",
+        "uz-Cyrl": "кўнг",
+        "ru": "конг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-soja.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-senf",
+      "slug": "senf",
+      "term": "겨자",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "xantal (gorchitsa)",
+        "uz-Cyrl": "хантал (горчица)",
+        "ru": "горчица"
+      },
+      "pron": {
+        "uz": "gyo-ja",
+        "uz-Cyrl": "гё-жа",
+        "ru": "гё-джа"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-senf.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-allergen-schwellung",
+      "slug": "schwellung",
+      "term": "부기",
+      "icon": "first-aid-kit",
+      "tr": {
+        "uz": "shish",
+        "uz-Cyrl": "шиш",
+        "ru": "отёк"
+      },
+      "pron": {
+        "uz": "bu-gi",
+        "uz-Cyrl": "бу-ги",
+        "ru": "бу-ги"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch",
+        "gastronomieservice"
+      ],
+      "situation": "allergen",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-schwellung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-idish-polieren",
+      "slug": "polieren",
+      "term": "광을 내다",
+      "icon": "glass",
+      "tr": {
+        "uz": "yaltiratib artmoq",
+        "uz-Cyrl": "ялтиратиб артмоқ",
+        "ru": "натирать до блеска"
+      },
+      "pron": {
+        "uz": "gvang-eul ne-da",
+        "uz-Cyrl": "гванг-эул не-да",
+        "ru": "гванг-ыл нэ-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-fettig",
+      "slug": "fettig",
+      "term": "기름진",
+      "icon": "droplet",
+      "tr": {
+        "uz": "yogʻli",
+        "uz-Cyrl": "ёғли",
+        "ru": "жирный"
+      },
+      "pron": {
+        "uz": "gi-reum-jin",
+        "uz-Cyrl": "ги-рэум-жин",
+        "ru": "ги-рым-джин"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-nass",
+      "slug": "nass",
+      "term": "젖은",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "hoʻl",
+        "uz-Cyrl": "ҳўл",
+        "ru": "мокрый"
+      },
+      "pron": {
+        "uz": "jo-jeun",
+        "uz-Cyrl": "жо-жэун",
+        "ru": "джо-джын"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-sortieren",
+      "slug": "sortieren",
+      "term": "분류하다",
+      "icon": "check",
+      "tr": {
+        "uz": "saralamoq",
+        "uz-Cyrl": "сараламоқ",
+        "ru": "сортировать"
+      },
+      "pron": {
+        "uz": "bul-lyu-ha-da",
+        "uz-Cyrl": "бул-лю-ҳа-да",
+        "ru": "бул-лю-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-idish-spuelkueche",
+      "slug": "spuelkueche",
+      "term": "설거지실",
+      "icon": "door",
+      "tr": {
+        "uz": "idish yuvish xonasi",
+        "uz-Cyrl": "идиш ювиш хонаси",
+        "ru": "моечная"
+      },
+      "pron": {
+        "uz": "sol-go-ji-sil",
+        "uz-Cyrl": "сол-го-жи-сил",
+        "ru": "сол-го-джи-сил"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "koch"
+      ],
+      "situation": "idish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-spuelkueche.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-kreditkarte",
+      "slug": "kreditkarte",
+      "term": "신용 카드",
+      "icon": "receipt",
+      "tr": {
+        "uz": "kredit karta",
+        "uz-Cyrl": "кредит карта",
+        "ru": "кредитная карта"
+      },
+      "pron": {
+        "uz": "si-nyoʻng ka-deu",
+        "uz-Cyrl": "си-нйўнг ка-дэу",
+        "ru": "си-нёнг ка-ды"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-kreditkarte.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-parkplatz",
+      "slug": "parkplatz",
+      "term": "주차장",
+      "icon": "car",
+      "tr": {
+        "uz": "avtoturargoh (parkovka)",
+        "uz-Cyrl": "автотураргоҳ (парковка)",
+        "ru": "парковка"
+      },
+      "pron": {
+        "uz": "ju-cha-jang",
+        "uz-Cyrl": "жу-ча-жанг",
+        "ru": "джу-ча-джанг"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-parkplatz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-bis-wann-muss-ich-das-zimmer-verlassen",
+      "slug": "bis-wann-muss-ich-das-zimmer-verlassen",
+      "term": "방은 몇 시까지 비워야 해요?",
+      "icon": "clock",
+      "tr": {
+        "uz": "Xonani soat nechagacha boʻshatishim kerak?",
+        "uz-Cyrl": "Хонани соат нечагача бўшатишим керак?",
+        "ru": "До какого времени нужно освободить номер?"
+      },
+      "pron": {
+        "uz": "bang-eun myot si-kka-ji bi-vo-ya he-yoʻ?",
+        "uz-Cyrl": "банг-эун мёт си-кка-жи би-во-я ҳе-йў?",
+        "ru": "банг-ын мёт си-кка-джи би-во-я хэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-qabulxona-stornierung",
+      "slug": "stornierung",
+      "term": "예약 취소",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "bronni bekor qilish",
+        "uz-Cyrl": "бронни бекор қилиш",
+        "ru": "отмена бронирования"
+      },
+      "pron": {
+        "uz": "ye-yak chvi-soʻ",
+        "uz-Cyrl": "е-як чви-сў",
+        "ru": "е-як чви-со"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/qabulxona-stornierung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-qabulxona-herzlich-willkommen",
+      "slug": "herzlich-willkommen",
+      "term": "어서 오세요!",
+      "icon": "mood-smile",
+      "tr": {
+        "uz": "Xush kelibsiz!",
+        "uz-Cyrl": "Хуш келибсиз!",
+        "ru": "Добро пожаловать!"
+      },
+      "pron": {
+        "uz": "o-so oʻ-se-yoʻ!",
+        "uz-Cyrl": "о-со ў-се-йў!",
+        "ru": "о-со о-сэ-ё!"
+      },
+      "level": "ko-T1",
+      "field": "hospitality",
+      "jobs": [
+        "hotelfach"
+      ],
+      "situation": "qabulxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-sich-beschweren",
+      "slug": "sich-beschweren",
+      "term": "항의하다",
+      "icon": "mood-sad",
+      "tr": {
+        "uz": "shikoyat qilmoq",
+        "uz-Cyrl": "шикоят қилмоқ",
+        "ru": "жаловаться"
+      },
+      "pron": {
+        "uz": "hang-ui-ha-da",
+        "uz-Cyrl": "ҳанг-уи-ҳа-да",
+        "ru": "ханг-ый-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-geschaeftsfuehrung",
+      "slug": "geschaeftsfuehrung",
+      "term": "경영진",
+      "icon": "building",
+      "tr": {
+        "uz": "rahbariyat (restoran yoki mehmonxona boshqaruvi)",
+        "uz-Cyrl": "раҳбарият (ресторан ёки меҳмонхона бошқаруви)",
+        "ru": "руководство"
+      },
+      "pron": {
+        "uz": "gyong-yong-jin",
+        "uz-Cyrl": "гёнг-ёнг-жин",
+        "ru": "гёнг-ёнг-джин"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-geschaeftsfuehrung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-shikoyat-restaurantleiter",
+      "slug": "restaurantleiter",
+      "term": "레스토랑 지배인",
+      "icon": "user",
+      "tr": {
+        "uz": "restoran boshqaruvchisi",
+        "uz-Cyrl": "ресторан бошқарувчиси",
+        "ru": "управляющий рестораном"
+      },
+      "pron": {
+        "uz": "re-seu-toʻ-rang ji-be-in",
+        "uz-Cyrl": "ре-сэу-тў-ранг жи-бе-ин",
+        "ru": "рэ-сы-то-ранг джи-бэ-ин"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-restaurantleiter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-shikoyat-anbieten",
+      "slug": "anbieten",
+      "term": "제공하다",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "taklif qilmoq",
+        "uz-Cyrl": "таклиф қилмоқ",
+        "ru": "предлагать"
+      },
+      "pron": {
+        "uz": "je-goʻng-ha-da",
+        "uz-Cyrl": "же-гўнг-ҳа-да",
+        "ru": "джэ-гонг-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-das-tut-mir-sehr-leid",
+      "slug": "das-tut-mir-sehr-leid",
+      "term": "정말 죄송합니다.",
+      "icon": "mood-sad",
+      "tr": {
+        "uz": "Bundan juda afsusdaman.",
+        "uz-Cyrl": "Бундан жуда афсусдаман.",
+        "ru": "Мне очень жаль."
+      },
+      "pron": {
+        "uz": "jong-mal jve-soʻng-ham-ni-da.",
+        "uz-Cyrl": "жонг-мал жве-сўнг-ҳам-ни-да.",
+        "ru": "джонг-мал джвэ-сонг-хам-ни-да."
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-wartezeit",
+      "slug": "wartezeit",
+      "term": "대기 시간",
+      "icon": "clock",
+      "tr": {
+        "uz": "kutish vaqti",
+        "uz-Cyrl": "кутиш вақти",
+        "ru": "время ожидания"
+      },
+      "pron": {
+        "uz": "de-gi si-gan",
+        "uz-Cyrl": "де-ги си-ган",
+        "ru": "дэ-ги си-ган"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-wartezeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-shikoyat-lauwarm",
+      "slug": "lauwarm",
+      "term": "미지근한",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "iliq (yetarlicha issiq emas)",
+        "uz-Cyrl": "илиқ (етарлича иссиқ эмас)",
+        "ru": "чуть тёплый"
+      },
+      "pron": {
+        "uz": "mi-ji-geun-han",
+        "uz-Cyrl": "ми-жи-гэун-ҳан",
+        "ru": "ми-джи-гын-хан"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-zaeh",
+      "slug": "zaeh",
+      "term": "질긴",
+      "icon": "meat",
+      "tr": {
+        "uz": "qattiq (chaynash qiyin)",
+        "uz-Cyrl": "қаттиқ (чайнаш қийин)",
+        "ru": "жёсткий (о мясе)"
+      },
+      "pron": {
+        "uz": "jil-gin",
+        "uz-Cyrl": "жил-гин",
+        "ru": "джил-гин"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-versalzen",
+      "slug": "versalzen",
+      "term": "너무 짠",
+      "icon": "soup",
+      "tr": {
+        "uz": "juda shoʻr (tuzi koʻp)",
+        "uz-Cyrl": "жуда шўр (тузи кўп)",
+        "ru": "пересоленный"
+      },
+      "pron": {
+        "uz": "no-mu jjan",
+        "uz-Cyrl": "но-му жжан",
+        "ru": "но-му ччан"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-reklamieren",
+      "slug": "reklamieren",
+      "term": "이의를 제기하다",
+      "icon": "receipt",
+      "tr": {
+        "uz": "eʼtiroz bildirib qaytarmoq (taom yoki xizmat boʻyicha)",
+        "uz-Cyrl": "эътироз билдириб қайтармоқ (таом ёки хизмат бўйича)",
+        "ru": "предъявлять претензию (вернуть блюдо)"
+      },
+      "pron": {
+        "uz": "i-ui-reul je-gi-ha-da",
+        "uz-Cyrl": "и-уи-рэул же-ги-ҳа-да",
+        "ru": "и-ый-рыл джэ-ги-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-missverstaendnis",
+      "slug": "missverstaendnis",
+      "term": "오해",
+      "icon": "help",
+      "tr": {
+        "uz": "tushunmovchilik",
+        "uz-Cyrl": "тушунмовчилик",
+        "ru": "недоразумение"
+      },
+      "pron": {
+        "uz": "oʻ-he",
+        "uz-Cyrl": "ў-ҳе",
+        "ru": "о-хэ"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-missverstaendnis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-shikoyat-verwechslung",
+      "slug": "verwechslung",
+      "term": "착오",
+      "icon": "repeat",
+      "tr": {
+        "uz": "adashtirib yuborish",
+        "uz-Cyrl": "адаштириб юбориш",
+        "ru": "путаница"
+      },
+      "pron": {
+        "uz": "cha-goʻ",
+        "uz-Cyrl": "ча-гў",
+        "ru": "ча-го"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-verwechslung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-shikoyat-sich-entschuldigen",
+      "slug": "sich-entschuldigen",
+      "term": "사과하다",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "uzr soʻramoq",
+        "uz-Cyrl": "узр сўрамоқ",
+        "ru": "извиняться"
+      },
+      "pron": {
+        "uz": "sa-gva-ha-da",
+        "uz-Cyrl": "са-гва-ҳа-да",
+        "ru": "са-гва-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-kritik",
+      "slug": "kritik",
+      "term": "비판",
+      "icon": "message-circle",
+      "tr": {
+        "uz": "tanqid",
+        "uz-Cyrl": "танқид",
+        "ru": "критика"
+      },
+      "pron": {
+        "uz": "bi-pan",
+        "uz-Cyrl": "би-пан",
+        "ru": "би-пан"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-kritik.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-shikoyat-hoeflich",
+      "slug": "hoeflich",
+      "term": "정중한",
+      "icon": "mood-smile",
+      "tr": {
+        "uz": "xushmuomala, odobli",
+        "uz-Cyrl": "хушмуомала, одобли",
+        "ru": "вежливый"
+      },
+      "pron": {
+        "uz": "jong-jung-han",
+        "uz-Cyrl": "жонг-жунг-ҳан",
+        "ru": "джонг-джунг-хан"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-ruhig",
+      "slug": "ruhig",
+      "term": "침착한",
+      "icon": "wave-sine",
+      "tr": {
+        "uz": "xotirjam, sokin",
+        "uz-Cyrl": "хотиржам, сокин",
+        "ru": "спокойный, спокойно"
+      },
+      "pron": {
+        "uz": "chim-cha-kan",
+        "uz-Cyrl": "чим-ча-кан",
+        "ru": "чим-ча-кан"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-unzufrieden",
+      "slug": "unzufrieden",
+      "term": "불만족한",
+      "icon": "mood-sad",
+      "tr": {
+        "uz": "norozi",
+        "uz-Cyrl": "норози",
+        "ru": "недовольный"
+      },
+      "pron": {
+        "uz": "bul-man-joʻ-kan",
+        "uz-Cyrl": "бул-ман-жў-кан",
+        "ru": "бул-ман-джо-кан"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-fremdkoerper",
+      "slug": "fremdkoerper",
+      "term": "이물질",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "ovqatdagi begona narsa (soch, shisha boʻlagi va h.k.)",
+        "uz-Cyrl": "овқатдаги бегона нарса (соч, шиша бўлаги ва ҳ.к.)",
+        "ru": "посторонний предмет (в еде)"
+      },
+      "pron": {
+        "uz": "i-mul-jil",
+        "uz-Cyrl": "и-мул-жил",
+        "ru": "и-мул-джил"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-fremdkoerper.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-shikoyat-ich-klaere-das-mit-der-kueche",
+      "slug": "ich-klaere-das-mit-der-kueche",
+      "term": "주방에 확인해 보겠습니다.",
+      "icon": "chef-hat",
+      "tr": {
+        "uz": "Buni oshxona bilan aniqlayman.",
+        "uz-Cyrl": "Буни ошхона билан аниқлайман.",
+        "ru": "Я выясню это с кухней."
+      },
+      "pron": {
+        "uz": "ju-bang-e hva-gin-he boʻ-get-sseum-ni-da.",
+        "uz-Cyrl": "жу-банг-э ҳва-гин-ҳе бў-гет-ссэум-ни-да.",
+        "ru": "джу-банг-э хва-гин-хэ бо-гэт-ссым-ни-да."
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-shikoyat-austauschen",
+      "slug": "austauschen",
+      "term": "교체하다",
+      "icon": "repeat",
+      "tr": {
+        "uz": "almashtirmoq",
+        "uz-Cyrl": "алмаштирмоқ",
+        "ru": "заменять"
+      },
+      "pron": {
+        "uz": "gyoʻ-che-ha-da",
+        "uz-Cyrl": "гйў-че-ҳа-да",
+        "ru": "гё-чэ-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch"
+      ],
+      "situation": "shikoyat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-briefing",
+      "slug": "briefing",
+      "term": "사전 회의",
+      "icon": "messages",
+      "tr": {
+        "uz": "smena oldidan qisqa yigʻilish",
+        "uz-Cyrl": "смена олдидан қисқа йиғилиш",
+        "ru": "брифинг (короткое собрание перед сменой)"
+      },
+      "pron": {
+        "uz": "sa-jon hve-ui",
+        "uz-Cyrl": "са-жон ҳве-уи",
+        "ru": "са-джон хвэ-ый"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-briefing.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-uebergabe",
+      "slug": "uebergabe",
+      "term": "업무 인계",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "topshirish (ishni keyingi smenaga)",
+        "uz-Cyrl": "топшириш (ишни кейинги сменага)",
+        "ru": "передача (дел следующей смене)"
+      },
+      "pron": {
+        "uz": "om-mu in-ge",
+        "uz-Cyrl": "ом-му ин-ге",
+        "ru": "ом-му ин-гэ"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-uebergabe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-vorbereitung",
+      "slug": "vorbereitung",
+      "term": "사전 준비",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "tayyorgarlik (servisgacha masalliqni tayyorlash)",
+        "uz-Cyrl": "тайёргарлик (сервисгача масаллиқни тайёрлаш)",
+        "ru": "подготовка (заготовки до сервиса)"
+      },
+      "pron": {
+        "uz": "sa-jon jun-bi",
+        "uz-Cyrl": "са-жон жун-би",
+        "ru": "са-джон джун-би"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-vorbereitung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-vertretung",
+      "slug": "vertretung",
+      "term": "대리 근무",
+      "icon": "users",
+      "tr": {
+        "uz": "oʻrinbosarlik (boshqa xodim oʻrniga ishlash)",
+        "uz-Cyrl": "ўринбосарлик (бошқа ходим ўрнига ишлаш)",
+        "ru": "замена (работа вместо коллеги)"
+      },
+      "pron": {
+        "uz": "de-ri geun-mu",
+        "uz-Cyrl": "де-ри гэун-му",
+        "ru": "дэ-ри гын-му"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-vertretung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-stosszeit",
+      "slug": "stosszeit",
+      "term": "피크 타임",
+      "icon": "clock",
+      "tr": {
+        "uz": "eng gavjum vaqt",
+        "uz-Cyrl": "энг гавжум вақт",
+        "ru": "час пик (самое загруженное время)"
+      },
+      "pron": {
+        "uz": "pi-keu ta-im",
+        "uz-Cyrl": "пи-кэу та-им",
+        "ru": "пи-кы та-им"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-stosszeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-gruppenreservierung",
+      "slug": "gruppenreservierung",
+      "term": "단체 예약",
+      "icon": "users",
+      "tr": {
+        "uz": "guruh broni",
+        "uz-Cyrl": "гуруҳ брони",
+        "ru": "групповое бронирование"
+      },
+      "pron": {
+        "uz": "dan-che ye-yak",
+        "uz-Cyrl": "дан-че е-як",
+        "ru": "дан-чэ е-як"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-gruppenreservierung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-absprache",
+      "slug": "absprache",
+      "term": "협의",
+      "icon": "message-circle",
+      "tr": {
+        "uz": "kelishuv",
+        "uz-Cyrl": "келишув",
+        "ru": "договорённость"
+      },
+      "pron": {
+        "uz": "hyo-bui",
+        "uz-Cyrl": "ҳё-буи",
+        "ru": "хё-бый"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-absprache.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-unterbesetzt",
+      "slug": "unterbesetzt",
+      "term": "일손이 부족한",
+      "icon": "user",
+      "tr": {
+        "uz": "xodim yetishmaydi (kam odam bilan)",
+        "uz-Cyrl": "ходим етишмайди (кам одам билан)",
+        "ru": "не хватает персонала"
+      },
+      "pron": {
+        "uz": "il-soʻ-ni bu-joʻ-kan",
+        "uz-Cyrl": "ил-сў-ни бу-жў-кан",
+        "ru": "ил-со-ни бу-джо-кан"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-kuechenchef",
+      "slug": "kuechenchef",
+      "term": "주방장",
+      "icon": "chef-hat",
+      "tr": {
+        "uz": "bosh oshpaz",
+        "uz-Cyrl": "бош ошпаз",
+        "ru": "шеф-повар"
+      },
+      "pron": {
+        "uz": "ju-bang-jang",
+        "uz-Cyrl": "жу-банг-жанг",
+        "ru": "джу-банг-джанг"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-kuechenchef.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-souschef",
+      "slug": "souschef",
+      "term": "부주방장",
+      "icon": "chef-hat",
+      "tr": {
+        "uz": "bosh oshpaz oʻrinbosari",
+        "uz-Cyrl": "бош ошпаз ўринбосари",
+        "ru": "су-шеф (заместитель шеф-повара)"
+      },
+      "pron": {
+        "uz": "bu-ju-bang-jang",
+        "uz-Cyrl": "бу-жу-банг-жанг",
+        "ru": "бу-джу-банг-джанг"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-souschef.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-aushilfe",
+      "slug": "aushilfe",
+      "term": "아르바이트생",
+      "icon": "user",
+      "tr": {
+        "uz": "vaqtincha yordamchi xodim",
+        "uz-Cyrl": "вақтинча ёрдамчи ходим",
+        "ru": "временный помощник (подработка)"
+      },
+      "pron": {
+        "uz": "a-reu-ba-i-teu-seng",
+        "uz-Cyrl": "а-рэу-ба-и-тэу-сенг",
+        "ru": "а-ры-ба-и-ты-сэнг"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-aushilfe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-aufgabenverteilung",
+      "slug": "aufgabenverteilung",
+      "term": "업무 분담",
+      "icon": "file-text",
+      "tr": {
+        "uz": "vazifalar taqsimoti",
+        "uz-Cyrl": "вазифалар тақсимоти",
+        "ru": "распределение задач"
+      },
+      "pron": {
+        "uz": "om-mu bun-dam",
+        "uz-Cyrl": "ом-му бун-дам",
+        "ru": "ом-му бун-дам"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-aufgabenverteilung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-einteilen",
+      "slug": "einteilen",
+      "term": "배치하다",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "(ishga, joyga) taqsimlamoq",
+        "uz-Cyrl": "(ишга, жойга) тақсимламоқ",
+        "ru": "распределять (на участок, смену)"
+      },
+      "pron": {
+        "uz": "be-chi-ha-da",
+        "uz-Cyrl": "бе-чи-ҳа-да",
+        "ru": "бэ-чи-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-wer-uebernimmt-das",
+      "slug": "wer-uebernimmt-das",
+      "term": "이건 누가 맡아요?",
+      "icon": "help",
+      "tr": {
+        "uz": "Buni kim oʻz zimmasiga oladi?",
+        "uz-Cyrl": "Буни ким ўз зиммасига олади?",
+        "ru": "Кто возьмёт это на себя?"
+      },
+      "pron": {
+        "uz": "i-gon nu-ga ma-ta-yoʻ?",
+        "uz-Cyrl": "и-гон ну-га ма-та-йў?",
+        "ru": "и-гон ну-га ма-та-ё?"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-kurzfristig",
+      "slug": "kurzfristig",
+      "term": "급하게",
+      "icon": "clock",
+      "tr": {
+        "uz": "oxirgi daqiqada, qisqa muddatda",
+        "uz-Cyrl": "охирги дақиқада, қисқа муддатда",
+        "ru": "в последний момент, на короткий срок"
+      },
+      "pron": {
+        "uz": "geu-pa-ge",
+        "uz-Cyrl": "гэу-па-ге",
+        "ru": "гы-па-гэ"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-gaestezahl",
+      "slug": "gaestezahl",
+      "term": "손님 수",
+      "icon": "users",
+      "tr": {
+        "uz": "mehmonlar soni",
+        "uz-Cyrl": "меҳмонлар сони",
+        "ru": "количество гостей"
+      },
+      "pron": {
+        "uz": "soʻn-nim su",
+        "uz-Cyrl": "сўн-ним су",
+        "ru": "сон-ним су"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-gaestezahl.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-allergenliste",
+      "slug": "allergenliste",
+      "term": "알레르기 목록",
+      "icon": "file-text",
+      "tr": {
+        "uz": "allergenlar roʻyxati",
+        "uz-Cyrl": "аллергенлар рўйхати",
+        "ru": "список аллергенов"
+      },
+      "pron": {
+        "uz": "al-le-reu-gi moʻng-noʻk",
+        "uz-Cyrl": "ал-ле-рэу-ги мўнг-нўк",
+        "ru": "ал-лэ-ры-ги монг-нок"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-allergenliste.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-nachbestellen",
+      "slug": "nachbestellen",
+      "term": "추가 주문하다",
+      "icon": "package",
+      "tr": {
+        "uz": "qoʻshimcha buyurtma bermoq (masalliq)",
+        "uz-Cyrl": "қўшимча буюртма бермоқ (масаллиқ)",
+        "ru": "дозаказать (продукты)"
+      },
+      "pron": {
+        "uz": "chu-ga ju-mun-ha-da",
+        "uz-Cyrl": "чу-га жу-мун-ҳа-да",
+        "ru": "чу-га джу-мун-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-tischordnung",
+      "slug": "tischordnung",
+      "term": "좌석 배치",
+      "icon": "armchair",
+      "tr": {
+        "uz": "stollar joylashuvi (kim qayerda oʻtiradi)",
+        "uz-Cyrl": "столлар жойлашуви (ким қаерда ўтиради)",
+        "ru": "план рассадки"
+      },
+      "pron": {
+        "uz": "jva-sok be-chi",
+        "uz-Cyrl": "жва-сок бе-чи",
+        "ru": "джва-сок бэ-чи"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-tischordnung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-hospitality-jamoa-rejasi-einspringen",
+      "slug": "einspringen",
+      "term": "대신 근무하다",
+      "icon": "repeat",
+      "tr": {
+        "uz": "(birovning oʻrniga) ishga chiqib bermoq",
+        "uz-Cyrl": "(бировнинг ўрнига) ишга чиқиб бермоқ",
+        "ru": "подменить (выйти вместо кого-то)"
+      },
+      "pron": {
+        "uz": "de-sin geun-mu-ha-da",
+        "uz-Cyrl": "де-син гэун-му-ҳа-да",
+        "ru": "дэ-син гын-му-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "hospitality",
+      "jobs": [
+        "gastronomieservice",
+        "koch",
+        "hotelfach"
+      ],
+      "situation": "jamoa-rejasi",
+      "safety": false,
+      "status": "review"
+    }
+  ]
+}

@@ -1,0 +1,8138 @@
+{
+  "schema": 1,
+  "course": "ko",
+  "field": "agriculture",
+  "title": {
+    "uz": "Qishloq xoʻjaligi",
+    "uz-Cyrl": "Қишлоқ хўжалиги",
+    "ru": "Сельское хозяйство"
+  },
+  "order": 8,
+  "situations": [
+    {
+      "id": "dala",
+      "title": {
+        "uz": "Dalada va issiqxonada",
+        "uz-Cyrl": "Далада ва иссиқхонада",
+        "ru": "В поле и в теплице"
+      },
+      "order": 1,
+      "level": "ko-T1"
+    },
+    {
+      "id": "ferma",
+      "title": {
+        "uz": "Fermada",
+        "uz-Cyrl": "Фермада",
+        "ru": "На ферме"
+      },
+      "order": 2,
+      "level": "ko-T1"
+    },
+    {
+      "id": "bog",
+      "title": {
+        "uz": "Bogʻda",
+        "uz-Cyrl": "Боғда",
+        "ru": "В саду"
+      },
+      "order": 3,
+      "level": "ko-T1"
+    },
+    {
+      "id": "texnika",
+      "title": {
+        "uz": "Texnika va xavfsizlik",
+        "uz-Cyrl": "Техника ва хавфсизлик",
+        "ru": "Техника и безопасность"
+      },
+      "order": 4,
+      "level": "ko-T1"
+    },
+    {
+      "id": "saralash",
+      "title": {
+        "uz": "Hosilni saralash va qadoqlash",
+        "uz-Cyrl": "Ҳосилни саралаш ва қадоқлаш",
+        "ru": "Сортировка и упаковка урожая"
+      },
+      "order": 5,
+      "level": "ko-T1"
+    },
+    {
+      "id": "ob-havo",
+      "title": {
+        "uz": "Ob-havo va fasllar",
+        "uz-Cyrl": "Об-ҳаво ва фасллар",
+        "ru": "Погода и времена года"
+      },
+      "order": 6,
+      "level": "ko-T1"
+    },
+    {
+      "id": "hayvon-sogligi",
+      "title": {
+        "uz": "Hayvonlar sogʻligʻi",
+        "uz-Cyrl": "Ҳайвонлар соғлиғи",
+        "ru": "Здоровье животных"
+      },
+      "order": 7,
+      "level": "ko-T1"
+    },
+    {
+      "id": "mavsumiy-ish",
+      "title": {
+        "uz": "Mavsumiy ish",
+        "uz-Cyrl": "Мавсумий иш",
+        "ru": "Сезонная работа"
+      },
+      "order": 8,
+      "level": "ko-T1"
+    },
+    {
+      "id": "issiqxona",
+      "title": {
+        "uz": "Issiqxonada",
+        "uz-Cyrl": "Иссиқхонада",
+        "ru": "В теплице"
+      },
+      "order": 9,
+      "level": "ko-T1"
+    },
+    {
+      "id": "sut-ferma",
+      "title": {
+        "uz": "Sut fermasi",
+        "uz-Cyrl": "Сут фермаси",
+        "ru": "На молочной ферме"
+      },
+      "order": 10,
+      "level": "ko-T1"
+    },
+    {
+      "id": "ekish",
+      "title": {
+        "uz": "Ekish va koʻchat",
+        "uz-Cyrl": "Экиш ва кўчат",
+        "ru": "Посев и рассада"
+      },
+      "order": 11,
+      "level": "ko-T1"
+    },
+    {
+      "id": "sugorish",
+      "title": {
+        "uz": "Sugʻorish",
+        "uz-Cyrl": "Суғориш",
+        "ru": "Полив и орошение"
+      },
+      "order": 12,
+      "level": "ko-T1"
+    },
+    {
+      "id": "mavsum-yoriqnoma",
+      "title": {
+        "uz": "Mavsumiy ish: yoʻriqnoma va ish hisoboti",
+        "uz-Cyrl": "Мавсумий иш: йўриқнома ва иш ҳисоботи",
+        "ru": "Сезонная работа: инструктаж и учёт работы"
+      },
+      "order": 13,
+      "level": "ko-T2"
+    },
+    {
+      "id": "hayvon-hisoboti",
+      "title": {
+        "uz": "Hayvonlar holati haqida hisobot va veterinar bilan gaplashish",
+        "uz-Cyrl": "Ҳайвонлар ҳолати ҳақида ҳисобот ва ветеринар билан гаплашиш",
+        "ru": "Отчёт о состоянии животных и разговор с ветеринаром"
+      },
+      "order": 14,
+      "level": "ko-T2"
+    }
+  ],
+  "words": [
+    {
+      "id": "ko-agriculture-dala-feld",
+      "slug": "feld",
+      "term": "밭",
+      "icon": "plant",
+      "tr": {
+        "uz": "dala",
+        "uz-Cyrl": "дала",
+        "ru": "поле"
+      },
+      "pron": {
+        "uz": "bat",
+        "uz-Cyrl": "бат",
+        "ru": "бат"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-feld.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-ernten",
+      "slug": "ernten",
+      "term": "수확하다",
+      "icon": "plant",
+      "tr": {
+        "uz": "hosil yigʻmoq",
+        "uz-Cyrl": "ҳосил йиғмоқ",
+        "ru": "собирать урожай"
+      },
+      "pron": {
+        "uz": "su-hva-ka-da",
+        "uz-Cyrl": "су-ҳва-ка-да",
+        "ru": "су-хва-ка-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-dala-erdbeere",
+      "slug": "erdbeere",
+      "term": "딸기",
+      "icon": "apple",
+      "tr": {
+        "uz": "qulupnay",
+        "uz-Cyrl": "қулупнай",
+        "ru": "клубника"
+      },
+      "pron": {
+        "uz": "ttal-gi",
+        "uz-Cyrl": "ттал-ги",
+        "ru": "ттал-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-erdbeere.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-apfel",
+      "slug": "apfel",
+      "term": "사과",
+      "icon": "apple",
+      "tr": {
+        "uz": "olma",
+        "uz-Cyrl": "олма",
+        "ru": "яблоко"
+      },
+      "pron": {
+        "uz": "sa-gva",
+        "uz-Cyrl": "са-гва",
+        "ru": "са-гва"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-apfel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-korb",
+      "slug": "korb",
+      "term": "바구니",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "savat",
+        "uz-Cyrl": "сават",
+        "ru": "корзина"
+      },
+      "pron": {
+        "uz": "ba-gu-ni",
+        "uz-Cyrl": "ба-гу-ни",
+        "ru": "ба-гу-ни"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-korb.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-traktor",
+      "slug": "traktor",
+      "term": "트랙터",
+      "icon": "truck",
+      "tr": {
+        "uz": "traktor",
+        "uz-Cyrl": "трактор",
+        "ru": "трактор"
+      },
+      "pron": {
+        "uz": "teu-rek-to",
+        "uz-Cyrl": "тэу-рек-то",
+        "ru": "ты-рэк-то"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-traktor.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-gewaechshaus",
+      "slug": "gewaechshaus",
+      "term": "비닐하우스",
+      "icon": "plant",
+      "tr": {
+        "uz": "issiqxona",
+        "uz-Cyrl": "иссиқхона",
+        "ru": "теплица"
+      },
+      "pron": {
+        "uz": "bi-nil-ha-u-seu",
+        "uz-Cyrl": "би-нил-ҳа-у-сэу",
+        "ru": "би-нил-ха-у-сы"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-gewaechshaus.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-sonnencreme",
+      "slug": "sonnencreme",
+      "term": "선크림",
+      "icon": "sun",
+      "tr": {
+        "uz": "quyoshdan himoya kremi",
+        "uz-Cyrl": "қуёшдан ҳимоя креми",
+        "ru": "солнцезащитный крем"
+      },
+      "pron": {
+        "uz": "son-keu-rim",
+        "uz-Cyrl": "сон-кэу-рим",
+        "ru": "сон-кы-рим"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-sonnencreme.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-tier",
+      "slug": "tier",
+      "term": "동물",
+      "icon": "paw",
+      "tr": {
+        "uz": "hayvon",
+        "uz-Cyrl": "ҳайвон",
+        "ru": "животное"
+      },
+      "pron": {
+        "uz": "doʻng-mul",
+        "uz-Cyrl": "дўнг-мул",
+        "ru": "донг-мул"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-tier.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-kuh",
+      "slug": "kuh",
+      "term": "소",
+      "icon": "milk",
+      "tr": {
+        "uz": "sigir",
+        "uz-Cyrl": "сигир",
+        "ru": "корова"
+      },
+      "pron": {
+        "uz": "soʻ",
+        "uz-Cyrl": "сў",
+        "ru": "со"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-kuh.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-schwein",
+      "slug": "schwein",
+      "term": "돼지",
+      "icon": "pig",
+      "tr": {
+        "uz": "choʻchqa",
+        "uz-Cyrl": "чўчқа",
+        "ru": "свинья"
+      },
+      "pron": {
+        "uz": "dve-ji",
+        "uz-Cyrl": "две-жи",
+        "ru": "двэ-джи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-schwein.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-huhn",
+      "slug": "huhn",
+      "term": "닭",
+      "icon": "egg",
+      "tr": {
+        "uz": "tovuq",
+        "uz-Cyrl": "товуқ",
+        "ru": "курица"
+      },
+      "pron": {
+        "uz": "dak",
+        "uz-Cyrl": "дак",
+        "ru": "дак"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-huhn.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-stall",
+      "slug": "stall",
+      "term": "축사",
+      "icon": "home",
+      "tr": {
+        "uz": "molxona (ogʻil)",
+        "uz-Cyrl": "молхона (оғил)",
+        "ru": "хлев"
+      },
+      "pron": {
+        "uz": "chuk-ssa",
+        "uz-Cyrl": "чук-сса",
+        "ru": "чук-сса"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-stall.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-futter",
+      "slug": "futter",
+      "term": "사료",
+      "icon": "paw",
+      "tr": {
+        "uz": "yem",
+        "uz-Cyrl": "ем",
+        "ru": "корм"
+      },
+      "pron": {
+        "uz": "sa-ryoʻ",
+        "uz-Cyrl": "са-рйў",
+        "ru": "са-рё"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-futter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-fuettern",
+      "slug": "fuettern",
+      "term": "먹이를 주다",
+      "icon": "paw",
+      "tr": {
+        "uz": "yem bermoq",
+        "uz-Cyrl": "ем бермоқ",
+        "ru": "кормить (животных)"
+      },
+      "pron": {
+        "uz": "mo-gi-reul ju-da",
+        "uz-Cyrl": "мо-ги-рэул жу-да",
+        "ru": "мо-ги-рыл джу-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ferma-melken",
+      "slug": "melken",
+      "term": "젖을 짜다",
+      "icon": "milk",
+      "tr": {
+        "uz": "sogʻmoq",
+        "uz-Cyrl": "соғмоқ",
+        "ru": "доить"
+      },
+      "pron": {
+        "uz": "jo-jeul jja-da",
+        "uz-Cyrl": "жо-жэул жжа-да",
+        "ru": "джо-джыл чча-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-bog-baum",
+      "slug": "baum",
+      "term": "나무",
+      "icon": "plant",
+      "tr": {
+        "uz": "daraxt",
+        "uz-Cyrl": "дарахт",
+        "ru": "дерево"
+      },
+      "pron": {
+        "uz": "na-mu",
+        "uz-Cyrl": "на-му",
+        "ru": "на-му"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-baum.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-traube",
+      "slug": "traube",
+      "term": "포도",
+      "icon": "grape",
+      "tr": {
+        "uz": "uzum",
+        "uz-Cyrl": "узум",
+        "ru": "виноград"
+      },
+      "pron": {
+        "uz": "poʻ-doʻ",
+        "uz-Cyrl": "пў-дў",
+        "ru": "по-до"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-traube.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-pfluecken",
+      "slug": "pfluecken",
+      "term": "따다",
+      "icon": "apple",
+      "tr": {
+        "uz": "termoq",
+        "uz-Cyrl": "термоқ",
+        "ru": "срывать, собирать"
+      },
+      "pron": {
+        "uz": "tta-da",
+        "uz-Cyrl": "тта-да",
+        "ru": "тта-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-bog-reif",
+      "slug": "reif",
+      "term": "익은",
+      "icon": "apple",
+      "tr": {
+        "uz": "pishgan",
+        "uz-Cyrl": "пишган",
+        "ru": "спелый"
+      },
+      "pron": {
+        "uz": "i-geun",
+        "uz-Cyrl": "и-гэун",
+        "ru": "и-гын"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-bog-schere",
+      "slug": "schere",
+      "term": "가위",
+      "icon": "tools",
+      "tr": {
+        "uz": "qaychi",
+        "uz-Cyrl": "қайчи",
+        "ru": "ножницы"
+      },
+      "pron": {
+        "uz": "ga-vi",
+        "uz-Cyrl": "га-ви",
+        "ru": "га-ви"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-schere.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-pflanze",
+      "slug": "pflanze",
+      "term": "식물",
+      "icon": "plant",
+      "tr": {
+        "uz": "oʻsimlik",
+        "uz-Cyrl": "ўсимлик",
+        "ru": "растение"
+      },
+      "pron": {
+        "uz": "sing-mul",
+        "uz-Cyrl": "синг-мул",
+        "ru": "синг-мул"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-pflanze.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-giessen",
+      "slug": "giessen",
+      "term": "물을 주다",
+      "icon": "droplet",
+      "tr": {
+        "uz": "sugʻormoq",
+        "uz-Cyrl": "суғормоқ",
+        "ru": "поливать"
+      },
+      "pron": {
+        "uz": "mu-reul ju-da",
+        "uz-Cyrl": "му-рэул жу-да",
+        "ru": "му-рыл джу-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-bog-reihe",
+      "slug": "reihe",
+      "term": "줄",
+      "icon": "plant",
+      "tr": {
+        "uz": "qator",
+        "uz-Cyrl": "қатор",
+        "ru": "ряд"
+      },
+      "pron": {
+        "uz": "jul",
+        "uz-Cyrl": "жул",
+        "ru": "джул"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-reihe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-anhaenger",
+      "slug": "anhaenger",
+      "term": "트레일러",
+      "icon": "truck",
+      "tr": {
+        "uz": "tirkama",
+        "uz-Cyrl": "тиркама",
+        "ru": "прицеп"
+      },
+      "pron": {
+        "uz": "teu-re-il-lo",
+        "uz-Cyrl": "тэу-ре-ил-ло",
+        "ru": "ты-рэ-ил-ло"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-anhaenger.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-pflanzenschutzmittel",
+      "slug": "pflanzenschutzmittel",
+      "term": "농약",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "oʻsimlik himoya vositasi (pestitsid)",
+        "uz-Cyrl": "ўсимлик ҳимоя воситаси (пестицид)",
+        "ru": "средство защиты растений"
+      },
+      "pron": {
+        "uz": "noʻng-yak",
+        "uz-Cyrl": "нўнг-як",
+        "ru": "нонг-як"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-pflanzenschutzmittel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-atemschutzmaske",
+      "slug": "atemschutzmaske",
+      "term": "방독 마스크",
+      "icon": "helmet",
+      "tr": {
+        "uz": "respirator",
+        "uz-Cyrl": "респиратор",
+        "ru": "респиратор"
+      },
+      "pron": {
+        "uz": "bang-doʻk ma-seu-keu",
+        "uz-Cyrl": "банг-дўк ма-сэу-кэу",
+        "ru": "банг-док ма-сы-кы"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-atemschutzmaske.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-duenger",
+      "slug": "duenger",
+      "term": "비료",
+      "icon": "plant",
+      "tr": {
+        "uz": "oʻgʻit",
+        "uz-Cyrl": "ўғит",
+        "ru": "удобрение"
+      },
+      "pron": {
+        "uz": "bi-ryoʻ",
+        "uz-Cyrl": "би-рйў",
+        "ru": "би-рё"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-duenger.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-scheune",
+      "slug": "scheune",
+      "term": "헛간",
+      "icon": "home",
+      "tr": {
+        "uz": "ambar",
+        "uz-Cyrl": "амбар",
+        "ru": "амбар, сарай"
+      },
+      "pron": {
+        "uz": "hot-kkan",
+        "uz-Cyrl": "ҳот-ккан",
+        "ru": "хот-ккан"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-scheune.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-hitze",
+      "slug": "hitze",
+      "term": "더위",
+      "icon": "sun",
+      "tr": {
+        "uz": "jazirama",
+        "uz-Cyrl": "жазирама",
+        "ru": "жара"
+      },
+      "pron": {
+        "uz": "do-vi",
+        "uz-Cyrl": "до-ви",
+        "ru": "до-ви"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-hitze.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-schatten",
+      "slug": "schatten",
+      "term": "그늘",
+      "icon": "sun",
+      "tr": {
+        "uz": "soya",
+        "uz-Cyrl": "соя",
+        "ru": "тень"
+      },
+      "pron": {
+        "uz": "geu-neul",
+        "uz-Cyrl": "гэу-нэул",
+        "ru": "гы-ныл"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-schatten.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-rueckwaerts",
+      "slug": "rueckwaerts",
+      "term": "후진으로",
+      "icon": "truck",
+      "tr": {
+        "uz": "orqaga",
+        "uz-Cyrl": "орқага",
+        "ru": "задним ходом"
+      },
+      "pron": {
+        "uz": "hu-ji-neu-roʻ",
+        "uz-Cyrl": "ҳу-жи-нэу-рў",
+        "ru": "ху-джи-ны-ро"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-dala-ernte",
+      "slug": "ernte",
+      "term": "수확물",
+      "icon": "plant",
+      "tr": {
+        "uz": "hosil (hosil yigʻish)",
+        "uz-Cyrl": "ҳосил (ҳосил йиғиш)",
+        "ru": "урожай"
+      },
+      "pron": {
+        "uz": "su-hvang-mul",
+        "uz-Cyrl": "су-ҳванг-мул",
+        "ru": "су-хванг-мул"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-ernte.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-spargel",
+      "slug": "spargel",
+      "term": "아스파라거스",
+      "icon": "plant",
+      "tr": {
+        "uz": "qushqoʻnmas (sparja)",
+        "uz-Cyrl": "қушқўнмас (спаржа)",
+        "ru": "спаржа"
+      },
+      "pron": {
+        "uz": "a-seu-pa-ra-go-seu",
+        "uz-Cyrl": "а-сэу-па-ра-го-сэу",
+        "ru": "а-сы-па-ра-го-сы"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-spargel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-gurke",
+      "slug": "gurke",
+      "term": "오이",
+      "icon": "salad",
+      "tr": {
+        "uz": "bodring",
+        "uz-Cyrl": "бодринг",
+        "ru": "огурец"
+      },
+      "pron": {
+        "uz": "oʻ-i",
+        "uz-Cyrl": "ў-и",
+        "ru": "о-и"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-gurke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-tomate",
+      "slug": "tomate",
+      "term": "토마토",
+      "icon": "salad",
+      "tr": {
+        "uz": "pomidor",
+        "uz-Cyrl": "помидор",
+        "ru": "помидор"
+      },
+      "pron": {
+        "uz": "toʻ-ma-toʻ",
+        "uz-Cyrl": "тў-ма-тў",
+        "ru": "то-ма-то"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-tomate.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-knien",
+      "slug": "knien",
+      "term": "무릎을 꿇다",
+      "icon": "plant",
+      "tr": {
+        "uz": "tiz choʻkmoq",
+        "uz-Cyrl": "тиз чўкмоқ",
+        "ru": "стоять на коленях"
+      },
+      "pron": {
+        "uz": "mu-reu-peul kkul-ta",
+        "uz-Cyrl": "му-рэу-пэул ккул-та",
+        "ru": "му-ры-пыл ккул-та"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-dala-steige",
+      "slug": "steige",
+      "term": "채소 상자",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "yashik (meva-sabzavot uchun)",
+        "uz-Cyrl": "яшик (мева-сабзавот учун)",
+        "ru": "ящик для овощей"
+      },
+      "pron": {
+        "uz": "che-soʻ sang-ja",
+        "uz-Cyrl": "че-сў санг-жа",
+        "ru": "чэ-со санг-джа"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-steige.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-regen",
+      "slug": "regen",
+      "term": "비",
+      "icon": "droplet",
+      "tr": {
+        "uz": "yomgʻir",
+        "uz-Cyrl": "ёмғир",
+        "ru": "дождь"
+      },
+      "pron": {
+        "uz": "bi",
+        "uz-Cyrl": "би",
+        "ru": "би"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-regen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-pferd",
+      "slug": "pferd",
+      "term": "말",
+      "icon": "paw",
+      "tr": {
+        "uz": "ot",
+        "uz-Cyrl": "от",
+        "ru": "лошадь"
+      },
+      "pron": {
+        "uz": "mal",
+        "uz-Cyrl": "мал",
+        "ru": "мал"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-pferd.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-schaf",
+      "slug": "schaf",
+      "term": "양",
+      "icon": "paw",
+      "tr": {
+        "uz": "qoʻy",
+        "uz-Cyrl": "қўй",
+        "ru": "овца"
+      },
+      "pron": {
+        "uz": "yang",
+        "uz-Cyrl": "янг",
+        "ru": "янг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-schaf.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-weide",
+      "slug": "weide",
+      "term": "목초지",
+      "icon": "plant",
+      "tr": {
+        "uz": "yaylov",
+        "uz-Cyrl": "яйлов",
+        "ru": "пастбище"
+      },
+      "pron": {
+        "uz": "moʻk-choʻ-ji",
+        "uz-Cyrl": "мўк-чў-жи",
+        "ru": "мок-чо-джи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-weide.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-heu",
+      "slug": "heu",
+      "term": "건초",
+      "icon": "plant",
+      "tr": {
+        "uz": "pichan",
+        "uz-Cyrl": "пичан",
+        "ru": "сено"
+      },
+      "pron": {
+        "uz": "gon-choʻ",
+        "uz-Cyrl": "гон-чў",
+        "ru": "гон-чо"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-heu.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-kalb",
+      "slug": "kalb",
+      "term": "송아지",
+      "icon": "paw",
+      "tr": {
+        "uz": "buzoq",
+        "uz-Cyrl": "бузоқ",
+        "ru": "телёнок"
+      },
+      "pron": {
+        "uz": "soʻng-a-ji",
+        "uz-Cyrl": "сўнг-а-жи",
+        "ru": "сонг-а-джи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-kalb.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-ausmisten",
+      "slug": "ausmisten",
+      "term": "분뇨를 치우다",
+      "icon": "home",
+      "tr": {
+        "uz": "goʻngni tozalamoq",
+        "uz-Cyrl": "гўнгни тозаламоқ",
+        "ru": "убирать навоз"
+      },
+      "pron": {
+        "uz": "bun-nyoʻ-reul chi-u-da",
+        "uz-Cyrl": "бун-нйў-рэул чи-у-да",
+        "ru": "бун-нё-рыл чи-у-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ferma-mistgabel",
+      "slug": "mistgabel",
+      "term": "쇠스랑",
+      "icon": "tools",
+      "tr": {
+        "uz": "panshaxa",
+        "uz-Cyrl": "паншаха",
+        "ru": "вилы"
+      },
+      "pron": {
+        "uz": "sve-seu-rang",
+        "uz-Cyrl": "све-сэу-ранг",
+        "ru": "свэ-сы-ранг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-mistgabel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-kirsche",
+      "slug": "kirsche",
+      "term": "체리",
+      "icon": "apple",
+      "tr": {
+        "uz": "gilos",
+        "uz-Cyrl": "гилос",
+        "ru": "черешня, вишня"
+      },
+      "pron": {
+        "uz": "che-ri",
+        "uz-Cyrl": "че-ри",
+        "ru": "чэ-ри"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-kirsche.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-ast",
+      "slug": "ast",
+      "term": "가지",
+      "icon": "plant",
+      "tr": {
+        "uz": "shox",
+        "uz-Cyrl": "шох",
+        "ru": "ветка"
+      },
+      "pron": {
+        "uz": "ga-ji",
+        "uz-Cyrl": "га-жи",
+        "ru": "га-джи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-ast.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-leiter",
+      "slug": "leiter",
+      "term": "사다리",
+      "icon": "ladder",
+      "tr": {
+        "uz": "narvon",
+        "uz-Cyrl": "нарвон",
+        "ru": "лестница"
+      },
+      "pron": {
+        "uz": "sa-da-ri",
+        "uz-Cyrl": "са-да-ри",
+        "ru": "са-да-ри"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-leiter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-weinberg",
+      "slug": "weinberg",
+      "term": "포도밭",
+      "icon": "grape",
+      "tr": {
+        "uz": "uzumzor",
+        "uz-Cyrl": "узумзор",
+        "ru": "виноградник"
+      },
+      "pron": {
+        "uz": "poʻ-doʻ-bat",
+        "uz-Cyrl": "пў-дў-бат",
+        "ru": "по-до-бат"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-weinberg.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-biene",
+      "slug": "biene",
+      "term": "벌",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "asalari",
+        "uz-Cyrl": "асалари",
+        "ru": "пчела"
+      },
+      "pron": {
+        "uz": "bol",
+        "uz-Cyrl": "бол",
+        "ru": "бол"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-biene.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-rasen",
+      "slug": "rasen",
+      "term": "잔디",
+      "icon": "plant",
+      "tr": {
+        "uz": "maysa",
+        "uz-Cyrl": "майса",
+        "ru": "газон"
+      },
+      "pron": {
+        "uz": "jan-di",
+        "uz-Cyrl": "жан-ди",
+        "ru": "джан-ди"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-rasen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-handschuh",
+      "slug": "handschuh",
+      "term": "장갑",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "qoʻlqop",
+        "uz-Cyrl": "қўлқоп",
+        "ru": "перчатка"
+      },
+      "pron": {
+        "uz": "jang-gap",
+        "uz-Cyrl": "жанг-гап",
+        "ru": "джанг-гап"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-handschuh.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-maehdrescher",
+      "slug": "maehdrescher",
+      "term": "콤바인",
+      "icon": "truck",
+      "tr": {
+        "uz": "kombayn",
+        "uz-Cyrl": "комбайн",
+        "ru": "комбайн"
+      },
+      "pron": {
+        "uz": "koʻm-ba-in",
+        "uz-Cyrl": "кўм-ба-ин",
+        "ru": "ком-ба-ин"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-maehdrescher.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-schlauch",
+      "slug": "schlauch",
+      "term": "호스",
+      "icon": "droplet",
+      "tr": {
+        "uz": "shlang",
+        "uz-Cyrl": "шланг",
+        "ru": "шланг"
+      },
+      "pron": {
+        "uz": "hoʻ-seu",
+        "uz-Cyrl": "ҳў-сэу",
+        "ru": "хо-сы"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-schlauch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-pumpe",
+      "slug": "pumpe",
+      "term": "펌프",
+      "icon": "droplet",
+      "tr": {
+        "uz": "nasos",
+        "uz-Cyrl": "насос",
+        "ru": "насос"
+      },
+      "pron": {
+        "uz": "pom-peu",
+        "uz-Cyrl": "пом-пэу",
+        "ru": "пом-пы"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-pumpe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-diesel",
+      "slug": "diesel",
+      "term": "경유",
+      "icon": "truck",
+      "tr": {
+        "uz": "dizel yoqilgʻisi",
+        "uz-Cyrl": "дизель ёқилғиси",
+        "ru": "дизельное топливо"
+      },
+      "pron": {
+        "uz": "gyong-yu",
+        "uz-Cyrl": "гёнг-ю",
+        "ru": "гёнг-ю"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-diesel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-hut",
+      "slug": "hut",
+      "term": "모자",
+      "icon": "sun",
+      "tr": {
+        "uz": "shlyapa",
+        "uz-Cyrl": "шляпа",
+        "ru": "шляпа"
+      },
+      "pron": {
+        "uz": "moʻ-ja",
+        "uz-Cyrl": "мў-жа",
+        "ru": "мо-джа"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-hut.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-zecke",
+      "slug": "zecke",
+      "term": "진드기",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "kana",
+        "uz-Cyrl": "кана",
+        "ru": "клещ"
+      },
+      "pron": {
+        "uz": "jin-deu-gi",
+        "uz-Cyrl": "жин-дэу-ги",
+        "ru": "джин-ды-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-zecke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-gewitter",
+      "slug": "gewitter",
+      "term": "뇌우",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "momaqaldiroq",
+        "uz-Cyrl": "момақалдироқ",
+        "ru": "гроза"
+      },
+      "pron": {
+        "uz": "nve-u",
+        "uz-Cyrl": "нве-у",
+        "ru": "нвэ-у"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-gewitter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-kiste",
+      "slug": "kiste",
+      "term": "상자",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "yashik (quti)",
+        "uz-Cyrl": "яшик (қути)",
+        "ru": "ящик"
+      },
+      "pron": {
+        "uz": "sang-ja",
+        "uz-Cyrl": "санг-жа",
+        "ru": "санг-джа"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-kiste.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-foerderband",
+      "slug": "foerderband",
+      "term": "컨베이어 벨트",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "konveyer lentasi",
+        "uz-Cyrl": "конвейер лентаси",
+        "ru": "конвейерная лента"
+      },
+      "pron": {
+        "uz": "kon-be-i-o bel-teu",
+        "uz-Cyrl": "кон-бе-и-о бел-тэу",
+        "ru": "кон-бэ-и-о бэл-ты"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-foerderband.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-aussortieren",
+      "slug": "aussortieren",
+      "term": "골라내다",
+      "icon": "check",
+      "tr": {
+        "uz": "saralab ajratmoq",
+        "uz-Cyrl": "саралаб ажратмоқ",
+        "ru": "отбраковывать"
+      },
+      "pron": {
+        "uz": "goʻl-la-ne-da",
+        "uz-Cyrl": "гўл-ла-не-да",
+        "ru": "гол-ла-нэ-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-saralash-faul",
+      "slug": "faul",
+      "term": "썩은",
+      "icon": "trash",
+      "tr": {
+        "uz": "chirigan",
+        "uz-Cyrl": "чириган",
+        "ru": "гнилой"
+      },
+      "pron": {
+        "uz": "sso-geun",
+        "uz-Cyrl": "ссо-гэун",
+        "ru": "ссо-гын"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-saralash-druckstelle",
+      "slug": "druckstelle",
+      "term": "눌린 자국",
+      "icon": "eye",
+      "tr": {
+        "uz": "ezilgan joy (dogʻ)",
+        "uz-Cyrl": "эзилган жой (доғ)",
+        "ru": "вмятина (на фрукте)"
+      },
+      "pron": {
+        "uz": "nul-lin ja-guk",
+        "uz-Cyrl": "нул-лин жа-гук",
+        "ru": "нул-лин джа-гук"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-druckstelle.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-schale",
+      "slug": "schale",
+      "term": "트레이",
+      "icon": "bowl",
+      "tr": {
+        "uz": "plastik idishcha (lotok)",
+        "uz-Cyrl": "пластик идишча (лоток)",
+        "ru": "лоток"
+      },
+      "pron": {
+        "uz": "teu-re-i",
+        "uz-Cyrl": "тэу-ре-и",
+        "ru": "ты-рэ-и"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-schale.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-kilo",
+      "slug": "kilo",
+      "term": "킬로그램",
+      "icon": "ruler",
+      "tr": {
+        "uz": "kilogramm",
+        "uz-Cyrl": "килограмм",
+        "ru": "килограмм"
+      },
+      "pron": {
+        "uz": "kil-loʻ-geu-rem",
+        "uz-Cyrl": "кил-лў-гэу-рем",
+        "ru": "кил-ло-гы-рэм"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-kilo.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-voll",
+      "slug": "voll",
+      "term": "가득 찬",
+      "icon": "check",
+      "tr": {
+        "uz": "toʻla",
+        "uz-Cyrl": "тўла",
+        "ru": "полный"
+      },
+      "pron": {
+        "uz": "ga-deuk chan",
+        "uz-Cyrl": "га-дэук чан",
+        "ru": "га-дык чан"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-saralash-leer",
+      "slug": "leer",
+      "term": "빈",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "boʻsh",
+        "uz-Cyrl": "бўш",
+        "ru": "пустой"
+      },
+      "pron": {
+        "uz": "bin",
+        "uz-Cyrl": "бин",
+        "ru": "бин"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-saralash-packhalle",
+      "slug": "packhalle",
+      "term": "포장장",
+      "icon": "building",
+      "tr": {
+        "uz": "qadoqlash sexi",
+        "uz-Cyrl": "қадоқлаш сехи",
+        "ru": "упаковочный цех"
+      },
+      "pron": {
+        "uz": "poʻ-jang-jang",
+        "uz-Cyrl": "пў-жанг-жанг",
+        "ru": "по-джанг-джанг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-packhalle.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-salat",
+      "slug": "salat",
+      "term": "상추",
+      "icon": "salad",
+      "tr": {
+        "uz": "salat bargi",
+        "uz-Cyrl": "салат барги",
+        "ru": "салат (растение)"
+      },
+      "pron": {
+        "uz": "sang-chu",
+        "uz-Cyrl": "санг-чу",
+        "ru": "санг-чу"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-salat.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-kartoffel",
+      "slug": "kartoffel",
+      "term": "감자",
+      "icon": "plant",
+      "tr": {
+        "uz": "kartoshka",
+        "uz-Cyrl": "картошка",
+        "ru": "картофель"
+      },
+      "pron": {
+        "uz": "gam-ja",
+        "uz-Cyrl": "гам-жа",
+        "ru": "гам-джа"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-kartoffel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-zwiebel",
+      "slug": "zwiebel",
+      "term": "양파",
+      "icon": "plant",
+      "tr": {
+        "uz": "piyoz",
+        "uz-Cyrl": "пиёз",
+        "ru": "лук"
+      },
+      "pron": {
+        "uz": "yang-pa",
+        "uz-Cyrl": "янг-па",
+        "ru": "янг-па"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-zwiebel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-moehre",
+      "slug": "moehre",
+      "term": "당근",
+      "icon": "plant",
+      "tr": {
+        "uz": "sabzi",
+        "uz-Cyrl": "сабзи",
+        "ru": "морковь"
+      },
+      "pron": {
+        "uz": "dang-geun",
+        "uz-Cyrl": "данг-гэун",
+        "ru": "данг-гын"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-moehre.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-kuehlraum",
+      "slug": "kuehlraum",
+      "term": "저온 창고",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "sovutish xonasi",
+        "uz-Cyrl": "совутиш хонаси",
+        "ru": "холодильное помещение"
+      },
+      "pron": {
+        "uz": "jo-oʻn chang-goʻ",
+        "uz-Cyrl": "жо-ўн чанг-гў",
+        "ru": "джо-он чанг-го"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-kuehlraum.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-wetter",
+      "slug": "wetter",
+      "term": "날씨",
+      "icon": "sun",
+      "tr": {
+        "uz": "ob-havo",
+        "uz-Cyrl": "об-ҳаво",
+        "ru": "погода"
+      },
+      "pron": {
+        "uz": "nal-ssi",
+        "uz-Cyrl": "нал-сси",
+        "ru": "нал-сси"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-wetter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-sonne",
+      "slug": "sonne",
+      "term": "해",
+      "icon": "sun",
+      "tr": {
+        "uz": "quyosh",
+        "uz-Cyrl": "қуёш",
+        "ru": "солнце"
+      },
+      "pron": {
+        "uz": "he",
+        "uz-Cyrl": "ҳе",
+        "ru": "хэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-sonne.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-wind",
+      "slug": "wind",
+      "term": "바람",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "shamol",
+        "uz-Cyrl": "шамол",
+        "ru": "ветер"
+      },
+      "pron": {
+        "uz": "ba-ram",
+        "uz-Cyrl": "ба-рам",
+        "ru": "ба-рам"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-wind.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-frost",
+      "slug": "frost",
+      "term": "서리",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "ayoz",
+        "uz-Cyrl": "аёз",
+        "ru": "мороз"
+      },
+      "pron": {
+        "uz": "so-ri",
+        "uz-Cyrl": "со-ри",
+        "ru": "со-ри"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-frost.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-hagel",
+      "slug": "hagel",
+      "term": "우박",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "doʻl",
+        "uz-Cyrl": "дўл",
+        "ru": "град"
+      },
+      "pron": {
+        "uz": "u-bak",
+        "uz-Cyrl": "у-бак",
+        "ru": "у-бак"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-hagel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-nass",
+      "slug": "nass",
+      "term": "젖은",
+      "icon": "droplet",
+      "tr": {
+        "uz": "hoʻl",
+        "uz-Cyrl": "ҳўл",
+        "ru": "мокрый"
+      },
+      "pron": {
+        "uz": "jo-jeun",
+        "uz-Cyrl": "жо-жэун",
+        "ru": "джо-джын"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ob-havo-trocken",
+      "slug": "trocken",
+      "term": "마른",
+      "icon": "sun",
+      "tr": {
+        "uz": "quruq",
+        "uz-Cyrl": "қуруқ",
+        "ru": "сухой"
+      },
+      "pron": {
+        "uz": "ma-reun",
+        "uz-Cyrl": "ма-рэун",
+        "ru": "ма-рын"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ob-havo-heiss",
+      "slug": "heiss",
+      "term": "더운",
+      "icon": "sun",
+      "tr": {
+        "uz": "issiq (jazirama)",
+        "uz-Cyrl": "иссиқ (жазирама)",
+        "ru": "жаркий"
+      },
+      "pron": {
+        "uz": "do-un",
+        "uz-Cyrl": "до-ун",
+        "ru": "до-ун"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ob-havo-kalt",
+      "slug": "kalt",
+      "term": "추운",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "sovuq",
+        "uz-Cyrl": "совуқ",
+        "ru": "холодный"
+      },
+      "pron": {
+        "uz": "chu-un",
+        "uz-Cyrl": "чу-ун",
+        "ru": "чу-ун"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ob-havo-fruehling",
+      "slug": "fruehling",
+      "term": "봄",
+      "icon": "plant",
+      "tr": {
+        "uz": "bahor",
+        "uz-Cyrl": "баҳор",
+        "ru": "весна"
+      },
+      "pron": {
+        "uz": "boʻm",
+        "uz-Cyrl": "бўм",
+        "ru": "бом"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-fruehling.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-sommer",
+      "slug": "sommer",
+      "term": "여름",
+      "icon": "sun",
+      "tr": {
+        "uz": "yoz",
+        "uz-Cyrl": "ёз",
+        "ru": "лето"
+      },
+      "pron": {
+        "uz": "yo-reum",
+        "uz-Cyrl": "ё-рэум",
+        "ru": "ё-рым"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-sommer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-herbst",
+      "slug": "herbst",
+      "term": "가을",
+      "icon": "apple",
+      "tr": {
+        "uz": "kuz",
+        "uz-Cyrl": "куз",
+        "ru": "осень"
+      },
+      "pron": {
+        "uz": "ga-eul",
+        "uz-Cyrl": "га-эул",
+        "ru": "га-ыл"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-herbst.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-winter",
+      "slug": "winter",
+      "term": "겨울",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "qish",
+        "uz-Cyrl": "қиш",
+        "ru": "зима"
+      },
+      "pron": {
+        "uz": "gyo-ul",
+        "uz-Cyrl": "гё-ул",
+        "ru": "гё-ул"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-winter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-regenjacke",
+      "slug": "regenjacke",
+      "term": "비옷",
+      "icon": "shirt",
+      "tr": {
+        "uz": "yomgʻirpoʻsh",
+        "uz-Cyrl": "ёмғирпўш",
+        "ru": "дождевик"
+      },
+      "pron": {
+        "uz": "bi-oʻt",
+        "uz-Cyrl": "би-ўт",
+        "ru": "би-от"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-regenjacke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-es-regnet",
+      "slug": "es-regnet",
+      "term": "비가 와요.",
+      "icon": "droplet",
+      "tr": {
+        "uz": "Yomgʻir yogʻyapti.",
+        "uz-Cyrl": "Ёмғир ёғяпти.",
+        "ru": "Идёт дождь."
+      },
+      "pron": {
+        "uz": "bi-ga va-yoʻ.",
+        "uz-Cyrl": "би-га ва-йў.",
+        "ru": "би-га ва-ё."
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-tierarzt",
+      "slug": "tierarzt",
+      "term": "수의사",
+      "icon": "stethoscope",
+      "tr": {
+        "uz": "veterinar",
+        "uz-Cyrl": "ветеринар",
+        "ru": "ветеринар"
+      },
+      "pron": {
+        "uz": "su-ui-sa",
+        "uz-Cyrl": "су-уи-са",
+        "ru": "су-ый-са"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-tierarzt.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-krank",
+      "slug": "krank",
+      "term": "아픈",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "kasal",
+        "uz-Cyrl": "касал",
+        "ru": "больной"
+      },
+      "pron": {
+        "uz": "a-peun",
+        "uz-Cyrl": "а-пэун",
+        "ru": "а-пын"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-hinken",
+      "slug": "hinken",
+      "term": "절뚝거리다",
+      "icon": "paw",
+      "tr": {
+        "uz": "oqsoqlanmoq",
+        "uz-Cyrl": "оқсоқланмоқ",
+        "ru": "хромать"
+      },
+      "pron": {
+        "uz": "jol-ttuk-kko-ri-da",
+        "uz-Cyrl": "жол-ттук-кко-ри-да",
+        "ru": "джол-ттук-кко-ри-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-fressen",
+      "slug": "fressen",
+      "term": "먹다",
+      "icon": "paw",
+      "tr": {
+        "uz": "yemoq (hayvon)",
+        "uz-Cyrl": "емоқ (ҳайвон)",
+        "ru": "есть (о животных)"
+      },
+      "pron": {
+        "uz": "mok-tta",
+        "uz-Cyrl": "мок-тта",
+        "ru": "мок-тта"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-das-tier-frisst-nicht",
+      "slug": "das-tier-frisst-nicht",
+      "term": "동물이 먹이를 안 먹어요.",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "Hayvon yemayapti.",
+        "uz-Cyrl": "Ҳайвон емаяпти.",
+        "ru": "Животное не ест."
+      },
+      "pron": {
+        "uz": "doʻng-mu-ri mo-gi-reul an mo-go-yoʻ.",
+        "uz-Cyrl": "дўнг-му-ри мо-ги-рэул ан мо-го-йў.",
+        "ru": "донг-му-ри мо-ги-рыл ан мо-го-ё."
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-geburt",
+      "slug": "geburt",
+      "term": "출산",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "tugʻish",
+        "uz-Cyrl": "туғиш",
+        "ru": "роды"
+      },
+      "pron": {
+        "uz": "chul-san",
+        "uz-Cyrl": "чул-сан",
+        "ru": "чул-сан"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-geburt.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-kalben",
+      "slug": "kalben",
+      "term": "송아지를 낳다",
+      "icon": "paw",
+      "tr": {
+        "uz": "buzoqlamoq",
+        "uz-Cyrl": "бузоқламоқ",
+        "ru": "телиться"
+      },
+      "pron": {
+        "uz": "soʻng-a-ji-reul na-ta",
+        "uz-Cyrl": "сўнг-а-жи-рэул на-та",
+        "ru": "сонг-а-джи-рыл на-та"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-ferkel",
+      "slug": "ferkel",
+      "term": "새끼 돼지",
+      "icon": "pig",
+      "tr": {
+        "uz": "choʻchqa bolasi",
+        "uz-Cyrl": "чўчқа боласи",
+        "ru": "поросёнок"
+      },
+      "pron": {
+        "uz": "se-kki dve-ji",
+        "uz-Cyrl": "се-кки две-жи",
+        "ru": "сэ-кки двэ-джи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-ferkel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-traenke",
+      "slug": "traenke",
+      "term": "급수기",
+      "icon": "droplet",
+      "tr": {
+        "uz": "sugʻorish idishi",
+        "uz-Cyrl": "суғориш идиши",
+        "ru": "поилка"
+      },
+      "pron": {
+        "uz": "geup-ssu-gi",
+        "uz-Cyrl": "гэуп-ссу-ги",
+        "ru": "гып-ссу-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-traenke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-ohrmarke",
+      "slug": "ohrmarke",
+      "term": "귀표",
+      "icon": "id",
+      "tr": {
+        "uz": "quloq birkasi",
+        "uz-Cyrl": "қулоқ биркаси",
+        "ru": "ушная бирка"
+      },
+      "pron": {
+        "uz": "gvi-pyoʻ",
+        "uz-Cyrl": "гви-пйў",
+        "ru": "гви-пё"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-ohrmarke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-bulle",
+      "slug": "bulle",
+      "term": "황소",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "buqa",
+        "uz-Cyrl": "буқа",
+        "ru": "бык"
+      },
+      "pron": {
+        "uz": "hvang-soʻ",
+        "uz-Cyrl": "ҳванг-сў",
+        "ru": "хванг-со"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-bulle.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-treten",
+      "slug": "treten",
+      "term": "발로 차다",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "tepmoq",
+        "uz-Cyrl": "тепмоқ",
+        "ru": "лягаться"
+      },
+      "pron": {
+        "uz": "bal-loʻ cha-da",
+        "uz-Cyrl": "бал-лў ча-да",
+        "ru": "бал-ло ча-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-desinfektionswanne",
+      "slug": "desinfektionswanne",
+      "term": "소독조",
+      "icon": "droplet",
+      "tr": {
+        "uz": "oyoq kiyim dezinfeksiya vannasi",
+        "uz-Cyrl": "оёқ кийим дезинфекция ваннаси",
+        "ru": "дезинфекционная ванночка"
+      },
+      "pron": {
+        "uz": "soʻ-doʻk-jjoʻ",
+        "uz-Cyrl": "сў-дўк-жжў",
+        "ru": "со-док-ччо"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-desinfektionswanne.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-medikament",
+      "slug": "medikament",
+      "term": "약",
+      "icon": "pill",
+      "tr": {
+        "uz": "dori",
+        "uz-Cyrl": "дори",
+        "ru": "лекарство"
+      },
+      "pron": {
+        "uz": "yak",
+        "uz-Cyrl": "як",
+        "ru": "як"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-medikament.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-ei",
+      "slug": "ei",
+      "term": "달걀",
+      "icon": "egg",
+      "tr": {
+        "uz": "tuxum",
+        "uz-Cyrl": "тухум",
+        "ru": "яйцо"
+      },
+      "pron": {
+        "uz": "dal-gyal",
+        "uz-Cyrl": "дал-гял",
+        "ru": "дал-гял"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-ei.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-saisonarbeit",
+      "slug": "saisonarbeit",
+      "term": "계절 근로",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "mavsumiy ish",
+        "uz-Cyrl": "мавсумий иш",
+        "ru": "сезонная работа"
+      },
+      "pron": {
+        "uz": "ge-jol geul-loʻ",
+        "uz-Cyrl": "ге-жол гэул-лў",
+        "ru": "гэ-джол гыл-ло"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-saisonarbeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-saisonkraft",
+      "slug": "saisonkraft",
+      "term": "계절 근로자",
+      "icon": "users",
+      "tr": {
+        "uz": "mavsumiy ishchi",
+        "uz-Cyrl": "мавсумий ишчи",
+        "ru": "сезонный работник"
+      },
+      "pron": {
+        "uz": "ge-jol geul-loʻ-ja",
+        "uz-Cyrl": "ге-жол гэул-лў-жа",
+        "ru": "гэ-джол гыл-ло-джа"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-saisonkraft.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-unterkunft",
+      "slug": "unterkunft",
+      "term": "숙소",
+      "icon": "home",
+      "tr": {
+        "uz": "turar joy",
+        "uz-Cyrl": "турар жой",
+        "ru": "жильё"
+      },
+      "pron": {
+        "uz": "suk-ssoʻ",
+        "uz-Cyrl": "сук-ссў",
+        "ru": "сук-ссо"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-unterkunft.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-stundenlohn",
+      "slug": "stundenlohn",
+      "term": "시급",
+      "icon": "receipt",
+      "tr": {
+        "uz": "soatbay ish haqi",
+        "uz-Cyrl": "соатбай иш ҳақи",
+        "ru": "почасовая оплата"
+      },
+      "pron": {
+        "uz": "si-geup",
+        "uz-Cyrl": "си-гэуп",
+        "ru": "си-гып"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-stundenlohn.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-vorarbeiter",
+      "slug": "vorarbeiter",
+      "term": "작업 반장",
+      "icon": "user",
+      "tr": {
+        "uz": "brigadir",
+        "uz-Cyrl": "бригадир",
+        "ru": "бригадир"
+      },
+      "pron": {
+        "uz": "ja-gop ban-jang",
+        "uz-Cyrl": "жа-гоп бан-жанг",
+        "ru": "джа-гоп бан-джанг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-vorarbeiter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-gruppe",
+      "slug": "gruppe",
+      "term": "조",
+      "icon": "users",
+      "tr": {
+        "uz": "guruh",
+        "uz-Cyrl": "гуруҳ",
+        "ru": "группа"
+      },
+      "pron": {
+        "uz": "joʻ",
+        "uz-Cyrl": "жў",
+        "ru": "джо"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-gruppe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-akkordlohn",
+      "slug": "akkordlohn",
+      "term": "성과급",
+      "icon": "receipt",
+      "tr": {
+        "uz": "ishbay haq (hajmga qarab)",
+        "uz-Cyrl": "ишбай ҳақ (ҳажмга қараб)",
+        "ru": "сдельная оплата"
+      },
+      "pron": {
+        "uz": "song-gva-geup",
+        "uz-Cyrl": "сонг-гва-гэуп",
+        "ru": "сонг-гва-гып"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-akkordlohn.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-arbeitskleidung",
+      "slug": "arbeitskleidung",
+      "term": "작업복",
+      "icon": "shirt",
+      "tr": {
+        "uz": "ish kiyimi",
+        "uz-Cyrl": "иш кийими",
+        "ru": "рабочая одежда"
+      },
+      "pron": {
+        "uz": "ja-gop-ppoʻk",
+        "uz-Cyrl": "жа-гоп-ппўк",
+        "ru": "джа-гоп-ппок"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-arbeitskleidung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-trinkpause",
+      "slug": "trinkpause",
+      "term": "물 마시는 휴식",
+      "icon": "droplet",
+      "tr": {
+        "uz": "suv ichish tanaffusi",
+        "uz-Cyrl": "сув ичиш танаффуси",
+        "ru": "перерыв попить"
+      },
+      "pron": {
+        "uz": "mul ma-si-neun hyu-sik",
+        "uz-Cyrl": "мул ма-си-нэун ҳю-сик",
+        "ru": "мул ма-си-нын хю-сик"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-trinkpause.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-trinkwasser",
+      "slug": "trinkwasser",
+      "term": "식수",
+      "icon": "droplet",
+      "tr": {
+        "uz": "ichimlik suvi",
+        "uz-Cyrl": "ичимлик суви",
+        "ru": "питьевая вода"
+      },
+      "pron": {
+        "uz": "sik-ssu",
+        "uz-Cyrl": "сик-ссу",
+        "ru": "сик-ссу"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-trinkwasser.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-wann-fangen-wir-an",
+      "slug": "wann-fangen-wir-an",
+      "term": "언제 시작해요?",
+      "icon": "clock",
+      "tr": {
+        "uz": "Qachon boshlaymiz?",
+        "uz-Cyrl": "Қачон бошлаймиз?",
+        "ru": "Когда мы начинаем?"
+      },
+      "pron": {
+        "uz": "on-je si-ja-ke-yoʻ?",
+        "uz-Cyrl": "он-же си-жа-ке-йў?",
+        "ru": "он-джэ си-джа-кэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-frueh",
+      "slug": "frueh",
+      "term": "일찍",
+      "icon": "sunrise",
+      "tr": {
+        "uz": "erta",
+        "uz-Cyrl": "эрта",
+        "ru": "рано"
+      },
+      "pron": {
+        "uz": "il-jjik",
+        "uz-Cyrl": "ил-жжик",
+        "ru": "ил-ччик"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-abholen",
+      "slug": "abholen",
+      "term": "데리러 가다",
+      "icon": "bus",
+      "tr": {
+        "uz": "olib ketmoq (kutib olmoq)",
+        "uz-Cyrl": "олиб кетмоқ (кутиб олмоқ)",
+        "ru": "забирать (кого-то)"
+      },
+      "pron": {
+        "uz": "de-ri-ro ga-da",
+        "uz-Cyrl": "де-ри-ро га-да",
+        "ru": "дэ-ри-ро га-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-arbeitstag",
+      "slug": "arbeitstag",
+      "term": "근무일",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "ish kuni",
+        "uz-Cyrl": "иш куни",
+        "ru": "рабочий день"
+      },
+      "pron": {
+        "uz": "geun-mu-il",
+        "uz-Cyrl": "гэун-му-ил",
+        "ru": "гын-му-ил"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-arbeitstag.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-ansprechpartner",
+      "slug": "ansprechpartner",
+      "term": "담당자",
+      "icon": "user",
+      "tr": {
+        "uz": "murojaat qilinadigan shaxs",
+        "uz-Cyrl": "мурожаат қилинадиган шахс",
+        "ru": "контактное лицо"
+      },
+      "pron": {
+        "uz": "dam-dang-ja",
+        "uz-Cyrl": "дам-данг-жа",
+        "ru": "дам-данг-джа"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-ansprechpartner.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-paprika",
+      "slug": "paprika",
+      "term": "파프리카",
+      "icon": "salad",
+      "tr": {
+        "uz": "qalampir (bulgʻor qalampiri)",
+        "uz-Cyrl": "қалампир (булғор қалампири)",
+        "ru": "перец (сладкий)"
+      },
+      "pron": {
+        "uz": "pa-peu-ri-ka",
+        "uz-Cyrl": "па-пэу-ри-ка",
+        "ru": "па-пы-ри-ка"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-paprika.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-beet",
+      "slug": "beet",
+      "term": "밭두둑",
+      "icon": "plant",
+      "tr": {
+        "uz": "joʻyak, pol",
+        "uz-Cyrl": "жўяк, пол",
+        "ru": "грядка"
+      },
+      "pron": {
+        "uz": "bat-ttu-duk",
+        "uz-Cyrl": "бат-тту-дук",
+        "ru": "бат-тту-дук"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-beet.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-topf",
+      "slug": "topf",
+      "term": "화분",
+      "icon": "plant",
+      "tr": {
+        "uz": "tuvak",
+        "uz-Cyrl": "тувак",
+        "ru": "горшок"
+      },
+      "pron": {
+        "uz": "hva-bun",
+        "uz-Cyrl": "ҳва-бун",
+        "ru": "хва-бун"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-topf.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-erde",
+      "slug": "erde",
+      "term": "흙",
+      "icon": "plant",
+      "tr": {
+        "uz": "tuproq",
+        "uz-Cyrl": "тупроқ",
+        "ru": "земля, грунт"
+      },
+      "pron": {
+        "uz": "heuk",
+        "uz-Cyrl": "ҳэук",
+        "ru": "хык"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-erde.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-lueftung",
+      "slug": "lueftung",
+      "term": "환기",
+      "icon": "wave-sine",
+      "tr": {
+        "uz": "shamollatish",
+        "uz-Cyrl": "шамоллатиш",
+        "ru": "проветривание, вентиляция"
+      },
+      "pron": {
+        "uz": "hvan-gi",
+        "uz-Cyrl": "ҳван-ги",
+        "ru": "хван-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-lueftung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-luftfeuchtigkeit",
+      "slug": "luftfeuchtigkeit",
+      "term": "습도",
+      "icon": "droplet",
+      "tr": {
+        "uz": "havo namligi",
+        "uz-Cyrl": "ҳаво намлиги",
+        "ru": "влажность воздуха"
+      },
+      "pron": {
+        "uz": "seup-ttoʻ",
+        "uz-Cyrl": "сэуп-ттў",
+        "ru": "сып-тто"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-luftfeuchtigkeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-betreten-verboten",
+      "slug": "betreten-verboten",
+      "term": "출입 금지!",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "Kirish mumkin emas!",
+        "uz-Cyrl": "Кириш мумкин эмас!",
+        "ru": "Вход запрещён!"
+      },
+      "pron": {
+        "uz": "chu-rip geum-ji!",
+        "uz-Cyrl": "чу-рип гэум-жи!",
+        "ru": "чу-рип гым-джи!"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "issiqxona",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-issiqxona-ausgeizen",
+      "slug": "ausgeizen",
+      "term": "곁순을 따다",
+      "icon": "leaf",
+      "tr": {
+        "uz": "chilpish (yon novdalarni olish)",
+        "uz-Cyrl": "чилпиш (ён новдаларни олиш)",
+        "ru": "пасынковать"
+      },
+      "pron": {
+        "uz": "gyot-ssu-neul tta-da",
+        "uz-Cyrl": "гёт-ссу-нэул тта-да",
+        "ru": "гёт-ссу-ныл тта-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-issiqxona-anbinden",
+      "slug": "anbinden",
+      "term": "묶다",
+      "icon": "leaf",
+      "tr": {
+        "uz": "bogʻlamoq (tayanchga)",
+        "uz-Cyrl": "боғламоқ (таянчга)",
+        "ru": "подвязывать"
+      },
+      "pron": {
+        "uz": "muk-tta",
+        "uz-Cyrl": "мук-тта",
+        "ru": "мук-тта"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-issiqxona-schnur",
+      "slug": "schnur",
+      "term": "끈",
+      "icon": "ripple",
+      "tr": {
+        "uz": "ip",
+        "uz-Cyrl": "ип",
+        "ru": "шнур, верёвка"
+      },
+      "pron": {
+        "uz": "kkeun",
+        "uz-Cyrl": "ккэун",
+        "ru": "ккын"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-schnur.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-bluete",
+      "slug": "bluete",
+      "term": "꽃",
+      "icon": "plant",
+      "tr": {
+        "uz": "gul (oʻsimlik guli)",
+        "uz-Cyrl": "гул (ўсимлик гули)",
+        "ru": "цветок, цветение"
+      },
+      "pron": {
+        "uz": "kkoʻt",
+        "uz-Cyrl": "ккўт",
+        "ru": "ккот"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-bluete.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-schaedling",
+      "slug": "schaedling",
+      "term": "해충",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "zararkunanda",
+        "uz-Cyrl": "зараркунанда",
+        "ru": "вредитель"
+      },
+      "pron": {
+        "uz": "he-chung",
+        "uz-Cyrl": "ҳе-чунг",
+        "ru": "хэ-чунг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-schaedling.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-temperatur",
+      "slug": "temperatur",
+      "term": "온도",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "harorat",
+        "uz-Cyrl": "ҳарорат",
+        "ru": "температура"
+      },
+      "pron": {
+        "uz": "oʻn-doʻ",
+        "uz-Cyrl": "ўн-дў",
+        "ru": "он-до"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-temperatur.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-schwuel",
+      "slug": "schwuel",
+      "term": "후덥지근한",
+      "icon": "sun",
+      "tr": {
+        "uz": "dim (issiq va nam)",
+        "uz-Cyrl": "дим (иссиқ ва нам)",
+        "ru": "душно"
+      },
+      "pron": {
+        "uz": "hu-dop-jji-geun-han",
+        "uz-Cyrl": "ҳу-доп-жжи-гэун-ҳан",
+        "ru": "ху-доп-ччи-гын-хан"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-issiqxona-gaertnerei",
+      "slug": "gaertnerei",
+      "term": "원예 농장",
+      "icon": "plant",
+      "tr": {
+        "uz": "bogʻdorchilik xoʻjaligi",
+        "uz-Cyrl": "боғдорчилик хўжалиги",
+        "ru": "садоводческое хозяйство"
+      },
+      "pron": {
+        "uz": "vo-nye noʻng-jang",
+        "uz-Cyrl": "во-не нўнг-жанг",
+        "ru": "во-не нонг-джанг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-gaertnerei.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-milch",
+      "slug": "milch",
+      "term": "우유",
+      "icon": "milk",
+      "tr": {
+        "uz": "sut",
+        "uz-Cyrl": "сут",
+        "ru": "молоко"
+      },
+      "pron": {
+        "uz": "u-yu",
+        "uz-Cyrl": "у-ю",
+        "ru": "у-ю"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-milch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-melkstand",
+      "slug": "melkstand",
+      "term": "착유장",
+      "icon": "home",
+      "tr": {
+        "uz": "sogʻish joyi",
+        "uz-Cyrl": "соғиш жойи",
+        "ru": "доильный зал"
+      },
+      "pron": {
+        "uz": "cha-gyu-jang",
+        "uz-Cyrl": "ча-гю-жанг",
+        "ru": "ча-гю-джанг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-melkstand.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-melkmaschine",
+      "slug": "melkmaschine",
+      "term": "착유기",
+      "icon": "tools",
+      "tr": {
+        "uz": "sogʻish apparati",
+        "uz-Cyrl": "соғиш аппарати",
+        "ru": "доильный аппарат"
+      },
+      "pron": {
+        "uz": "cha-gyu-gi",
+        "uz-Cyrl": "ча-гю-ги",
+        "ru": "ча-гю-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-melkmaschine.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-euter",
+      "slug": "euter",
+      "term": "젖통",
+      "icon": "milk",
+      "tr": {
+        "uz": "yelin",
+        "uz-Cyrl": "елин",
+        "ru": "вымя"
+      },
+      "pron": {
+        "uz": "jot-toʻng",
+        "uz-Cyrl": "жот-тўнг",
+        "ru": "джот-тонг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-euter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-zitze",
+      "slug": "zitze",
+      "term": "젖꼭지",
+      "icon": "milk",
+      "tr": {
+        "uz": "soʻrgʻich (yelinda)",
+        "uz-Cyrl": "сўрғич (елинда)",
+        "ru": "сосок"
+      },
+      "pron": {
+        "uz": "jot-kkoʻk-jji",
+        "uz-Cyrl": "жот-ккўк-жжи",
+        "ru": "джот-ккок-ччи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-zitze.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-milchtank",
+      "slug": "milchtank",
+      "term": "원유 탱크",
+      "icon": "milk",
+      "tr": {
+        "uz": "sut tanki",
+        "uz-Cyrl": "сут танки",
+        "ru": "молочный танк"
+      },
+      "pron": {
+        "uz": "vo-nyu teng-keu",
+        "uz-Cyrl": "во-ню тенг-кэу",
+        "ru": "во-ню тэнг-кы"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-milchtank.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-kuehlen",
+      "slug": "kuehlen",
+      "term": "냉각하다",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "sovutmoq",
+        "uz-Cyrl": "совутмоқ",
+        "ru": "охлаждать"
+      },
+      "pron": {
+        "uz": "neng-ga-ka-da",
+        "uz-Cyrl": "ненг-га-ка-да",
+        "ru": "нэнг-га-ка-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-sauber",
+      "slug": "sauber",
+      "term": "깨끗한",
+      "icon": "droplet",
+      "tr": {
+        "uz": "toza",
+        "uz-Cyrl": "тоза",
+        "ru": "чистый"
+      },
+      "pron": {
+        "uz": "kke-kkeu-tan",
+        "uz-Cyrl": "кке-ккэу-тан",
+        "ru": "ккэ-ккы-тан"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-herde",
+      "slug": "herde",
+      "term": "무리",
+      "icon": "paw",
+      "tr": {
+        "uz": "poda",
+        "uz-Cyrl": "пода",
+        "ru": "стадо"
+      },
+      "pron": {
+        "uz": "mu-ri",
+        "uz-Cyrl": "му-ри",
+        "ru": "му-ри"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-herde.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-faerse",
+      "slug": "faerse",
+      "term": "미경산우",
+      "icon": "paw",
+      "tr": {
+        "uz": "gʻunajin",
+        "uz-Cyrl": "ғунажин",
+        "ru": "тёлка (нетель)"
+      },
+      "pron": {
+        "uz": "mi-gyong-sa-nu",
+        "uz-Cyrl": "ми-гёнг-са-ну",
+        "ru": "ми-гёнг-са-ну"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-faerse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-kraftfutter",
+      "slug": "kraftfutter",
+      "term": "농후 사료",
+      "icon": "bowl",
+      "tr": {
+        "uz": "omuxta yem",
+        "uz-Cyrl": "омухта ем",
+        "ru": "комбикорм"
+      },
+      "pron": {
+        "uz": "noʻng-hu sa-ryoʻ",
+        "uz-Cyrl": "нўнг-ҳу са-рйў",
+        "ru": "нонг-ху са-рё"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-kraftfutter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-einstreu",
+      "slug": "einstreu",
+      "term": "깔짚",
+      "icon": "leaf",
+      "tr": {
+        "uz": "toʻshama (somon, qipiq)",
+        "uz-Cyrl": "тўшама (сомон, қипиқ)",
+        "ru": "подстилка"
+      },
+      "pron": {
+        "uz": "kkal-jip",
+        "uz-Cyrl": "ккал-жип",
+        "ru": "ккал-джип"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-einstreu.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-rutschig",
+      "slug": "rutschig",
+      "term": "미끄러운",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "sirpanchiq",
+        "uz-Cyrl": "сирпанчиқ",
+        "ru": "скользкий"
+      },
+      "pron": {
+        "uz": "mi-kkeu-ro-un",
+        "uz-Cyrl": "ми-ккэу-ро-ун",
+        "ru": "ми-ккы-ро-ун"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-euterentzuendung",
+      "slug": "euterentzuendung",
+      "term": "유방염",
+      "icon": "stethoscope",
+      "tr": {
+        "uz": "yelin yalligʻlanishi (mastit)",
+        "uz-Cyrl": "елин яллиғланиши (мастит)",
+        "ru": "мастит"
+      },
+      "pron": {
+        "uz": "yu-bang-yom",
+        "uz-Cyrl": "ю-банг-ём",
+        "ru": "ю-банг-ём"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-euterentzuendung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-milchprobe",
+      "slug": "milchprobe",
+      "term": "우유 샘플",
+      "icon": "glass",
+      "tr": {
+        "uz": "sut namunasi",
+        "uz-Cyrl": "сут намунаси",
+        "ru": "проба молока"
+      },
+      "pron": {
+        "uz": "u-yu sem-peul",
+        "uz-Cyrl": "у-ю сем-пэул",
+        "ru": "у-ю сэм-пыл"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-milchprobe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-saeen",
+      "slug": "saeen",
+      "term": "씨를 뿌리다",
+      "icon": "plant",
+      "tr": {
+        "uz": "ekmoq (urugʻ sepmoq)",
+        "uz-Cyrl": "экмоқ (уруғ сепмоқ)",
+        "ru": "сеять"
+      },
+      "pron": {
+        "uz": "ssi-reul ppu-ri-da",
+        "uz-Cyrl": "сси-рэул ппу-ри-да",
+        "ru": "сси-рыл ппу-ри-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ekish-pflanzen",
+      "slug": "pflanzen",
+      "term": "심다",
+      "icon": "plant",
+      "tr": {
+        "uz": "oʻtqazmoq",
+        "uz-Cyrl": "ўтқазмоқ",
+        "ru": "сажать"
+      },
+      "pron": {
+        "uz": "sim-da",
+        "uz-Cyrl": "сим-да",
+        "ru": "сим-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ekish-gebeizt",
+      "slug": "gebeizt",
+      "term": "소독 처리된",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "dorilangan (urugʻ haqida)",
+        "uz-Cyrl": "дориланган (уруғ ҳақида)",
+        "ru": "протравленный (о семенах)"
+      },
+      "pron": {
+        "uz": "soʻ-doʻk cho-ri-dven",
+        "uz-Cyrl": "сў-дўк чо-ри-двен",
+        "ru": "со-док чо-ри-двэн"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ekish-saatgut",
+      "slug": "saatgut",
+      "term": "종자",
+      "icon": "plant",
+      "tr": {
+        "uz": "ekin urugʻi",
+        "uz-Cyrl": "экин уруғи",
+        "ru": "семена, посевной материал"
+      },
+      "pron": {
+        "uz": "joʻng-ja",
+        "uz-Cyrl": "жўнг-жа",
+        "ru": "джонг-джа"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-saatgut.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-setzling",
+      "slug": "setzling",
+      "term": "모종",
+      "icon": "plant",
+      "tr": {
+        "uz": "koʻchat",
+        "uz-Cyrl": "кўчат",
+        "ru": "саженец, рассада"
+      },
+      "pron": {
+        "uz": "moʻ-joʻng",
+        "uz-Cyrl": "мў-жўнг",
+        "ru": "мо-джонг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-setzling.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-loch",
+      "slug": "loch",
+      "term": "구멍",
+      "icon": "square",
+      "tr": {
+        "uz": "chuqurcha",
+        "uz-Cyrl": "чуқурча",
+        "ru": "ямка, лунка"
+      },
+      "pron": {
+        "uz": "gu-mong",
+        "uz-Cyrl": "гу-монг",
+        "ru": "гу-монг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-loch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-abstand",
+      "slug": "abstand",
+      "term": "간격",
+      "icon": "ruler",
+      "tr": {
+        "uz": "oraliq (masofa)",
+        "uz-Cyrl": "оралиқ (масофа)",
+        "ru": "расстояние"
+      },
+      "pron": {
+        "uz": "gan-gyok",
+        "uz-Cyrl": "ган-гёк",
+        "ru": "ган-гёк"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-abstand.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-tief",
+      "slug": "tief",
+      "term": "깊이",
+      "icon": "ruler",
+      "tr": {
+        "uz": "chuqur",
+        "uz-Cyrl": "чуқур",
+        "ru": "глубоко, глубокий"
+      },
+      "pron": {
+        "uz": "gi-pi",
+        "uz-Cyrl": "ги-пи",
+        "ru": "ги-пи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ekish-spaten",
+      "slug": "spaten",
+      "term": "삽",
+      "icon": "tools",
+      "tr": {
+        "uz": "belkurak",
+        "uz-Cyrl": "белкурак",
+        "ru": "штыковая лопата"
+      },
+      "pron": {
+        "uz": "sap",
+        "uz-Cyrl": "сап",
+        "ru": "сап"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-spaten.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-hacke",
+      "slug": "hacke",
+      "term": "괭이",
+      "icon": "tools",
+      "tr": {
+        "uz": "ketmon, chopqi",
+        "uz-Cyrl": "кетмон, чопқи",
+        "ru": "мотыга, тяпка"
+      },
+      "pron": {
+        "uz": "gveng-i",
+        "uz-Cyrl": "гвенг-и",
+        "ru": "гвэнг-и"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-hacke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-unkraut",
+      "slug": "unkraut",
+      "term": "잡초",
+      "icon": "leaf",
+      "tr": {
+        "uz": "begona oʻt",
+        "uz-Cyrl": "бегона ўт",
+        "ru": "сорняк, сорная трава"
+      },
+      "pron": {
+        "uz": "jap-choʻ",
+        "uz-Cyrl": "жап-чў",
+        "ru": "джап-чо"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-unkraut.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-jaeten",
+      "slug": "jaeten",
+      "term": "김을 매다",
+      "icon": "leaf",
+      "tr": {
+        "uz": "oʻtamoq (begona oʻtni yulmoq)",
+        "uz-Cyrl": "ўтамоқ (бегона ўтни юлмоқ)",
+        "ru": "полоть"
+      },
+      "pron": {
+        "uz": "gi-meul me-da",
+        "uz-Cyrl": "ги-мэул ме-да",
+        "ru": "ги-мыл мэ-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ekish-saemaschine",
+      "slug": "saemaschine",
+      "term": "파종기",
+      "icon": "truck",
+      "tr": {
+        "uz": "urugʻ ekish mashinasi (seyalka)",
+        "uz-Cyrl": "уруғ экиш машинаси (сеялка)",
+        "ru": "сеялка"
+      },
+      "pron": {
+        "uz": "pa-joʻng-gi",
+        "uz-Cyrl": "па-жўнг-ги",
+        "ru": "па-джонг-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-saemaschine.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-pflug",
+      "slug": "pflug",
+      "term": "쟁기",
+      "icon": "truck",
+      "tr": {
+        "uz": "plug, omoch",
+        "uz-Cyrl": "плуг, омоч",
+        "ru": "плуг"
+      },
+      "pron": {
+        "uz": "jeng-gi",
+        "uz-Cyrl": "женг-ги",
+        "ru": "джэнг-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-pflug.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-keimen",
+      "slug": "keimen",
+      "term": "싹이 트다",
+      "icon": "plant",
+      "tr": {
+        "uz": "unib chiqmoq",
+        "uz-Cyrl": "униб чиқмоқ",
+        "ru": "прорастать"
+      },
+      "pron": {
+        "uz": "ssa-gi teu-da",
+        "uz-Cyrl": "сса-ги тэу-да",
+        "ru": "сса-ги ты-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sugorish-bewaesserung",
+      "slug": "bewaesserung",
+      "term": "관개",
+      "icon": "droplet",
+      "tr": {
+        "uz": "sugʻorish",
+        "uz-Cyrl": "суғориш",
+        "ru": "орошение, полив"
+      },
+      "pron": {
+        "uz": "gvan-ge",
+        "uz-Cyrl": "гван-ге",
+        "ru": "гван-гэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-bewaesserung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-regner",
+      "slug": "regner",
+      "term": "스프링클러",
+      "icon": "droplet",
+      "tr": {
+        "uz": "yomgʻirlatgich",
+        "uz-Cyrl": "ёмғирлатгич",
+        "ru": "дождеватель"
+      },
+      "pron": {
+        "uz": "seu-peu-ring-keul-lo",
+        "uz-Cyrl": "сэу-пэу-ринг-кэул-ло",
+        "ru": "сы-пы-ринг-кыл-ло"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-regner.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-troepfchenbewaesserung",
+      "slug": "troepfchenbewaesserung",
+      "term": "점적 관개",
+      "icon": "droplet",
+      "tr": {
+        "uz": "tomchilatib sugʻorish",
+        "uz-Cyrl": "томчилатиб суғориш",
+        "ru": "капельный полив"
+      },
+      "pron": {
+        "uz": "jom-jok gvan-ge",
+        "uz-Cyrl": "жом-жок гван-ге",
+        "ru": "джом-джок гван-гэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-troepfchenbewaesserung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-wasserhahn",
+      "slug": "wasserhahn",
+      "term": "수도꼭지",
+      "icon": "droplet",
+      "tr": {
+        "uz": "joʻmrak",
+        "uz-Cyrl": "жўмрак",
+        "ru": "водопроводный кран"
+      },
+      "pron": {
+        "uz": "su-doʻ-kkoʻk-jji",
+        "uz-Cyrl": "су-дў-ккўк-жжи",
+        "ru": "су-до-ккок-ччи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-wasserhahn.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-ventil",
+      "slug": "ventil",
+      "term": "밸브",
+      "icon": "toggle-left",
+      "tr": {
+        "uz": "klapan, ventil",
+        "uz-Cyrl": "клапан, вентиль",
+        "ru": "вентиль, клапан"
+      },
+      "pron": {
+        "uz": "bel-beu",
+        "uz-Cyrl": "бел-бэу",
+        "ru": "бэл-бы"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-ventil.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-aufdrehen",
+      "slug": "aufdrehen",
+      "term": "틀다",
+      "icon": "toggle-left",
+      "tr": {
+        "uz": "ochmoq (joʻmrakni)",
+        "uz-Cyrl": "очмоқ (жўмракни)",
+        "ru": "открывать (кран)"
+      },
+      "pron": {
+        "uz": "teul-da",
+        "uz-Cyrl": "тэул-да",
+        "ru": "тыл-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sugorish-zudrehen",
+      "slug": "zudrehen",
+      "term": "잠그다",
+      "icon": "toggle-left",
+      "tr": {
+        "uz": "yopmoq (joʻmrakni)",
+        "uz-Cyrl": "ёпмоқ (жўмракни)",
+        "ru": "закрывать (кран)"
+      },
+      "pron": {
+        "uz": "jam-geu-da",
+        "uz-Cyrl": "жам-гэу-да",
+        "ru": "джам-гы-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sugorish-undicht",
+      "slug": "undicht",
+      "term": "새는",
+      "icon": "droplet",
+      "tr": {
+        "uz": "suv oʻtkazadigan (oqayotgan)",
+        "uz-Cyrl": "сув ўтказадиган (оқаётган)",
+        "ru": "негерметичный, протекает"
+      },
+      "pron": {
+        "uz": "se-neun",
+        "uz-Cyrl": "се-нэун",
+        "ru": "сэ-нын"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sugorish-druck",
+      "slug": "druck",
+      "term": "수압",
+      "icon": "wave-sine",
+      "tr": {
+        "uz": "bosim",
+        "uz-Cyrl": "босим",
+        "ru": "давление"
+      },
+      "pron": {
+        "uz": "su-ap",
+        "uz-Cyrl": "су-ап",
+        "ru": "су-ап"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-druck.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-brunnen",
+      "slug": "brunnen",
+      "term": "우물",
+      "icon": "droplet",
+      "tr": {
+        "uz": "quduq",
+        "uz-Cyrl": "қудуқ",
+        "ru": "колодец, скважина"
+      },
+      "pron": {
+        "uz": "u-mul",
+        "uz-Cyrl": "у-мул",
+        "ru": "у-мул"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-brunnen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-leitung",
+      "slug": "leitung",
+      "term": "수도관",
+      "icon": "ripple",
+      "tr": {
+        "uz": "quvur",
+        "uz-Cyrl": "қувур",
+        "ru": "трубопровод"
+      },
+      "pron": {
+        "uz": "su-doʻ-gvan",
+        "uz-Cyrl": "су-дў-гван",
+        "ru": "су-до-гван"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-leitung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-graben",
+      "slug": "graben",
+      "term": "도랑",
+      "icon": "ripple",
+      "tr": {
+        "uz": "ariq, zovur",
+        "uz-Cyrl": "ариқ, зовур",
+        "ru": "канава"
+      },
+      "pron": {
+        "uz": "doʻ-rang",
+        "uz-Cyrl": "дў-ранг",
+        "ru": "до-ранг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-graben.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-sparen",
+      "slug": "sparen",
+      "term": "아끼다",
+      "icon": "droplet",
+      "tr": {
+        "uz": "tejamoq",
+        "uz-Cyrl": "тежамоқ",
+        "ru": "экономить"
+      },
+      "pron": {
+        "uz": "a-kki-da",
+        "uz-Cyrl": "а-кки-да",
+        "ru": "а-кки-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sugorish-duerre",
+      "slug": "duerre",
+      "term": "가뭄",
+      "icon": "sun",
+      "tr": {
+        "uz": "qurgʻoqchilik",
+        "uz-Cyrl": "қурғоқчилик",
+        "ru": "засуха"
+      },
+      "pron": {
+        "uz": "ga-mum",
+        "uz-Cyrl": "га-мум",
+        "ru": "га-мум"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-duerre.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-kein-trinkwasser",
+      "slug": "kein-trinkwasser",
+      "term": "식수 아님!",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "Ichimlik suvi emas!",
+        "uz-Cyrl": "Ичимлик суви эмас!",
+        "ru": "Не питьевая вода!"
+      },
+      "pron": {
+        "uz": "sik-ssu a-nim!",
+        "uz-Cyrl": "сик-ссу а-ним!",
+        "ru": "сик-ссу а-ним!"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-dala-zucchini",
+      "slug": "zucchini",
+      "term": "애호박",
+      "icon": "salad",
+      "tr": {
+        "uz": "qovoqcha (kabachok)",
+        "uz-Cyrl": "қовоқча (кабачок)",
+        "ru": "кабачок"
+      },
+      "pron": {
+        "uz": "e-hoʻ-bak",
+        "uz-Cyrl": "э-ҳў-бак",
+        "ru": "э-хо-бак"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-zucchini.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-eimer",
+      "slug": "eimer",
+      "term": "양동이",
+      "icon": "droplet",
+      "tr": {
+        "uz": "chelak",
+        "uz-Cyrl": "челак",
+        "ru": "ведро"
+      },
+      "pron": {
+        "uz": "yang-doʻng-i",
+        "uz-Cyrl": "янг-дўнг-и",
+        "ru": "янг-донг-и"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-eimer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-kuerbis",
+      "slug": "kuerbis",
+      "term": "호박",
+      "icon": "apple",
+      "tr": {
+        "uz": "qovoq",
+        "uz-Cyrl": "қовоқ",
+        "ru": "тыква"
+      },
+      "pron": {
+        "uz": "hoʻ-bak",
+        "uz-Cyrl": "ҳў-бак",
+        "ru": "хо-бак"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-kuerbis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-dala-sich-buecken",
+      "slug": "sich-buecken",
+      "term": "몸을 굽히다",
+      "icon": "run",
+      "tr": {
+        "uz": "engashmoq",
+        "uz-Cyrl": "энгашмоқ",
+        "ru": "наклоняться"
+      },
+      "pron": {
+        "uz": "moʻ-meul gu-pi-da",
+        "uz-Cyrl": "мў-мэул гу-пи-да",
+        "ru": "мо-мыл гу-пи-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-dala-ruecken",
+      "slug": "ruecken",
+      "term": "허리",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "bel, orqa",
+        "uz-Cyrl": "бел, орқа",
+        "ru": "спина"
+      },
+      "pron": {
+        "uz": "ho-ri",
+        "uz-Cyrl": "ҳо-ри",
+        "ru": "хо-ри"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "dala",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-ruecken.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-ziege",
+      "slug": "ziege",
+      "term": "염소",
+      "icon": "paw",
+      "tr": {
+        "uz": "echki",
+        "uz-Cyrl": "эчки",
+        "ru": "коза"
+      },
+      "pron": {
+        "uz": "yom-soʻ",
+        "uz-Cyrl": "ём-сў",
+        "ru": "ём-со"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-ziege.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-hahn",
+      "slug": "hahn",
+      "term": "수탉",
+      "icon": "egg",
+      "tr": {
+        "uz": "xoʻroz",
+        "uz-Cyrl": "хўроз",
+        "ru": "петух"
+      },
+      "pron": {
+        "uz": "su-tak",
+        "uz-Cyrl": "су-так",
+        "ru": "су-так"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-hahn.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-stroh",
+      "slug": "stroh",
+      "term": "짚",
+      "icon": "leaf",
+      "tr": {
+        "uz": "somon",
+        "uz-Cyrl": "сомон",
+        "ru": "солома"
+      },
+      "pron": {
+        "uz": "jip",
+        "uz-Cyrl": "жип",
+        "ru": "джип"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-stroh.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-schubkarre",
+      "slug": "schubkarre",
+      "term": "외바퀴 수레",
+      "icon": "truck",
+      "tr": {
+        "uz": "gʻaltak (qoʻl aravacha)",
+        "uz-Cyrl": "ғалтак (қўл аравача)",
+        "ru": "тачка"
+      },
+      "pron": {
+        "uz": "ve-ba-kvi su-re",
+        "uz-Cyrl": "ве-ба-кви су-ре",
+        "ru": "вэ-ба-кви су-рэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-schubkarre.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ferma-gatter",
+      "slug": "gatter",
+      "term": "울타리 문",
+      "icon": "door",
+      "tr": {
+        "uz": "qoʻra darvozasi",
+        "uz-Cyrl": "қўра дарвозаси",
+        "ru": "ворота загона"
+      },
+      "pron": {
+        "uz": "ul-ta-ri mun",
+        "uz-Cyrl": "ул-та-ри мун",
+        "ru": "ул-та-ри мун"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "ferma",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-gatter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-birne",
+      "slug": "birne",
+      "term": "배",
+      "icon": "apple",
+      "tr": {
+        "uz": "nok",
+        "uz-Cyrl": "нок",
+        "ru": "груша"
+      },
+      "pron": {
+        "uz": "be",
+        "uz-Cyrl": "бе",
+        "ru": "бэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-birne.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-stamm",
+      "slug": "stamm",
+      "term": "줄기",
+      "icon": "plant",
+      "tr": {
+        "uz": "daraxt tanasi",
+        "uz-Cyrl": "дарахт танаси",
+        "ru": "ствол"
+      },
+      "pron": {
+        "uz": "jul-gi",
+        "uz-Cyrl": "жул-ги",
+        "ru": "джул-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-stamm.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-schneiden",
+      "slug": "schneiden",
+      "term": "자르다",
+      "icon": "tools",
+      "tr": {
+        "uz": "kesmoq, butamoq",
+        "uz-Cyrl": "кесмоқ, бутамоқ",
+        "ru": "резать, обрезать"
+      },
+      "pron": {
+        "uz": "ja-reu-da",
+        "uz-Cyrl": "жа-рэу-да",
+        "ru": "джа-ры-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-bog-zweig",
+      "slug": "zweig",
+      "term": "잔가지",
+      "icon": "leaf",
+      "tr": {
+        "uz": "novda",
+        "uz-Cyrl": "новда",
+        "ru": "ветка"
+      },
+      "pron": {
+        "uz": "jan-ga-ji",
+        "uz-Cyrl": "жан-га-жи",
+        "ru": "джан-га-джи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-zweig.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-bog-pflaume",
+      "slug": "pflaume",
+      "term": "자두",
+      "icon": "grape",
+      "tr": {
+        "uz": "olxoʻri",
+        "uz-Cyrl": "олхўри",
+        "ru": "слива"
+      },
+      "pron": {
+        "uz": "ja-du",
+        "uz-Cyrl": "жа-ду",
+        "ru": "джа-ду"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "landwirt"
+      ],
+      "situation": "bog",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-pflaume.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-gehoerschutz",
+      "slug": "gehoerschutz",
+      "term": "귀마개",
+      "icon": "volume",
+      "tr": {
+        "uz": "quloq himoyasi",
+        "uz-Cyrl": "қулоқ ҳимояси",
+        "ru": "защита слуха"
+      },
+      "pron": {
+        "uz": "gvi-ma-ge",
+        "uz-Cyrl": "гви-ма-ге",
+        "ru": "гви-ма-гэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-gehoerschutz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-motorsaege",
+      "slug": "motorsaege",
+      "term": "엔진톱",
+      "icon": "tools",
+      "tr": {
+        "uz": "motorli arra",
+        "uz-Cyrl": "моторли арра",
+        "ru": "бензопила"
+      },
+      "pron": {
+        "uz": "en-jin-toʻp",
+        "uz-Cyrl": "эн-жин-тўп",
+        "ru": "эн-джин-топ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-motorsaege.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-zapfwelle",
+      "slug": "zapfwelle",
+      "term": "동력 인출 장치",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "quvvat olish vali (traktorda)",
+        "uz-Cyrl": "қувват олиш вали (тракторда)",
+        "ru": "вал отбора мощности"
+      },
+      "pron": {
+        "uz": "doʻng-nyok in-chul jang-chi",
+        "uz-Cyrl": "дўнг-нёк ин-чул жанг-чи",
+        "ru": "донг-нёк ин-чул джанг-чи"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-zapfwelle.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-texnika-tanken",
+      "slug": "tanken",
+      "term": "주유하다",
+      "icon": "flame",
+      "tr": {
+        "uz": "yoqilgʻi quymoq",
+        "uz-Cyrl": "ёқилғи қуймоқ",
+        "ru": "заправлять"
+      },
+      "pron": {
+        "uz": "ju-yu-ha-da",
+        "uz-Cyrl": "жу-ю-ҳа-да",
+        "ru": "джу-ю-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-texnika-reifen",
+      "slug": "reifen",
+      "term": "타이어",
+      "icon": "car",
+      "tr": {
+        "uz": "shina",
+        "uz-Cyrl": "шина",
+        "ru": "шина"
+      },
+      "pron": {
+        "uz": "ta-i-o",
+        "uz-Cyrl": "та-и-о",
+        "ru": "та-и-о"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "texnika",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/texnika-reifen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-waage",
+      "slug": "waage",
+      "term": "저울",
+      "icon": "number-1",
+      "tr": {
+        "uz": "tarozi",
+        "uz-Cyrl": "тарози",
+        "ru": "весы"
+      },
+      "pron": {
+        "uz": "jo-ul",
+        "uz-Cyrl": "жо-ул",
+        "ru": "джо-ул"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-waage.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-gewicht",
+      "slug": "gewicht",
+      "term": "무게",
+      "icon": "number-1",
+      "tr": {
+        "uz": "ogʻirlik",
+        "uz-Cyrl": "оғирлик",
+        "ru": "вес"
+      },
+      "pron": {
+        "uz": "mu-ge",
+        "uz-Cyrl": "му-ге",
+        "ru": "му-гэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-gewicht.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-sortieren",
+      "slug": "sortieren",
+      "term": "선별하다",
+      "icon": "check",
+      "tr": {
+        "uz": "saralamoq",
+        "uz-Cyrl": "сараламоқ",
+        "ru": "сортировать"
+      },
+      "pron": {
+        "uz": "son-byol-ha-da",
+        "uz-Cyrl": "сон-бёл-ҳа-да",
+        "ru": "сон-бёл-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-saralash-groesse",
+      "slug": "groesse",
+      "term": "크기",
+      "icon": "ruler",
+      "tr": {
+        "uz": "oʻlcham, kattalik",
+        "uz-Cyrl": "ўлчам, катталик",
+        "ru": "размер"
+      },
+      "pron": {
+        "uz": "keu-gi",
+        "uz-Cyrl": "кэу-ги",
+        "ru": "кы-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-groesse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-saralash-palette",
+      "slug": "palette",
+      "term": "팔레트",
+      "icon": "square",
+      "tr": {
+        "uz": "palet (taglik)",
+        "uz-Cyrl": "палет (таглик)",
+        "ru": "поддон"
+      },
+      "pron": {
+        "uz": "pal-le-teu",
+        "uz-Cyrl": "пал-ле-тэу",
+        "ru": "пал-лэ-ты"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "saralash",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-palette.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-schnee",
+      "slug": "schnee",
+      "term": "눈",
+      "icon": "moon-stars",
+      "tr": {
+        "uz": "qor",
+        "uz-Cyrl": "қор",
+        "ru": "снег"
+      },
+      "pron": {
+        "uz": "nun",
+        "uz-Cyrl": "нун",
+        "ru": "нун"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-schnee.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-wolke",
+      "slug": "wolke",
+      "term": "구름",
+      "icon": "wave-sine",
+      "tr": {
+        "uz": "bulut",
+        "uz-Cyrl": "булут",
+        "ru": "облако"
+      },
+      "pron": {
+        "uz": "gu-reum",
+        "uz-Cyrl": "гу-рэум",
+        "ru": "гу-рым"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-wolke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-warm",
+      "slug": "warm",
+      "term": "따뜻한",
+      "icon": "sun",
+      "tr": {
+        "uz": "iliq",
+        "uz-Cyrl": "илиқ",
+        "ru": "тёплый"
+      },
+      "pron": {
+        "uz": "tta-tteu-tan",
+        "uz-Cyrl": "тта-ттэу-тан",
+        "ru": "тта-тты-тан"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-ob-havo-wetterbericht",
+      "slug": "wetterbericht",
+      "term": "일기 예보",
+      "icon": "radio",
+      "tr": {
+        "uz": "ob-havo maʼlumoti",
+        "uz-Cyrl": "об-ҳаво маълумоти",
+        "ru": "прогноз погоды"
+      },
+      "pron": {
+        "uz": "il-gi ye-boʻ",
+        "uz-Cyrl": "ил-ги е-бў",
+        "ru": "ил-ги е-бо"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-wetterbericht.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ob-havo-blitz",
+      "slug": "blitz",
+      "term": "번개",
+      "icon": "bolt",
+      "tr": {
+        "uz": "chaqmoq",
+        "uz-Cyrl": "чақмоқ",
+        "ru": "молния"
+      },
+      "pron": {
+        "uz": "bon-ge",
+        "uz-Cyrl": "бон-ге",
+        "ru": "бон-гэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner",
+        "landwirt"
+      ],
+      "situation": "ob-havo",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-blitz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-durchfall",
+      "slug": "durchfall",
+      "term": "설사",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "ich ketishi",
+        "uz-Cyrl": "ич кетиши",
+        "ru": "понос"
+      },
+      "pron": {
+        "uz": "sol-sa",
+        "uz-Cyrl": "сол-са",
+        "ru": "сол-са"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-durchfall.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-spritze",
+      "slug": "spritze",
+      "term": "주사",
+      "icon": "first-aid-kit",
+      "tr": {
+        "uz": "ukol, shprits",
+        "uz-Cyrl": "укол, шприц",
+        "ru": "укол, шприц"
+      },
+      "pron": {
+        "uz": "ju-sa",
+        "uz-Cyrl": "жу-са",
+        "ru": "джу-са"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-spritze.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-wunde",
+      "slug": "wunde",
+      "term": "상처",
+      "icon": "first-aid-kit",
+      "tr": {
+        "uz": "yara",
+        "uz-Cyrl": "яра",
+        "ru": "рана"
+      },
+      "pron": {
+        "uz": "sang-cho",
+        "uz-Cyrl": "санг-чо",
+        "ru": "санг-чо"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-wunde.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-klaue",
+      "slug": "klaue",
+      "term": "발굽",
+      "icon": "paw",
+      "tr": {
+        "uz": "tuyoq",
+        "uz-Cyrl": "туёқ",
+        "ru": "копыто"
+      },
+      "pron": {
+        "uz": "bal-gup",
+        "uz-Cyrl": "бал-гуп",
+        "ru": "бал-гуп"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-klaue.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-sogligi-beobachten",
+      "slug": "beobachten",
+      "term": "관찰하다",
+      "icon": "eye",
+      "tr": {
+        "uz": "kuzatmoq",
+        "uz-Cyrl": "кузатмоқ",
+        "ru": "наблюдать"
+      },
+      "pron": {
+        "uz": "gvan-chal-ha-da",
+        "uz-Cyrl": "гван-чал-ҳа-да",
+        "ru": "гван-чал-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "tierwirt"
+      ],
+      "situation": "hayvon-sogligi",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-erntehelfer",
+      "slug": "erntehelfer",
+      "term": "수확 작업자",
+      "icon": "users",
+      "tr": {
+        "uz": "hosil yigʻuvchi ishchi",
+        "uz-Cyrl": "ҳосил йиғувчи ишчи",
+        "ru": "сборщик урожая"
+      },
+      "pron": {
+        "uz": "su-hvak ja-gop-jja",
+        "uz-Cyrl": "су-ҳвак жа-гоп-жжа",
+        "ru": "су-хвак джа-гоп-чча"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-erntehelfer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-arbeitserlaubnis",
+      "slug": "arbeitserlaubnis",
+      "term": "취업 허가",
+      "icon": "id",
+      "tr": {
+        "uz": "ishlash ruxsati",
+        "uz-Cyrl": "ишлаш рухсати",
+        "ru": "разрешение на работу"
+      },
+      "pron": {
+        "uz": "chvi-op ho-ga",
+        "uz-Cyrl": "чви-оп ҳо-га",
+        "ru": "чви-оп хо-га"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-arbeitserlaubnis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-fahrdienst",
+      "slug": "fahrdienst",
+      "term": "통근 차량",
+      "icon": "bus",
+      "tr": {
+        "uz": "ishga olib borish xizmati",
+        "uz-Cyrl": "ишга олиб бориш хизмати",
+        "ru": "развозка (транспорт до работы)"
+      },
+      "pron": {
+        "uz": "toʻng-geun cha-ryang",
+        "uz-Cyrl": "тўнг-гэун ча-рянг",
+        "ru": "тонг-гын ча-рянг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-fahrdienst.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-gemeinschaftskueche",
+      "slug": "gemeinschaftskueche",
+      "term": "공동 주방",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "umumiy oshxona",
+        "uz-Cyrl": "умумий ошхона",
+        "ru": "общая кухня"
+      },
+      "pron": {
+        "uz": "goʻng-doʻng ju-bang",
+        "uz-Cyrl": "гўнг-дўнг жу-банг",
+        "ru": "гонг-донг джу-банг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-gemeinschaftskueche.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsumiy-ish-toilette",
+      "slug": "toilette",
+      "term": "화장실",
+      "icon": "toilet-paper",
+      "tr": {
+        "uz": "hojatxona",
+        "uz-Cyrl": "ҳожатхона",
+        "ru": "туалет"
+      },
+      "pron": {
+        "uz": "hva-jang-sil",
+        "uz-Cyrl": "ҳва-жанг-сил",
+        "ru": "хва-джанг-сил"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "erntehelfer"
+      ],
+      "situation": "mavsumiy-ish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-toilette.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-rose",
+      "slug": "rose",
+      "term": "장미",
+      "icon": "plant",
+      "tr": {
+        "uz": "atirgul",
+        "uz-Cyrl": "атиргул",
+        "ru": "роза"
+      },
+      "pron": {
+        "uz": "jang-mi",
+        "uz-Cyrl": "жанг-ми",
+        "ru": "джанг-ми"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-rose.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-umtopfen",
+      "slug": "umtopfen",
+      "term": "분갈이하다",
+      "icon": "plant",
+      "tr": {
+        "uz": "boshqa tuvakka koʻchirmoq",
+        "uz-Cyrl": "бошқа тувакка кўчирмоқ",
+        "ru": "пересаживать в другой горшок"
+      },
+      "pron": {
+        "uz": "bun-ga-ri-ha-da",
+        "uz-Cyrl": "бун-га-ри-ҳа-да",
+        "ru": "бун-га-ри-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-issiqxona-folie",
+      "slug": "folie",
+      "term": "비닐",
+      "icon": "square",
+      "tr": {
+        "uz": "plyonka",
+        "uz-Cyrl": "плёнка",
+        "ru": "плёнка"
+      },
+      "pron": {
+        "uz": "bi-nil",
+        "uz-Cyrl": "би-нил",
+        "ru": "би-нил"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-folie.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-nuetzling",
+      "slug": "nuetzling",
+      "term": "익충",
+      "icon": "leaf",
+      "tr": {
+        "uz": "foydali hasharot",
+        "uz-Cyrl": "фойдали ҳашарот",
+        "ru": "полезное насекомое"
+      },
+      "pron": {
+        "uz": "ik-chung",
+        "uz-Cyrl": "ик-чунг",
+        "ru": "ик-чунг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-nuetzling.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-issiqxona-spritzen",
+      "slug": "spritzen",
+      "term": "살포하다",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "dori purkamoq",
+        "uz-Cyrl": "дори пуркамоқ",
+        "ru": "опрыскивать"
+      },
+      "pron": {
+        "uz": "sal-poʻ-ha-da",
+        "uz-Cyrl": "сал-пў-ҳа-да",
+        "ru": "сал-по-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "gaertner"
+      ],
+      "situation": "issiqxona",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-milchmenge",
+      "slug": "milchmenge",
+      "term": "착유량",
+      "icon": "milk",
+      "tr": {
+        "uz": "sut miqdori",
+        "uz-Cyrl": "сут миқдори",
+        "ru": "удой, количество молока"
+      },
+      "pron": {
+        "uz": "cha-gyu-ryang",
+        "uz-Cyrl": "ча-гю-рянг",
+        "ru": "ча-гю-рянг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-milchmenge.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-vormelken",
+      "slug": "vormelken",
+      "term": "전착유하다",
+      "icon": "milk",
+      "tr": {
+        "uz": "dastlabki tomchilarni sogʻib tashlamoq",
+        "uz-Cyrl": "дастлабки томчиларни соғиб ташламоқ",
+        "ru": "сдаивать первые струйки"
+      },
+      "pron": {
+        "uz": "jon-cha-gyu-ha-da",
+        "uz-Cyrl": "жон-ча-гю-ҳа-да",
+        "ru": "джон-ча-гю-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-futtertisch",
+      "slug": "futtertisch",
+      "term": "사료조",
+      "icon": "bowl",
+      "tr": {
+        "uz": "yem yoʻlagi (oziq stoli)",
+        "uz-Cyrl": "ем йўлаги (озиқ столи)",
+        "ru": "кормовой стол"
+      },
+      "pron": {
+        "uz": "sa-ryoʻ-joʻ",
+        "uz-Cyrl": "са-рйў-жў",
+        "ru": "са-рё-джо"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-futtertisch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-gummistiefel",
+      "slug": "gummistiefel",
+      "term": "장화",
+      "icon": "shoe",
+      "tr": {
+        "uz": "rezina etik",
+        "uz-Cyrl": "резина этик",
+        "ru": "резиновый сапог"
+      },
+      "pron": {
+        "uz": "jang-hva",
+        "uz-Cyrl": "жанг-ҳва",
+        "ru": "джанг-хва"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-gummistiefel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sut-ferma-antibiotikum",
+      "slug": "antibiotikum",
+      "term": "항생제",
+      "icon": "pill",
+      "tr": {
+        "uz": "antibiotik",
+        "uz-Cyrl": "антибиотик",
+        "ru": "антибиотик"
+      },
+      "pron": {
+        "uz": "hang-seng-je",
+        "uz-Cyrl": "ҳанг-сенг-же",
+        "ru": "ханг-сэнг-джэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "sut-ferma",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-antibiotikum.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-samen",
+      "slug": "samen",
+      "term": "씨앗",
+      "icon": "plant",
+      "tr": {
+        "uz": "urugʻ",
+        "uz-Cyrl": "уруғ",
+        "ru": "семя"
+      },
+      "pron": {
+        "uz": "ssi-at",
+        "uz-Cyrl": "сси-ат",
+        "ru": "сси-ат"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-samen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-giesskanne",
+      "slug": "giesskanne",
+      "term": "물뿌리개",
+      "icon": "droplet",
+      "tr": {
+        "uz": "suv sepgich (leyka)",
+        "uz-Cyrl": "сув сепгич (лейка)",
+        "ru": "лейка"
+      },
+      "pron": {
+        "uz": "mul-ppu-ri-ge",
+        "uz-Cyrl": "мул-ппу-ри-ге",
+        "ru": "мул-ппу-ри-гэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-giesskanne.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-rechen",
+      "slug": "rechen",
+      "term": "갈퀴",
+      "icon": "tools",
+      "tr": {
+        "uz": "xaskash (panshaxa)",
+        "uz-Cyrl": "хаскаш (паншаха)",
+        "ru": "грабли"
+      },
+      "pron": {
+        "uz": "gal-kvi",
+        "uz-Cyrl": "гал-кви",
+        "ru": "гал-кви"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-rechen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-wurzel",
+      "slug": "wurzel",
+      "term": "뿌리",
+      "icon": "plant",
+      "tr": {
+        "uz": "ildiz",
+        "uz-Cyrl": "илдиз",
+        "ru": "корень"
+      },
+      "pron": {
+        "uz": "ppu-ri",
+        "uz-Cyrl": "ппу-ри",
+        "ru": "ппу-ри"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-wurzel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-ekish-flach",
+      "slug": "flach",
+      "term": "얕게",
+      "icon": "ruler",
+      "tr": {
+        "uz": "sayoz",
+        "uz-Cyrl": "саёз",
+        "ru": "мелко, неглубоко"
+      },
+      "pron": {
+        "uz": "yat-kke",
+        "uz-Cyrl": "ят-кке",
+        "ru": "ят-ккэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt"
+      ],
+      "situation": "ekish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-sugorish-wasserzaehler",
+      "slug": "wasserzaehler",
+      "term": "수도 계량기",
+      "icon": "number-1",
+      "tr": {
+        "uz": "suv hisoblagichi",
+        "uz-Cyrl": "сув ҳисоблагичи",
+        "ru": "водомер, счётчик воды"
+      },
+      "pron": {
+        "uz": "su-doʻ ge-ryang-gi",
+        "uz-Cyrl": "су-дў ге-рянг-ги",
+        "ru": "су-до гэ-рянг-ги"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-wasserzaehler.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-duese",
+      "slug": "duese",
+      "term": "노즐",
+      "icon": "droplet",
+      "tr": {
+        "uz": "forsunka (purkagich teshigi)",
+        "uz-Cyrl": "форсунка (пуркагич тешиги)",
+        "ru": "форсунка, сопло"
+      },
+      "pron": {
+        "uz": "noʻ-jeul",
+        "uz-Cyrl": "нў-жэул",
+        "ru": "но-джыл"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-duese.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-filter",
+      "slug": "filter",
+      "term": "필터",
+      "icon": "ripple",
+      "tr": {
+        "uz": "filtr",
+        "uz-Cyrl": "фильтр",
+        "ru": "фильтр"
+      },
+      "pron": {
+        "uz": "pil-to",
+        "uz-Cyrl": "пил-то",
+        "ru": "пил-то"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-filter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-wassermenge",
+      "slug": "wassermenge",
+      "term": "물의 양",
+      "icon": "droplet",
+      "tr": {
+        "uz": "suv miqdori",
+        "uz-Cyrl": "сув миқдори",
+        "ru": "количество воды"
+      },
+      "pron": {
+        "uz": "mu-rui yang",
+        "uz-Cyrl": "му-руи янг",
+        "ru": "му-рый янг"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-wassermenge.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-sugorish-abends",
+      "slug": "abends",
+      "term": "저녁에",
+      "icon": "moon-stars",
+      "tr": {
+        "uz": "kechqurun",
+        "uz-Cyrl": "кечқурун",
+        "ru": "вечером"
+      },
+      "pron": {
+        "uz": "jo-nyo-ge",
+        "uz-Cyrl": "жо-нё-ге",
+        "ru": "джо-нё-гэ"
+      },
+      "level": "ko-T1",
+      "field": "agriculture",
+      "jobs": [
+        "landwirt",
+        "gaertner"
+      ],
+      "situation": "sugorish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-arbeitsschutzunterweisung",
+      "slug": "arbeitsschutzunterweisung",
+      "term": "안전 보건 교육",
+      "icon": "file-text",
+      "tr": {
+        "uz": "mehnat xavfsizligi yoʻriqnomasi",
+        "uz-Cyrl": "меҳнат хавфсизлиги йўриқномаси",
+        "ru": "инструктаж по охране труда"
+      },
+      "pron": {
+        "uz": "an-jon boʻ-gon gyoʻ-yuk",
+        "uz-Cyrl": "ан-жон бў-гон гйў-юк",
+        "ru": "ан-джон бо-гон гё-юк"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-arbeitsschutzunterweisung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-schutzausruestung",
+      "slug": "schutzausruestung",
+      "term": "보호 장비",
+      "icon": "helmet",
+      "tr": {
+        "uz": "himoya jihozlari",
+        "uz-Cyrl": "ҳимоя жиҳозлари",
+        "ru": "средства защиты"
+      },
+      "pron": {
+        "uz": "boʻ-hoʻ jang-bi",
+        "uz-Cyrl": "бў-ҳў жанг-би",
+        "ru": "бо-хо джанг-би"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-schutzausruestung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-sonnenschutz",
+      "slug": "sonnenschutz",
+      "term": "햇빛 차단",
+      "icon": "sun",
+      "tr": {
+        "uz": "quyoshdan himoya",
+        "uz-Cyrl": "қуёшдан ҳимоя",
+        "ru": "защита от солнца"
+      },
+      "pron": {
+        "uz": "het-ppit cha-dan",
+        "uz-Cyrl": "ҳет-ппит ча-дан",
+        "ru": "хэт-ппит ча-дан"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-sonnenschutz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-hitzepause",
+      "slug": "hitzepause",
+      "term": "폭염 휴식",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "issiqdagi tanaffus",
+        "uz-Cyrl": "иссиқдаги танаффус",
+        "ru": "перерыв из-за жары"
+      },
+      "pron": {
+        "uz": "poʻ-gyom hyu-sik",
+        "uz-Cyrl": "пў-гём ҳю-сик",
+        "ru": "по-гём хю-сик"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-hitzepause.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-sonnenstich",
+      "slug": "sonnenstich",
+      "term": "일사병",
+      "icon": "first-aid-kit",
+      "tr": {
+        "uz": "quyosh urishi",
+        "uz-Cyrl": "қуёш уриши",
+        "ru": "солнечный удар"
+      },
+      "pron": {
+        "uz": "il-sa-byong",
+        "uz-Cyrl": "ил-са-бёнг",
+        "ru": "ил-са-бёнг"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-sonnenstich.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-wartezeit",
+      "slug": "wartezeit",
+      "term": "재진입 대기 기간",
+      "icon": "clock",
+      "tr": {
+        "uz": "kutish muddati (dori sepilgandan keyin)",
+        "uz-Cyrl": "кутиш муддати (дори сепилгандан кейин)",
+        "ru": "срок ожидания (после обработки)"
+      },
+      "pron": {
+        "uz": "je-ji-nip de-gi gi-gan",
+        "uz-Cyrl": "же-жи-нип де-ги ги-ган",
+        "ru": "джэ-джи-нип дэ-ги ги-ган"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-wartezeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-das-feld-ist-frisch-gespritzt",
+      "slug": "das-feld-ist-frisch-gespritzt",
+      "term": "이 밭은 방금 농약을 뿌렸어요.",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "Dalaga hozirgina dori sepilgan.",
+        "uz-Cyrl": "Далага ҳозиргина дори сепилган.",
+        "ru": "Поле только что обработано."
+      },
+      "pron": {
+        "uz": "i ba-teun bang-geum noʻng-ya-geul ppu-ryo-sso-yoʻ.",
+        "uz-Cyrl": "и ба-тэун банг-гэум нўнг-я-гэул ппу-рё-ссо-йў.",
+        "ru": "и ба-тын банг-гым нонг-я-гыл ппу-рё-ссо-ё."
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-mir-ist-schwindelig",
+      "slug": "mir-ist-schwindelig",
+      "term": "어지러워요.",
+      "icon": "mood-sad",
+      "tr": {
+        "uz": "Boshim aylanyapti.",
+        "uz-Cyrl": "Бошим айланяпти.",
+        "ru": "У меня кружится голова."
+      },
+      "pron": {
+        "uz": "o-ji-ro-vo-yoʻ.",
+        "uz-Cyrl": "о-жи-ро-во-йў.",
+        "ru": "о-джи-ро-во-ё."
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-einarbeitung",
+      "slug": "einarbeitung",
+      "term": "업무 적응 교육",
+      "icon": "users",
+      "tr": {
+        "uz": "ishga oʻrgatish",
+        "uz-Cyrl": "ишга ўргатиш",
+        "ru": "введение в работу"
+      },
+      "pron": {
+        "uz": "om-mu jo-geung gyoʻ-yuk",
+        "uz-Cyrl": "ом-му жо-гэунг гйў-юк",
+        "ru": "ом-му джо-гынг гё-юк"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-einarbeitung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-arbeitsablauf",
+      "slug": "arbeitsablauf",
+      "term": "작업 순서",
+      "icon": "repeat",
+      "tr": {
+        "uz": "ish tartibi (ketma-ketligi)",
+        "uz-Cyrl": "иш тартиби (кетма-кетлиги)",
+        "ru": "порядок работы"
+      },
+      "pron": {
+        "uz": "ja-gop sun-so",
+        "uz-Cyrl": "жа-гоп сун-со",
+        "ru": "джа-гоп сун-со"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-arbeitsablauf.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-erntesaison",
+      "slug": "erntesaison",
+      "term": "수확철",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "terim mavsumi",
+        "uz-Cyrl": "терим мавсуми",
+        "ru": "сезон урожая"
+      },
+      "pron": {
+        "uz": "su-hvak-chol",
+        "uz-Cyrl": "су-ҳвак-чол",
+        "ru": "су-хвак-чол"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-erntesaison.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-erntemenge",
+      "slug": "erntemenge",
+      "term": "수확량",
+      "icon": "package",
+      "tr": {
+        "uz": "terim miqdori",
+        "uz-Cyrl": "терим миқдори",
+        "ru": "объём урожая"
+      },
+      "pron": {
+        "uz": "su-hvang-nyang",
+        "uz-Cyrl": "су-ҳванг-нянг",
+        "ru": "су-хванг-нянг"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-erntemenge.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-tagesleistung",
+      "slug": "tagesleistung",
+      "term": "하루 작업량",
+      "icon": "check",
+      "tr": {
+        "uz": "kunlik ish natijasi",
+        "uz-Cyrl": "кунлик иш натижаси",
+        "ru": "дневная выработка"
+      },
+      "pron": {
+        "uz": "ha-ru ja-gom-nyang",
+        "uz-Cyrl": "ҳа-ру жа-гом-нянг",
+        "ru": "ха-ру джа-гом-нянг"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-tagesleistung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-erntekiste",
+      "slug": "erntekiste",
+      "term": "수확 상자",
+      "icon": "package",
+      "tr": {
+        "uz": "terim yashigi",
+        "uz-Cyrl": "терим яшиги",
+        "ru": "ящик для урожая"
+      },
+      "pron": {
+        "uz": "su-hvak sang-ja",
+        "uz-Cyrl": "су-ҳвак санг-жа",
+        "ru": "су-хвак санг-джа"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-erntekiste.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-qualitaetsklasse",
+      "slug": "qualitaetsklasse",
+      "term": "품질 등급",
+      "icon": "apple",
+      "tr": {
+        "uz": "sifat sinfi",
+        "uz-Cyrl": "сифат синфи",
+        "ru": "класс качества"
+      },
+      "pron": {
+        "uz": "pum-jil deung-geup",
+        "uz-Cyrl": "пум-жил дэунг-гэуп",
+        "ru": "пум-джил дынг-гып"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-qualitaetsklasse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-nachkontrolle",
+      "slug": "nachkontrolle",
+      "term": "재검사",
+      "icon": "eye",
+      "tr": {
+        "uz": "qayta tekshiruv",
+        "uz-Cyrl": "қайта текширув",
+        "ru": "повторная проверка"
+      },
+      "pron": {
+        "uz": "je-gom-sa",
+        "uz-Cyrl": "же-гом-са",
+        "ru": "джэ-гом-са"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-nachkontrolle.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-stundennachweis",
+      "slug": "stundennachweis",
+      "term": "작업 시간 기록",
+      "icon": "receipt",
+      "tr": {
+        "uz": "ishlangan soatlar hisoboti",
+        "uz-Cyrl": "ишланган соатлар ҳисоботи",
+        "ru": "учёт отработанных часов"
+      },
+      "pron": {
+        "uz": "ja-gop si-gan gi-roʻk",
+        "uz-Cyrl": "жа-гоп си-ган ги-рўк",
+        "ru": "джа-гоп си-ган ги-рок"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-stundennachweis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-sich-eintragen",
+      "slug": "sich-eintragen",
+      "term": "명단에 이름을 적다",
+      "icon": "file-text",
+      "tr": {
+        "uz": "(roʻyxatga) yozilmoq",
+        "uz-Cyrl": "(рўйхатга) ёзилмоқ",
+        "ru": "записаться (в список)"
+      },
+      "pron": {
+        "uz": "myong-da-ne i-reu-meul jok-tta",
+        "uz-Cyrl": "мёнг-да-не и-рэу-мэул жок-тта",
+        "ru": "мёнг-да-нэ и-ры-мыл джок-тта"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-zuegig",
+      "slug": "zuegig",
+      "term": "신속하게",
+      "icon": "run",
+      "tr": {
+        "uz": "tez, chaqqon",
+        "uz-Cyrl": "тез, чаққон",
+        "ru": "быстро, без задержек"
+      },
+      "pron": {
+        "uz": "sin-soʻ-ka-ge",
+        "uz-Cyrl": "син-сў-ка-ге",
+        "ru": "син-со-ка-гэ"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-mavsum-yoriqnoma-unbeschaedigt",
+      "slug": "unbeschaedigt",
+      "term": "손상되지 않은",
+      "icon": "check",
+      "tr": {
+        "uz": "shikastlanmagan, butun",
+        "uz-Cyrl": "шикастланмаган, бутун",
+        "ru": "неповреждённый"
+      },
+      "pron": {
+        "uz": "soʻn-sang-dve-ji a-neun",
+        "uz-Cyrl": "сўн-санг-две-жи а-нэун",
+        "ru": "сон-санг-двэ-джи а-нын"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "saisonarbeit",
+        "erntehelfer"
+      ],
+      "situation": "mavsum-yoriqnoma",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-bestandsbuch",
+      "slug": "bestandsbuch",
+      "term": "가축 관리 대장",
+      "icon": "book",
+      "tr": {
+        "uz": "hayvonlar hisobi daftari",
+        "uz-Cyrl": "ҳайвонлар ҳисоби дафтари",
+        "ru": "книга учёта животных"
+      },
+      "pron": {
+        "uz": "ga-chuk gval-li de-jang",
+        "uz-Cyrl": "га-чук гвал-ли де-жанг",
+        "ru": "га-чук гвал-ли дэ-джанг"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-bestandsbuch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-behandlungsplan",
+      "slug": "behandlungsplan",
+      "term": "치료 계획",
+      "icon": "file-text",
+      "tr": {
+        "uz": "davolash rejasi",
+        "uz-Cyrl": "даволаш режаси",
+        "ru": "план лечения"
+      },
+      "pron": {
+        "uz": "chi-ryoʻ ge-hvek",
+        "uz-Cyrl": "чи-рйў ге-ҳвек",
+        "ru": "чи-рё гэ-хвэк"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-behandlungsplan.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-absetzfrist",
+      "slug": "absetzfrist",
+      "term": "휴약 기간",
+      "icon": "clock",
+      "tr": {
+        "uz": "dori berilgandan keyingi kutish muddati (sut va goʻsht ishlatilmaydi)",
+        "uz-Cyrl": "дори берилгандан кейинги кутиш муддати (сут ва гўшт ишлатилмайди)",
+        "ru": "срок ожидания после лечения (молоко и мясо не используются)"
+      },
+      "pron": {
+        "uz": "hyu-yak gi-gan",
+        "uz-Cyrl": "ҳю-як ги-ган",
+        "ru": "хю-як ги-ган"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-absetzfrist.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-koerpertemperatur",
+      "slug": "koerpertemperatur",
+      "term": "체온",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "tana harorati",
+        "uz-Cyrl": "тана ҳарорати",
+        "ru": "температура тела"
+      },
+      "pron": {
+        "uz": "che-oʻn",
+        "uz-Cyrl": "че-ўн",
+        "ru": "чэ-он"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-koerpertemperatur.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-fieber-messen",
+      "slug": "fieber-messen",
+      "term": "열을 재다",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "haroratni oʻlchamoq",
+        "uz-Cyrl": "ҳароратни ўлчамоқ",
+        "ru": "измерять температуру"
+      },
+      "pron": {
+        "uz": "yo-reul je-da",
+        "uz-Cyrl": "ё-рэул же-да",
+        "ru": "ё-рыл джэ-да"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-lahmheit",
+      "slug": "lahmheit",
+      "term": "절뚝거림",
+      "icon": "paw",
+      "tr": {
+        "uz": "oqsoqlik",
+        "uz-Cyrl": "оқсоқлик",
+        "ru": "хромота"
+      },
+      "pron": {
+        "uz": "jol-ttuk-kko-rim",
+        "uz-Cyrl": "жол-ттук-кко-рим",
+        "ru": "джол-ттук-кко-рим"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-lahmheit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-appetitlosigkeit",
+      "slug": "appetitlosigkeit",
+      "term": "식욕 부진",
+      "icon": "mood-sad",
+      "tr": {
+        "uz": "ishtaha yoʻqligi",
+        "uz-Cyrl": "иштаҳа йўқлиги",
+        "ru": "отсутствие аппетита"
+      },
+      "pron": {
+        "uz": "si-gyoʻk bu-jin",
+        "uz-Cyrl": "си-гйўк бу-жин",
+        "ru": "си-гёк бу-джин"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-appetitlosigkeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-brunst",
+      "slug": "brunst",
+      "term": "발정",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "kuyga kelish (sigirda)",
+        "uz-Cyrl": "куйга келиш (сигирда)",
+        "ru": "охота (у коровы)"
+      },
+      "pron": {
+        "uz": "bal-jong",
+        "uz-Cyrl": "бал-жонг",
+        "ru": "бал-джонг"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-brunst.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-isolierbox",
+      "slug": "isolierbox",
+      "term": "격리 우리",
+      "icon": "square",
+      "tr": {
+        "uz": "alohida boks (kasal hayvon uchun)",
+        "uz-Cyrl": "алоҳида бокс (касал ҳайвон учун)",
+        "ru": "изолятор (бокс для больного животного)"
+      },
+      "pron": {
+        "uz": "gyong-ni u-ri",
+        "uz-Cyrl": "гёнг-ни у-ри",
+        "ru": "гёнг-ни у-ри"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-isolierbox.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-tierseuche",
+      "slug": "tierseuche",
+      "term": "가축 전염병",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "hayvonlarning yuqumli kasalligi",
+        "uz-Cyrl": "ҳайвонларнинг юқумли касаллиги",
+        "ru": "заразная болезнь животных"
+      },
+      "pron": {
+        "uz": "ga-chuk jo-nyom-byong",
+        "uz-Cyrl": "га-чук жо-нём-бёнг",
+        "ru": "га-чук джо-нём-бёнг"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-tierseuche.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-hygieneschleuse",
+      "slug": "hygieneschleuse",
+      "term": "방역실",
+      "icon": "door-enter",
+      "tr": {
+        "uz": "gigiyena xonasi (kiyim almashtirish va dezinfeksiya)",
+        "uz-Cyrl": "гигиена хонаси (кийим алмаштириш ва дезинфекция)",
+        "ru": "санпропускник"
+      },
+      "pron": {
+        "uz": "bang-yok-ssil",
+        "uz-Cyrl": "банг-ёк-ссил",
+        "ru": "банг-ёк-ссил"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-hygieneschleuse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-kadaver",
+      "slug": "kadaver",
+      "term": "폐사체",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "oʻlgan hayvon tanasi",
+        "uz-Cyrl": "ўлган ҳайвон танаси",
+        "ru": "труп животного"
+      },
+      "pron": {
+        "uz": "pe-sa-che",
+        "uz-Cyrl": "пе-са-че",
+        "ru": "пэ-са-чэ"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-kadaver.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-tierkennzeichnung",
+      "slug": "tierkennzeichnung",
+      "term": "가축 개체 표시",
+      "icon": "id",
+      "tr": {
+        "uz": "hayvonlarni belgilash (birka bilan)",
+        "uz-Cyrl": "ҳайвонларни белгилаш (бирка билан)",
+        "ru": "маркировка животных"
+      },
+      "pron": {
+        "uz": "ga-chuk ge-che pyoʻ-si",
+        "uz-Cyrl": "га-чук ге-че пйў-си",
+        "ru": "га-чук гэ-чэ пё-си"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-tierkennzeichnung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-auffaellig",
+      "slug": "auffaellig",
+      "term": "이상한",
+      "icon": "eye",
+      "tr": {
+        "uz": "gʻalati, eʼtiborni tortadigan",
+        "uz-Cyrl": "ғалати, эътиборни тортадиган",
+        "ru": "необычный, подозрительный"
+      },
+      "pron": {
+        "uz": "i-sang-han",
+        "uz-Cyrl": "и-санг-ҳан",
+        "ru": "и-санг-хан"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-absondern",
+      "slug": "absondern",
+      "term": "격리하다",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "ajratib qoʻymoq",
+        "uz-Cyrl": "ажратиб қўймоқ",
+        "ru": "отделять (изолировать)"
+      },
+      "pron": {
+        "uz": "gyong-ni-ha-da",
+        "uz-Cyrl": "гёнг-ни-ҳа-да",
+        "ru": "гёнг-ни-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-meldepflicht",
+      "slug": "meldepflicht",
+      "term": "신고 의무",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "xabar berish majburiyati",
+        "uz-Cyrl": "хабар бериш мажбурияти",
+        "ru": "обязанность сообщать"
+      },
+      "pron": {
+        "uz": "sin-goʻ ui-mu",
+        "uz-Cyrl": "син-гў уи-му",
+        "ru": "син-го ый-му"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-meldepflicht.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-seit-wann-frisst-die-kuh-nicht",
+      "slug": "seit-wann-frisst-die-kuh-nicht",
+      "term": "소가 언제부터 안 먹었어요?",
+      "icon": "help",
+      "tr": {
+        "uz": "Sigir qachondan beri yemayapti?",
+        "uz-Cyrl": "Сигир қачондан бери емаяпти?",
+        "ru": "С каких пор корова не ест?"
+      },
+      "pron": {
+        "uz": "soʻ-ga on-je-bu-to an mo-go-sso-yoʻ?",
+        "uz-Cyrl": "сў-га он-же-бу-то ан мо-го-ссо-йў?",
+        "ru": "со-га он-джэ-бу-то ан мо-го-ссо-ё?"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-soll-ich-den-tierarzt-anrufen",
+      "slug": "soll-ich-den-tierarzt-anrufen",
+      "term": "수의사한테 전화할까요?",
+      "icon": "phone",
+      "tr": {
+        "uz": "Veterinarga qoʻngʻiroq qilaymi?",
+        "uz-Cyrl": "Ветеринарга қўнғироқ қилайми?",
+        "ru": "Мне позвонить ветеринару?"
+      },
+      "pron": {
+        "uz": "su-ui-sa-han-te jon-hva-hal-kka-yoʻ?",
+        "uz-Cyrl": "су-уи-са-ҳан-те жон-ҳва-ҳал-кка-йў?",
+        "ru": "су-ый-са-хан-тэ джон-хва-хал-кка-ё?"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-das-entscheidet-der-tierarzt",
+      "slug": "das-entscheidet-der-tierarzt",
+      "term": "그건 수의사가 결정해요.",
+      "icon": "stethoscope",
+      "tr": {
+        "uz": "Buni veterinar hal qiladi.",
+        "uz-Cyrl": "Буни ветеринар ҳал қилади.",
+        "ru": "Это решает ветеринар."
+      },
+      "pron": {
+        "uz": "geu-gon su-ui-sa-ga gyol-jong-he-yoʻ.",
+        "uz-Cyrl": "гэу-гон су-уи-са-га гёл-жонг-ҳе-йў.",
+        "ru": "гы-гон су-ый-са-га гёл-джонг-хэ-ё."
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-agriculture-hayvon-hisoboti-gesundheitszustand",
+      "slug": "gesundheitszustand",
+      "term": "건강 상태",
+      "icon": "heartbeat",
+      "tr": {
+        "uz": "sogʻliq holati",
+        "uz-Cyrl": "соғлиқ ҳолати",
+        "ru": "состояние здоровья"
+      },
+      "pron": {
+        "uz": "gon-gang sang-te",
+        "uz-Cyrl": "гон-ганг санг-те",
+        "ru": "гон-ганг санг-тэ"
+      },
+      "level": "ko-T2",
+      "field": "agriculture",
+      "jobs": [
+        "tierwirt",
+        "landwirt"
+      ],
+      "situation": "hayvon-hisoboti",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-gesundheitszustand.webp",
+        "source": "ai",
+        "checked": false
+      }
+    }
+  ]
+}

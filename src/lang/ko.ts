@@ -1,14 +1,16 @@
+import { DIRECTIONS } from '../content/german/types'
 import { KO_LESSONS, KO_LEVELS, KO_MODULES, koExercisesOf } from '../content/korean'
 import { normalizeKo } from '../german/answer'
 import { makeCourse } from './course'
 import { buildVocab } from './words'
 
-/** Koreys tili kursi: Hangul (1-modul), TOPIK 1 (darslar keyin). Yoʻnalish yoʻq, yozish va artikl yoʻq, yigʻish — boʻgʻinlardan. */
+/** Koreys tili kursi: Hangul, TOPIK 1–2 kasbiy soʻzlari (nemis kursi sohalari boʻyicha, yoʻnalish profildan). Yozish va artikl yoʻq, yigʻish — boʻgʻinlardan. */
 export const KO_COURSE = makeCourse({
   id: 'ko',
   flag: 'kr',
   speechLang: 'ko-KR',
   levels: KO_LEVELS,
+  directions: DIRECTIONS,
   modules: KO_MODULES,
   lessons: KO_LESSONS,
   exercisesOf: koExercisesOf,

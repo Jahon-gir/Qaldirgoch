@@ -1,5 +1,6 @@
 import type { Exercise, Lesson, Module } from '../german/types'
 import { l3 } from './helpers'
+import { KO_PACK_COURSE } from './packs'
 import { KO_H_M1_L1 } from './ko-h-m1-l1'
 import { KO_H_M1_L2 } from './ko-h-m1-l2'
 import { KO_H_M1_L3 } from './ko-h-m1-l3'
@@ -21,12 +22,13 @@ import { KO_H_M2_L6 } from './ko-h-m2-l6'
 export const KO_LEVELS = [
   { id: 'ko-H', locked: false, label: l3('Hangul', 'Ҳангул', 'Хангыль') },
   { id: 'ko-T1', locked: false, label: l3('TOPIK 1', 'TOPIK 1', 'TOPIK 1') },
-  { id: 'ko-T2', locked: true, label: l3('TOPIK 2', 'TOPIK 2', 'TOPIK 2') }
+  { id: 'ko-T2', locked: false, label: l3('TOPIK 2', 'TOPIK 2', 'TOPIK 2') }
 ] as const
 
 const t1 = (n: number, title: Module['title']): Module => ({ id: `ko-t1-m${n}`, level: 'ko-T1', direction: 'general', order: n, status: 'draft', title })
 
-export const KO_MODULES: Module[] = [
+/** Asosiy modullar (Hangul + TOPIK 1 rejasi). Kasbiy modullar — KO_MODULES da paketlardan qoʻshiladi. */
+export const KO_BASE_MODULES: Module[] = [
   { id: 'ko-h-m1', level: 'ko-H', direction: 'general', order: 1, status: 'review', title: l3('Harflar', 'Ҳарфлар', 'Буквы') },
   { id: 'ko-h-m2', level: 'ko-H', direction: 'general', order: 2, status: 'review', title: l3('Oʻqish qoidalari', 'Ўқиш қоидалари', 'Правила чтения') },
   t1(1, l3('Salomlashish va tanishuv', 'Саломлашиш ва танишув', 'Приветствие и знакомство')),
@@ -43,7 +45,7 @@ const lesson = (moduleId: string, n: number, kind: Lesson['kind'], minutes: numb
 const m1 = (n: number, kind: Lesson['kind'], minutes: number, title: Lesson['title']) => lesson('ko-h-m1', n, kind, minutes, title)
 const m2 = (n: number, kind: Lesson['kind'], minutes: number, title: Lesson['title']) => lesson('ko-h-m2', n, kind, minutes, title)
 
-export const KO_LESSONS: Lesson[] = [
+export const KO_BASE_LESSONS: Lesson[] = [
   m1(1, 'letters', 6, l3('Oddiy unlilar', 'Оддий унлилар', 'Простые гласные')),
   m1(2, 'letters', 8, l3('Asosiy undoshlar', 'Асосий ундошлар', 'Основные согласные')),
   m1(3, 'letters', 7, l3('Boʻgʻin yasash', 'Бўғин ясаш', 'Как строится слог')),
@@ -58,7 +60,7 @@ export const KO_LESSONS: Lesson[] = [
   m2(6, 'test', 8, l3('Modul testi', 'Модул тести', 'Тест модуля'))
 ]
 
-const EXERCISES: Record<string, Exercise[]> = {
+const BASE_EXERCISES: Record<string, Exercise[]> = {
   'ko-h-m1-l1': KO_H_M1_L1,
   'ko-h-m1-l2': KO_H_M1_L2,
   'ko-h-m1-l3': KO_H_M1_L3,
@@ -72,5 +74,10 @@ const EXERCISES: Record<string, Exercise[]> = {
   'ko-h-m2-l5': KO_H_M2_L5,
   'ko-h-m2-l6': KO_H_M2_L6
 }
+
+/** Barcha modullar: asosiy + kasbiy paketlar (src/content/packs/ko/*.json; nemis kursi sohalari va vaziyatlari). */
+export const KO_MODULES: Module[] = [...KO_BASE_MODULES, ...KO_PACK_COURSE.modules]
+export const KO_LESSONS: Lesson[] = [...KO_BASE_LESSONS, ...KO_PACK_COURSE.lessons]
+const EXERCISES: Record<string, Exercise[]> = { ...BASE_EXERCISES, ...KO_PACK_COURSE.exercises }
 
 export const koExercisesOf = (lessonId: string): Exercise[] => EXERCISES[lessonId] ?? []

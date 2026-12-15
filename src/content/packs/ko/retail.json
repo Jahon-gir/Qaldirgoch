@@ -1,0 +1,7920 @@
+{
+  "schema": 1,
+  "course": "ko",
+  "field": "retail",
+  "title": {
+    "uz": "Savdo (doʻkon)",
+    "uz-Cyrl": "Савдо (дўкон)",
+    "ru": "Торговля (магазин)"
+  },
+  "order": 9,
+  "situations": [
+    {
+      "id": "kassa",
+      "title": {
+        "uz": "Kassada",
+        "uz-Cyrl": "Кассада",
+        "ru": "На кассе"
+      },
+      "order": 1,
+      "level": "ko-T1"
+    },
+    {
+      "id": "javon",
+      "title": {
+        "uz": "Tovar va javonlar",
+        "uz-Cyrl": "Товар ва жавонлар",
+        "ru": "Товар и полки"
+      },
+      "order": 2,
+      "level": "ko-T1"
+    },
+    {
+      "id": "mijoz",
+      "title": {
+        "uz": "Xaridor bilan gaplashish",
+        "uz-Cyrl": "Харидор билан гаплашиш",
+        "ru": "Разговор с покупателем"
+      },
+      "order": 3,
+      "level": "ko-T1"
+    },
+    {
+      "id": "qabul",
+      "title": {
+        "uz": "Tovar qabul qilish",
+        "uz-Cyrl": "Товар қабул қилиш",
+        "ru": "Приёмка товара"
+      },
+      "order": 4,
+      "level": "ko-T1"
+    },
+    {
+      "id": "kiyim",
+      "title": {
+        "uz": "Kiyim doʻkonida",
+        "uz-Cyrl": "Кийим дўконида",
+        "ru": "В магазине одежды"
+      },
+      "order": 5,
+      "level": "ko-T1"
+    },
+    {
+      "id": "bolimlar",
+      "title": {
+        "uz": "Supermarket boʻlimlari",
+        "uz-Cyrl": "Супермаркет бўлимлари",
+        "ru": "Отделы супермаркета"
+      },
+      "order": 6,
+      "level": "ko-T1"
+    },
+    {
+      "id": "tolov",
+      "title": {
+        "uz": "Toʻlov va kassani yopish",
+        "uz-Cyrl": "Тўлов ва кассани ёпиш",
+        "ru": "Оплата и закрытие кассы"
+      },
+      "order": 7,
+      "level": "ko-T1"
+    },
+    {
+      "id": "xavfsizlik",
+      "title": {
+        "uz": "Doʻkonda xavfsizlik",
+        "uz-Cyrl": "Дўконда хавфсизлик",
+        "ru": "Безопасность в магазине"
+      },
+      "order": 8,
+      "level": "ko-T1"
+    },
+    {
+      "id": "non",
+      "title": {
+        "uz": "Non va pishiriq peshtaxtasi",
+        "uz-Cyrl": "Нон ва пишириқ пештахтаси",
+        "ru": "У прилавка с выпечкой"
+      },
+      "order": 9,
+      "level": "ko-T1"
+    },
+    {
+      "id": "inventarizatsiya",
+      "title": {
+        "uz": "Inventarizatsiya",
+        "uz-Cyrl": "Инвентаризация",
+        "ru": "Инвентаризация"
+      },
+      "order": 10,
+      "level": "ko-T1"
+    },
+    {
+      "id": "reklamatsiya",
+      "title": {
+        "uz": "Shikoyat va qaytarish",
+        "uz-Cyrl": "Шикоят ва қайтариш",
+        "ru": "Жалоба и возврат"
+      },
+      "order": 11,
+      "level": "ko-T1"
+    },
+    {
+      "id": "ochish-yopish",
+      "title": {
+        "uz": "Doʻkonni ochish va yopish",
+        "uz-Cyrl": "Дўконни очиш ва ёпиш",
+        "ru": "Открытие и закрытие магазина"
+      },
+      "order": 12,
+      "level": "ko-T1"
+    },
+    {
+      "id": "mijoz-maslahat",
+      "title": {
+        "uz": "Mijozga maslahat va mahsulotni tushuntirish",
+        "uz-Cyrl": "Мижозга маслаҳат ва маҳсулотни тушунтириш",
+        "ru": "Консультация клиента и объяснение товара"
+      },
+      "order": 13,
+      "level": "ko-T2"
+    },
+    {
+      "id": "shikoyat-hal",
+      "title": {
+        "uz": "Reklamatsiya va shikoyatni hal qilish",
+        "uz-Cyrl": "Рекламация ва шикоятни ҳал қилиш",
+        "ru": "Решение рекламаций и жалоб"
+      },
+      "order": 14,
+      "level": "ko-T2"
+    }
+  ],
+  "words": [
+    {
+      "id": "ko-retail-kassa-kasse",
+      "slug": "kasse",
+      "term": "계산대",
+      "icon": "receipt",
+      "tr": {
+        "uz": "kassa",
+        "uz-Cyrl": "касса",
+        "ru": "касса"
+      },
+      "pron": {
+        "uz": "ge-san-de",
+        "uz-Cyrl": "ге-сан-де",
+        "ru": "гэ-сан-дэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kasse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-preis",
+      "slug": "preis",
+      "term": "가격",
+      "icon": "receipt",
+      "tr": {
+        "uz": "narx",
+        "uz-Cyrl": "нарх",
+        "ru": "цена"
+      },
+      "pron": {
+        "uz": "ga-gyok",
+        "uz-Cyrl": "га-гёк",
+        "ru": "га-гёк"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-preis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-was-kostet-das",
+      "slug": "was-kostet-das",
+      "term": "이거 얼마예요?",
+      "icon": "receipt",
+      "tr": {
+        "uz": "Bu qancha turadi?",
+        "uz-Cyrl": "Бу қанча туради?",
+        "ru": "Сколько это стоит?"
+      },
+      "pron": {
+        "uz": "i-go ol-ma-ye-yoʻ?",
+        "uz-Cyrl": "и-го ол-ма-е-йў?",
+        "ru": "и-го ол-ма-е-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kassa-kassenbon",
+      "slug": "kassenbon",
+      "term": "영수증",
+      "icon": "receipt",
+      "tr": {
+        "uz": "chek",
+        "uz-Cyrl": "чек",
+        "ru": "чек"
+      },
+      "pron": {
+        "uz": "yong-su-jeung",
+        "uz-Cyrl": "ёнг-су-жэунг",
+        "ru": "ёнг-су-джынг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kassenbon.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-bar",
+      "slug": "bar",
+      "term": "현금으로",
+      "icon": "receipt",
+      "tr": {
+        "uz": "naqd",
+        "uz-Cyrl": "нақд",
+        "ru": "наличными"
+      },
+      "pron": {
+        "uz": "hyon-geu-meu-roʻ",
+        "uz-Cyrl": "ҳён-гэу-мэу-рў",
+        "ru": "хён-гы-мы-ро"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kassa-wechselgeld",
+      "slug": "wechselgeld",
+      "term": "거스름돈",
+      "icon": "receipt",
+      "tr": {
+        "uz": "qaytim",
+        "uz-Cyrl": "қайтим",
+        "ru": "сдача"
+      },
+      "pron": {
+        "uz": "go-seu-reum-doʻn",
+        "uz-Cyrl": "го-сэу-рэум-дўн",
+        "ru": "го-сы-рым-дон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-wechselgeld.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-tuete",
+      "slug": "tuete",
+      "term": "봉투",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "paket (xalta)",
+        "uz-Cyrl": "пакет (халта)",
+        "ru": "пакет"
+      },
+      "pron": {
+        "uz": "boʻng-tu",
+        "uz-Cyrl": "бўнг-ту",
+        "ru": "бонг-ту"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-tuete.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-angebot",
+      "slug": "angebot",
+      "term": "행사 상품",
+      "icon": "receipt",
+      "tr": {
+        "uz": "aksiya (chegirma)",
+        "uz-Cyrl": "акция (чегирма)",
+        "ru": "акция, спецпредложение"
+      },
+      "pron": {
+        "uz": "heng-sa sang-pum",
+        "uz-Cyrl": "ҳенг-са санг-пум",
+        "ru": "хэнг-са санг-пум"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-angebot.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-auffuellen",
+      "slug": "auffuellen",
+      "term": "채우다",
+      "icon": "tools",
+      "tr": {
+        "uz": "toʻldirmoq (javonni)",
+        "uz-Cyrl": "тўлдирмоқ (жавонни)",
+        "ru": "пополнять (полку)"
+      },
+      "pron": {
+        "uz": "che-u-da",
+        "uz-Cyrl": "че-у-да",
+        "ru": "чэ-у-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-javon-haltbarkeitsdatum",
+      "slug": "haltbarkeitsdatum",
+      "term": "유통 기한",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "yaroqlilik muddati",
+        "uz-Cyrl": "яроқлилик муддати",
+        "ru": "срок годности"
+      },
+      "pron": {
+        "uz": "yu-toʻng gi-han",
+        "uz-Cyrl": "ю-тўнг ги-ҳан",
+        "ru": "ю-тонг ги-хан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-haltbarkeitsdatum.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-preisschild",
+      "slug": "preisschild",
+      "term": "가격표",
+      "icon": "receipt",
+      "tr": {
+        "uz": "narx yorligʻi",
+        "uz-Cyrl": "нарх ёрлиғи",
+        "ru": "ценник"
+      },
+      "pron": {
+        "uz": "ga-gyok-pyoʻ",
+        "uz-Cyrl": "га-гёк-пйў",
+        "ru": "га-гёк-пё"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-preisschild.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-abteilung",
+      "slug": "abteilung",
+      "term": "매장 코너",
+      "icon": "building",
+      "tr": {
+        "uz": "boʻlim",
+        "uz-Cyrl": "бўлим",
+        "ru": "отдел"
+      },
+      "pron": {
+        "uz": "me-jang koʻ-no",
+        "uz-Cyrl": "ме-жанг кў-но",
+        "ru": "мэ-джанг ко-но"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-abteilung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-packung",
+      "slug": "packung",
+      "term": "포장",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "qadoq (pachka)",
+        "uz-Cyrl": "қадоқ (пачка)",
+        "ru": "упаковка, пачка"
+      },
+      "pron": {
+        "uz": "poʻ-jang",
+        "uz-Cyrl": "пў-жанг",
+        "ru": "по-джанг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-packung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-einkaufswagen",
+      "slug": "einkaufswagen",
+      "term": "쇼핑 카트",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "xarid aravachasi",
+        "uz-Cyrl": "харид аравачаси",
+        "ru": "тележка для покупок"
+      },
+      "pron": {
+        "uz": "syoʻ-ping ka-teu",
+        "uz-Cyrl": "сйў-пинг ка-тэу",
+        "ru": "сё-пинг ка-ты"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-einkaufswagen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-kundin",
+      "slug": "kundin",
+      "term": "여자 손님",
+      "icon": "user",
+      "tr": {
+        "uz": "xaridor (ayol)",
+        "uz-Cyrl": "харидор (аёл)",
+        "ru": "покупательница"
+      },
+      "pron": {
+        "uz": "yo-ja soʻn-nim",
+        "uz-Cyrl": "ё-жа сўн-ним",
+        "ru": "ё-джа сон-ним"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-kundin.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-ausverkauft",
+      "slug": "ausverkauft",
+      "term": "품절",
+      "icon": "milk",
+      "tr": {
+        "uz": "sotilib tugagan",
+        "uz-Cyrl": "сотилиб тугаган",
+        "ru": "распродано"
+      },
+      "pron": {
+        "uz": "pum-jol",
+        "uz-Cyrl": "пум-жол",
+        "ru": "пум-джол"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-suchen-sie-etwas",
+      "slug": "suchen-sie-etwas",
+      "term": "뭐 찾으세요?",
+      "icon": "help",
+      "tr": {
+        "uz": "Biror narsa qidiryapsizmi?",
+        "uz-Cyrl": "Бирор нарса қидиряпсизми?",
+        "ru": "Вы что-то ищете?"
+      },
+      "pron": {
+        "uz": "mvo cha-jeu-se-yoʻ?",
+        "uz-Cyrl": "мво ча-жэу-се-йў?",
+        "ru": "мво ча-джы-сэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-das-haben-wir-leider-nicht",
+      "slug": "das-haben-wir-leider-nicht",
+      "term": "죄송하지만 그건 없어요.",
+      "icon": "messages",
+      "tr": {
+        "uz": "Afsuski, bu bizda yoʻq.",
+        "uz-Cyrl": "Афсуски, бу бизда йўқ.",
+        "ru": "К сожалению, этого у нас нет."
+      },
+      "pron": {
+        "uz": "jve-soʻng-ha-ji-man geu-gon op-so-yoʻ.",
+        "uz-Cyrl": "жве-сўнг-ҳа-жи-ман гэу-гон оп-со-йў.",
+        "ru": "джвэ-сонг-ха-джи-ман гы-гон оп-со-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-das-ist-im-gang-drei",
+      "slug": "das-ist-im-gang-drei",
+      "term": "그건 3번 통로에 있어요.",
+      "icon": "map-pin",
+      "tr": {
+        "uz": "Bu uchinchi qatorda.",
+        "uz-Cyrl": "Бу учинчи қаторда.",
+        "ru": "Это в третьем ряду."
+      },
+      "pron": {
+        "uz": "geu-gon 3-bon toʻng-noʻ-e i-sso-yoʻ.",
+        "uz-Cyrl": "гэу-гон 3-бон тўнг-нў-э и-ссо-йў.",
+        "ru": "гы-гон 3-бон тонг-но-э и-ссо-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-groesse",
+      "slug": "groesse",
+      "term": "사이즈",
+      "icon": "shirt",
+      "tr": {
+        "uz": "oʻlcham (razmer)",
+        "uz-Cyrl": "ўлчам (размер)",
+        "ru": "размер"
+      },
+      "pron": {
+        "uz": "sa-i-jeu",
+        "uz-Cyrl": "са-и-жэу",
+        "ru": "са-и-джы"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-groesse.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-umkleidekabine",
+      "slug": "umkleidekabine",
+      "term": "탈의실",
+      "icon": "door",
+      "tr": {
+        "uz": "kiyib koʻrish xonasi",
+        "uz-Cyrl": "кийиб кўриш хонаси",
+        "ru": "примерочная"
+      },
+      "pron": {
+        "uz": "ta-rui-sil",
+        "uz-Cyrl": "та-руи-сил",
+        "ru": "та-рый-сил"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-umkleidekabine.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-umtausch",
+      "slug": "umtausch",
+      "term": "교환",
+      "icon": "receipt",
+      "tr": {
+        "uz": "almashtirish (tovarni)",
+        "uz-Cyrl": "алмаштириш (товарни)",
+        "ru": "обмен товара"
+      },
+      "pron": {
+        "uz": "gyoʻ-hvan",
+        "uz-Cyrl": "гйў-ҳван",
+        "ru": "гё-хван"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-umtausch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-reklamation",
+      "slug": "reklamation",
+      "term": "반품 요청",
+      "icon": "messages",
+      "tr": {
+        "uz": "shikoyat (tovar boʻyicha)",
+        "uz-Cyrl": "шикоят (товар бўйича)",
+        "ru": "рекламация"
+      },
+      "pron": {
+        "uz": "ban-pum yoʻ-chong",
+        "uz-Cyrl": "бан-пум йў-чонг",
+        "ru": "бан-пум ё-чонг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-reklamation.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-karte",
+      "slug": "karte",
+      "term": "카드",
+      "icon": "receipt",
+      "tr": {
+        "uz": "bank kartasi",
+        "uz-Cyrl": "банк картаси",
+        "ru": "банковская карта"
+      },
+      "pron": {
+        "uz": "ka-deu",
+        "uz-Cyrl": "ка-дэу",
+        "ru": "ка-ды"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-karte.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-anlieferung",
+      "slug": "anlieferung",
+      "term": "입고",
+      "icon": "truck",
+      "tr": {
+        "uz": "tovar yetkazilishi",
+        "uz-Cyrl": "товар етказилиши",
+        "ru": "поставка"
+      },
+      "pron": {
+        "uz": "ip-kkoʻ",
+        "uz-Cyrl": "ип-ккў",
+        "ru": "ип-кко"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-anlieferung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-pruefen",
+      "slug": "pruefen",
+      "term": "확인하다",
+      "icon": "check",
+      "tr": {
+        "uz": "tekshirmoq",
+        "uz-Cyrl": "текширмоқ",
+        "ru": "проверять"
+      },
+      "pron": {
+        "uz": "hva-gin-ha-da",
+        "uz-Cyrl": "ҳва-гин-ҳа-да",
+        "ru": "хва-гин-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-qabul-menge",
+      "slug": "menge",
+      "term": "수량",
+      "icon": "check",
+      "tr": {
+        "uz": "miqdor",
+        "uz-Cyrl": "миқдор",
+        "ru": "количество"
+      },
+      "pron": {
+        "uz": "su-ryang",
+        "uz-Cyrl": "су-рянг",
+        "ru": "су-рянг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-menge.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-beschaedigt",
+      "slug": "beschaedigt",
+      "term": "파손된",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "shikastlangan",
+        "uz-Cyrl": "шикастланган",
+        "ru": "повреждённый"
+      },
+      "pron": {
+        "uz": "pa-soʻn-dven",
+        "uz-Cyrl": "па-сўн-двен",
+        "ru": "па-сон-двэн"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-qabul-kuehlregal",
+      "slug": "kuehlregal",
+      "term": "냉장 진열대",
+      "icon": "milk",
+      "tr": {
+        "uz": "sovutgichli javon",
+        "uz-Cyrl": "совутгичли жавон",
+        "ru": "холодильная витрина"
+      },
+      "pron": {
+        "uz": "neng-jang ji-nyol-de",
+        "uz-Cyrl": "ненг-жанг жи-нёл-де",
+        "ru": "нэнг-джанг джи-нёл-дэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-kuehlregal.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-tiefkuehlware",
+      "slug": "tiefkuehlware",
+      "term": "냉동식품",
+      "icon": "home",
+      "tr": {
+        "uz": "muzlatilgan mahsulot",
+        "uz-Cyrl": "музлатилган маҳсулот",
+        "ru": "замороженный товар"
+      },
+      "pron": {
+        "uz": "neng-doʻng-sik-pum",
+        "uz-Cyrl": "ненг-дўнг-сик-пум",
+        "ru": "нэнг-донг-сик-пум"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-tiefkuehlware.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-rollcontainer",
+      "slug": "rollcontainer",
+      "term": "롤 컨테이너",
+      "icon": "truck",
+      "tr": {
+        "uz": "gʻildirakli telejka",
+        "uz-Cyrl": "ғилдиракли тележка",
+        "ru": "роллконтейнер"
+      },
+      "pron": {
+        "uz": "roʻl kon-te-i-no",
+        "uz-Cyrl": "рўл кон-те-и-но",
+        "ru": "рол кон-тэ-и-но"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-rollcontainer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-ordnung",
+      "slug": "ordnung",
+      "term": "정리 정돈",
+      "icon": "check",
+      "tr": {
+        "uz": "tartib",
+        "uz-Cyrl": "тартиб",
+        "ru": "порядок"
+      },
+      "pron": {
+        "uz": "jong-ni jong-doʻn",
+        "uz-Cyrl": "жонг-ни жонг-дўн",
+        "ru": "джонг-ни джонг-дон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-ordnung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-rabatt",
+      "slug": "rabatt",
+      "term": "할인",
+      "icon": "receipt",
+      "tr": {
+        "uz": "chegirma",
+        "uz-Cyrl": "чегирма",
+        "ru": "скидка"
+      },
+      "pron": {
+        "uz": "ha-rin",
+        "uz-Cyrl": "ҳа-рин",
+        "ru": "ха-рин"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-rabatt.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-kassiererin",
+      "slug": "kassiererin",
+      "term": "계산원",
+      "icon": "user",
+      "tr": {
+        "uz": "kassir (ayol)",
+        "uz-Cyrl": "кассир (аёл)",
+        "ru": "кассирша"
+      },
+      "pron": {
+        "uz": "ge-sa-nvon",
+        "uz-Cyrl": "ге-са-нвон",
+        "ru": "гэ-са-нвон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kassiererin.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-schlange",
+      "slug": "schlange",
+      "term": "줄",
+      "icon": "users",
+      "tr": {
+        "uz": "navbat",
+        "uz-Cyrl": "навбат",
+        "ru": "очередь"
+      },
+      "pron": {
+        "uz": "jul",
+        "uz-Cyrl": "жул",
+        "ru": "джул"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-schlange.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-ausweis",
+      "slug": "ausweis",
+      "term": "신분증",
+      "icon": "id",
+      "tr": {
+        "uz": "shaxsiy guvohnoma",
+        "uz-Cyrl": "шахсий гувоҳнома",
+        "ru": "удостоверение личности"
+      },
+      "pron": {
+        "uz": "sin-bun-jeung",
+        "uz-Cyrl": "син-бун-жэунг",
+        "ru": "син-бун-джынг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-ausweis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-pfand",
+      "slug": "pfand",
+      "term": "빈 병 보증금",
+      "icon": "glass",
+      "tr": {
+        "uz": "idish garov puli",
+        "uz-Cyrl": "идиш гаров пули",
+        "ru": "залог за тару"
+      },
+      "pron": {
+        "uz": "bin byong boʻ-jeung-geum",
+        "uz-Cyrl": "бин бёнг бў-жэунг-гэум",
+        "ru": "бин бёнг бо-джынг-гым"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-pfand.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-scannen",
+      "slug": "scannen",
+      "term": "스캔하다",
+      "icon": "eye",
+      "tr": {
+        "uz": "skanerlamoq",
+        "uz-Cyrl": "сканерламоқ",
+        "ru": "сканировать"
+      },
+      "pron": {
+        "uz": "seu-ken-ha-da",
+        "uz-Cyrl": "сэу-кен-ҳа-да",
+        "ru": "сы-кэн-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kassa-quittung",
+      "slug": "quittung",
+      "term": "영수증 (수기)",
+      "icon": "receipt",
+      "tr": {
+        "uz": "kvitansiya",
+        "uz-Cyrl": "квитанция",
+        "ru": "квитанция"
+      },
+      "pron": {
+        "uz": "yong-su-jeung (su-gi)",
+        "uz-Cyrl": "ёнг-су-жэунг (су-ги)",
+        "ru": "ёнг-су-джынг (су-ги)"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-quittung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-obst",
+      "slug": "obst",
+      "term": "과일",
+      "icon": "apple",
+      "tr": {
+        "uz": "meva",
+        "uz-Cyrl": "мева",
+        "ru": "фрукты"
+      },
+      "pron": {
+        "uz": "gva-il",
+        "uz-Cyrl": "гва-ил",
+        "ru": "гва-ил"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-obst.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-gemuese",
+      "slug": "gemuese",
+      "term": "채소",
+      "icon": "salad",
+      "tr": {
+        "uz": "sabzavot",
+        "uz-Cyrl": "сабзавот",
+        "ru": "овощи"
+      },
+      "pron": {
+        "uz": "che-soʻ",
+        "uz-Cyrl": "че-сў",
+        "ru": "чэ-со"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-gemuese.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-getraenk",
+      "slug": "getraenk",
+      "term": "음료",
+      "icon": "glass",
+      "tr": {
+        "uz": "ichimlik",
+        "uz-Cyrl": "ичимлик",
+        "ru": "напиток"
+      },
+      "pron": {
+        "uz": "eum-nyoʻ",
+        "uz-Cyrl": "эум-нйў",
+        "ru": "ым-нё"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-getraenk.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-dose",
+      "slug": "dose",
+      "term": "캔",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "banka (konserva)",
+        "uz-Cyrl": "банка (консерва)",
+        "ru": "консервная банка"
+      },
+      "pron": {
+        "uz": "ken",
+        "uz-Cyrl": "кен",
+        "ru": "кэн"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-dose.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-regal",
+      "slug": "regal",
+      "term": "진열대",
+      "icon": "home",
+      "tr": {
+        "uz": "javon",
+        "uz-Cyrl": "жавон",
+        "ru": "полка"
+      },
+      "pron": {
+        "uz": "ji-nyol-de",
+        "uz-Cyrl": "жи-нёл-де",
+        "ru": "джи-нёл-дэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-regal.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-ware",
+      "slug": "ware",
+      "term": "상품",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "tovar",
+        "uz-Cyrl": "товар",
+        "ru": "товар"
+      },
+      "pron": {
+        "uz": "sang-pum",
+        "uz-Cyrl": "санг-пум",
+        "ru": "санг-пум"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-ware.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-hinten",
+      "slug": "hinten",
+      "term": "뒤쪽에",
+      "icon": "check",
+      "tr": {
+        "uz": "orqada",
+        "uz-Cyrl": "орқада",
+        "ru": "сзади"
+      },
+      "pron": {
+        "uz": "dvi-jjoʻ-ge",
+        "uz-Cyrl": "дви-жжў-ге",
+        "ru": "дви-ччо-гэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-gern-geschehen",
+      "slug": "gern-geschehen",
+      "term": "천만에요.",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "Arzimaydi.",
+        "uz-Cyrl": "Арзимайди.",
+        "ru": "Не за что."
+      },
+      "pron": {
+        "uz": "chon-ma-ne-yoʻ.",
+        "uz-Cyrl": "чон-ма-не-йў.",
+        "ru": "чон-ма-нэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-einen-schoenen-tag-noch",
+      "slug": "einen-schoenen-tag-noch",
+      "term": "좋은 하루 보내세요!",
+      "icon": "sun",
+      "tr": {
+        "uz": "Kuningiz yaxshi oʻtsin!",
+        "uz-Cyrl": "Кунингиз яхши ўтсин!",
+        "ru": "Хорошего дня!"
+      },
+      "pron": {
+        "uz": "joʻ-eun ha-ru boʻ-ne-se-yoʻ!",
+        "uz-Cyrl": "жў-эун ҳа-ру бў-не-се-йў!",
+        "ru": "джо-ын ха-ру бо-нэ-сэ-ё!"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-farbe",
+      "slug": "farbe",
+      "term": "색깔",
+      "icon": "shirt",
+      "tr": {
+        "uz": "rang",
+        "uz-Cyrl": "ранг",
+        "ru": "цвет"
+      },
+      "pron": {
+        "uz": "sek-kkal",
+        "uz-Cyrl": "сек-ккал",
+        "ru": "сэк-ккал"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-farbe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-billig",
+      "slug": "billig",
+      "term": "싼",
+      "icon": "receipt",
+      "tr": {
+        "uz": "arzon",
+        "uz-Cyrl": "арзон",
+        "ru": "дешёвый"
+      },
+      "pron": {
+        "uz": "ssan",
+        "uz-Cyrl": "ссан",
+        "ru": "ссан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-teuer",
+      "slug": "teuer",
+      "term": "비싼",
+      "icon": "receipt",
+      "tr": {
+        "uz": "qimmat",
+        "uz-Cyrl": "қиммат",
+        "ru": "дорогой"
+      },
+      "pron": {
+        "uz": "bi-ssan",
+        "uz-Cyrl": "би-ссан",
+        "ru": "би-ссан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-geoeffnet",
+      "slug": "geoeffnet",
+      "term": "영업 중",
+      "icon": "clock",
+      "tr": {
+        "uz": "ochiq (ishlayapti)",
+        "uz-Cyrl": "очиқ (ишлаяпти)",
+        "ru": "открыто"
+      },
+      "pron": {
+        "uz": "yong-op jung",
+        "uz-Cyrl": "ёнг-оп жунг",
+        "ru": "ёнг-оп джунг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-geschlossen",
+      "slug": "geschlossen",
+      "term": "영업 종료",
+      "icon": "clock",
+      "tr": {
+        "uz": "yopiq",
+        "uz-Cyrl": "ёпиқ",
+        "ru": "закрыто"
+      },
+      "pron": {
+        "uz": "yong-op joʻng-nyoʻ",
+        "uz-Cyrl": "ёнг-оп жўнг-нйў",
+        "ru": "ёнг-оп джонг-нё"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-qabul-kuehlkette",
+      "slug": "kuehlkette",
+      "term": "콜드 체인",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "sovuq zanjir",
+        "uz-Cyrl": "совуқ занжир",
+        "ru": "холодовая цепь"
+      },
+      "pron": {
+        "uz": "koʻl-deu che-in",
+        "uz-Cyrl": "кўл-дэу че-ин",
+        "ru": "кол-ды чэ-ин"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-kuehlkette.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-lieferant",
+      "slug": "lieferant",
+      "term": "납품업체",
+      "icon": "truck",
+      "tr": {
+        "uz": "yetkazib beruvchi",
+        "uz-Cyrl": "етказиб берувчи",
+        "ru": "поставщик"
+      },
+      "pron": {
+        "uz": "nap-pu-mop-che",
+        "uz-Cyrl": "нап-пу-моп-че",
+        "ru": "нап-пу-моп-чэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-lieferant.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-zurueckgeben",
+      "slug": "zurueckgeben",
+      "term": "반품하다",
+      "icon": "truck",
+      "tr": {
+        "uz": "qaytarib bermoq",
+        "uz-Cyrl": "қайтариб бермоқ",
+        "ru": "возвращать"
+      },
+      "pron": {
+        "uz": "ban-pum-ha-da",
+        "uz-Cyrl": "бан-пум-ҳа-да",
+        "ru": "бан-пум-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-qabul-lager",
+      "slug": "lager",
+      "term": "창고",
+      "icon": "building",
+      "tr": {
+        "uz": "ombor",
+        "uz-Cyrl": "омбор",
+        "ru": "склад"
+      },
+      "pron": {
+        "uz": "chang-goʻ",
+        "uz-Cyrl": "чанг-гў",
+        "ru": "чанг-го"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-lager.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-karton",
+      "slug": "karton",
+      "term": "상자",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "karton quti",
+        "uz-Cyrl": "картон қути",
+        "ru": "коробка"
+      },
+      "pron": {
+        "uz": "sang-ja",
+        "uz-Cyrl": "санг-жа",
+        "ru": "санг-джа"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-karton.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-cuttermesser",
+      "slug": "cuttermesser",
+      "term": "커터칼",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "kanselyar pichoq",
+        "uz-Cyrl": "канцеляр пичоқ",
+        "ru": "канцелярский нож"
+      },
+      "pron": {
+        "uz": "ko-to-kal",
+        "uz-Cyrl": "ко-то-кал",
+        "ru": "ко-то-кал"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-cuttermesser.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-liste",
+      "slug": "liste",
+      "term": "목록",
+      "icon": "file-text",
+      "tr": {
+        "uz": "roʻyxat",
+        "uz-Cyrl": "рўйхат",
+        "ru": "список"
+      },
+      "pron": {
+        "uz": "moʻng-noʻk",
+        "uz-Cyrl": "мўнг-нўк",
+        "ru": "монг-нок"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-liste.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-kleid",
+      "slug": "kleid",
+      "term": "원피스",
+      "icon": "shirt",
+      "tr": {
+        "uz": "koʻylak (ayollar)",
+        "uz-Cyrl": "кўйлак (аёллар)",
+        "ru": "платье"
+      },
+      "pron": {
+        "uz": "von-pi-seu",
+        "uz-Cyrl": "вон-пи-сэу",
+        "ru": "вон-пи-сы"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-kleid.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-rock",
+      "slug": "rock",
+      "term": "치마",
+      "icon": "shirt",
+      "tr": {
+        "uz": "yubka",
+        "uz-Cyrl": "юбка",
+        "ru": "юбка"
+      },
+      "pron": {
+        "uz": "chi-ma",
+        "uz-Cyrl": "чи-ма",
+        "ru": "чи-ма"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-rock.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-t-shirt",
+      "slug": "t-shirt",
+      "term": "티셔츠",
+      "icon": "shirt",
+      "tr": {
+        "uz": "futbolka",
+        "uz-Cyrl": "футболка",
+        "ru": "футболка"
+      },
+      "pron": {
+        "uz": "ti-syo-cheu",
+        "uz-Cyrl": "ти-сё-чэу",
+        "ru": "ти-сё-чы"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-t-shirt.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-hose",
+      "slug": "hose",
+      "term": "바지",
+      "icon": "shirt",
+      "tr": {
+        "uz": "shim",
+        "uz-Cyrl": "шим",
+        "ru": "брюки"
+      },
+      "pron": {
+        "uz": "ba-ji",
+        "uz-Cyrl": "ба-жи",
+        "ru": "ба-джи"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-hose.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-jeans",
+      "slug": "jeans",
+      "term": "청바지",
+      "icon": "shirt",
+      "tr": {
+        "uz": "jinsi shim",
+        "uz-Cyrl": "жинси шим",
+        "ru": "джинсы"
+      },
+      "pron": {
+        "uz": "chong-ba-ji",
+        "uz-Cyrl": "чонг-ба-жи",
+        "ru": "чонг-ба-джи"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-jeans.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-mantel",
+      "slug": "mantel",
+      "term": "코트",
+      "icon": "shirt",
+      "tr": {
+        "uz": "palto",
+        "uz-Cyrl": "пальто",
+        "ru": "пальто"
+      },
+      "pron": {
+        "uz": "koʻ-teu",
+        "uz-Cyrl": "кў-тэу",
+        "ru": "ко-ты"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-mantel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-kleiderbuegel",
+      "slug": "kleiderbuegel",
+      "term": "옷걸이",
+      "icon": "shirt",
+      "tr": {
+        "uz": "kiyim ilgich",
+        "uz-Cyrl": "кийим илгич",
+        "ru": "вешалка"
+      },
+      "pron": {
+        "uz": "oʻt-kko-ri",
+        "uz-Cyrl": "ўт-кко-ри",
+        "ru": "от-кко-ри"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-kleiderbuegel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-anprobieren",
+      "slug": "anprobieren",
+      "term": "입어 보다",
+      "icon": "shirt",
+      "tr": {
+        "uz": "kiyib koʻrmoq",
+        "uz-Cyrl": "кийиб кўрмоқ",
+        "ru": "примерять"
+      },
+      "pron": {
+        "uz": "i-bo boʻ-da",
+        "uz-Cyrl": "и-бо бў-да",
+        "ru": "и-бо бо-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kiyim-welche-groesse-haben-sie",
+      "slug": "welche-groesse-haben-sie",
+      "term": "사이즈가 어떻게 되세요?",
+      "icon": "ruler",
+      "tr": {
+        "uz": "Oʻlchamingiz qanaqa?",
+        "uz-Cyrl": "Ўлчамингиз қанақа?",
+        "ru": "Какой у вас размер?"
+      },
+      "pron": {
+        "uz": "sa-i-jeu-ga o-tto-ke dve-se-yoʻ?",
+        "uz-Cyrl": "са-и-жэу-га о-тто-ке две-се-йў?",
+        "ru": "са-и-джы-га о-тто-кэ двэ-сэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kiyim-klein",
+      "slug": "klein",
+      "term": "작은",
+      "icon": "ruler",
+      "tr": {
+        "uz": "kichik",
+        "uz-Cyrl": "кичик",
+        "ru": "маленький"
+      },
+      "pron": {
+        "uz": "ja-geun",
+        "uz-Cyrl": "жа-гэун",
+        "ru": "джа-гын"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kiyim-gross",
+      "slug": "gross",
+      "term": "큰",
+      "icon": "ruler",
+      "tr": {
+        "uz": "katta",
+        "uz-Cyrl": "катта",
+        "ru": "большой"
+      },
+      "pron": {
+        "uz": "keun",
+        "uz-Cyrl": "кэун",
+        "ru": "кын"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kiyim-sicherungsetikett",
+      "slug": "sicherungsetikett",
+      "term": "도난 방지 태그",
+      "icon": "id",
+      "tr": {
+        "uz": "himoya birkasi (signalli)",
+        "uz-Cyrl": "ҳимоя биркаси (сигналли)",
+        "ru": "защитная бирка"
+      },
+      "pron": {
+        "uz": "doʻ-nan bang-ji te-geu",
+        "uz-Cyrl": "дў-нан банг-жи те-гэу",
+        "ru": "до-нан банг-джи тэ-гы"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-sicherungsetikett.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-spiegel",
+      "slug": "spiegel",
+      "term": "거울",
+      "icon": "eye",
+      "tr": {
+        "uz": "koʻzgu",
+        "uz-Cyrl": "кўзгу",
+        "ru": "зеркало"
+      },
+      "pron": {
+        "uz": "go-ul",
+        "uz-Cyrl": "го-ул",
+        "ru": "го-ул"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-spiegel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-das-steht-ihnen-gut",
+      "slug": "das-steht-ihnen-gut",
+      "term": "잘 어울리세요.",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "Bu sizga yarashibdi.",
+        "uz-Cyrl": "Бу сизга ярашибди.",
+        "ru": "Вам это идёт."
+      },
+      "pron": {
+        "uz": "jal o-ul-li-se-yoʻ.",
+        "uz-Cyrl": "жал о-ул-ли-се-йў.",
+        "ru": "джал о-ул-ли-сэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kiyim-falten",
+      "slug": "falten",
+      "term": "개다",
+      "icon": "repeat",
+      "tr": {
+        "uz": "taxlamoq",
+        "uz-Cyrl": "тахламоқ",
+        "ru": "складывать"
+      },
+      "pron": {
+        "uz": "ge-da",
+        "uz-Cyrl": "ге-да",
+        "ru": "гэ-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-bolimlar-backware",
+      "slug": "backware",
+      "term": "빵 종류",
+      "icon": "cookie",
+      "tr": {
+        "uz": "non mahsuloti",
+        "uz-Cyrl": "нон маҳсулоти",
+        "ru": "хлебобулочное изделие"
+      },
+      "pron": {
+        "uz": "ppang joʻng-nyu",
+        "uz-Cyrl": "ппанг жўнг-ню",
+        "ru": "ппанг джонг-ню"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-backware.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-fleischtheke",
+      "slug": "fleischtheke",
+      "term": "정육 코너",
+      "icon": "meat",
+      "tr": {
+        "uz": "goʻsht peshtaxtasi",
+        "uz-Cyrl": "гўшт пештахтаси",
+        "ru": "мясной прилавок"
+      },
+      "pron": {
+        "uz": "jong-yuk koʻ-no",
+        "uz-Cyrl": "жонг-юк кў-но",
+        "ru": "джонг-юк ко-но"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-fleischtheke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-milchprodukt",
+      "slug": "milchprodukt",
+      "term": "유제품",
+      "icon": "milk",
+      "tr": {
+        "uz": "sut mahsuloti",
+        "uz-Cyrl": "сут маҳсулоти",
+        "ru": "молочный продукт"
+      },
+      "pron": {
+        "uz": "yu-je-pum",
+        "uz-Cyrl": "ю-же-пум",
+        "ru": "ю-джэ-пум"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-milchprodukt.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-kaese",
+      "slug": "kaese",
+      "term": "치즈",
+      "icon": "milk",
+      "tr": {
+        "uz": "pishloq",
+        "uz-Cyrl": "пишлоқ",
+        "ru": "сыр"
+      },
+      "pron": {
+        "uz": "chi-jeu",
+        "uz-Cyrl": "чи-жэу",
+        "ru": "чи-джы"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-kaese.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-brot",
+      "slug": "brot",
+      "term": "빵",
+      "icon": "cookie",
+      "tr": {
+        "uz": "non",
+        "uz-Cyrl": "нон",
+        "ru": "хлеб"
+      },
+      "pron": {
+        "uz": "ppang",
+        "uz-Cyrl": "ппанг",
+        "ru": "ппанг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-brot.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-reis",
+      "slug": "reis",
+      "term": "쌀",
+      "icon": "bowl",
+      "tr": {
+        "uz": "guruch",
+        "uz-Cyrl": "гуруч",
+        "ru": "рис"
+      },
+      "pron": {
+        "uz": "ssal",
+        "uz-Cyrl": "ссал",
+        "ru": "ссал"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-reis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-nudel",
+      "slug": "nudel",
+      "term": "면",
+      "icon": "bowl",
+      "tr": {
+        "uz": "makaron",
+        "uz-Cyrl": "макарон",
+        "ru": "макароны"
+      },
+      "pron": {
+        "uz": "myon",
+        "uz-Cyrl": "мён",
+        "ru": "мён"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-nudel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-konserve",
+      "slug": "konserve",
+      "term": "통조림",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "konserva",
+        "uz-Cyrl": "консерва",
+        "ru": "консервы"
+      },
+      "pron": {
+        "uz": "toʻng-joʻ-rim",
+        "uz-Cyrl": "тўнг-жў-рим",
+        "ru": "тонг-джо-рим"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-konserve.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-suessigkeit",
+      "slug": "suessigkeit",
+      "term": "과자",
+      "icon": "cookie",
+      "tr": {
+        "uz": "shirinlik",
+        "uz-Cyrl": "ширинлик",
+        "ru": "сладость"
+      },
+      "pron": {
+        "uz": "gva-ja",
+        "uz-Cyrl": "гва-жа",
+        "ru": "гва-джа"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-suessigkeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-drogerie",
+      "slug": "drogerie",
+      "term": "생활용품 코너",
+      "icon": "droplet",
+      "tr": {
+        "uz": "gigiyena mahsulotlari boʻlimi",
+        "uz-Cyrl": "гигиена маҳсулотлари бўлими",
+        "ru": "бытовая химия и косметика"
+      },
+      "pron": {
+        "uz": "seng-hva-ryoʻng-pum koʻ-no",
+        "uz-Cyrl": "сенг-ҳва-рйўнг-пум кў-но",
+        "ru": "сэнг-хва-рёнг-пум ко-но"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-drogerie.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-tiefkuehltruhe",
+      "slug": "tiefkuehltruhe",
+      "term": "냉동고",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "muzlatkich sandiq",
+        "uz-Cyrl": "музлаткич сандиқ",
+        "ru": "морозильный ларь"
+      },
+      "pron": {
+        "uz": "neng-doʻng-goʻ",
+        "uz-Cyrl": "ненг-дўнг-гў",
+        "ru": "нэнг-донг-го"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-tiefkuehltruhe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-getraenkekiste",
+      "slug": "getraenkekiste",
+      "term": "음료 상자",
+      "icon": "glass",
+      "tr": {
+        "uz": "ichimliklar yashigi",
+        "uz-Cyrl": "ичимликлар яшиги",
+        "ru": "ящик с напитками"
+      },
+      "pron": {
+        "uz": "eum-nyoʻ sang-ja",
+        "uz-Cyrl": "эум-нйў санг-жа",
+        "ru": "ым-нё санг-джа"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-getraenkekiste.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-bio",
+      "slug": "bio",
+      "term": "유기농",
+      "icon": "plant",
+      "tr": {
+        "uz": "organik (bio)",
+        "uz-Cyrl": "органик (био)",
+        "ru": "органический (био)"
+      },
+      "pron": {
+        "uz": "yu-gi-noʻng",
+        "uz-Cyrl": "ю-ги-нўнг",
+        "ru": "ю-ги-нонг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-bolimlar-wo-finde-ich-reis",
+      "slug": "wo-finde-ich-reis",
+      "term": "쌀은 어디에 있어요?",
+      "icon": "map-pin",
+      "tr": {
+        "uz": "Guruchni qayerdan topaman?",
+        "uz-Cyrl": "Гуручни қаердан топаман?",
+        "ru": "Где я найду рис?"
+      },
+      "pron": {
+        "uz": "ssa-reun o-di-e i-sso-yoʻ?",
+        "uz-Cyrl": "сса-рэун о-ди-э и-ссо-йў?",
+        "ru": "сса-рын о-ди-э и-ссо-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-bolimlar-mehl",
+      "slug": "mehl",
+      "term": "밀가루",
+      "icon": "bowl",
+      "tr": {
+        "uz": "un",
+        "uz-Cyrl": "ун",
+        "ru": "мука"
+      },
+      "pron": {
+        "uz": "mil-ga-ru",
+        "uz-Cyrl": "мил-га-ру",
+        "ru": "мил-га-ру"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-mehl.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-kartenzahlung",
+      "slug": "kartenzahlung",
+      "term": "카드 결제",
+      "icon": "receipt",
+      "tr": {
+        "uz": "karta bilan toʻlov",
+        "uz-Cyrl": "карта билан тўлов",
+        "ru": "оплата картой"
+      },
+      "pron": {
+        "uz": "ka-deu gyol-je",
+        "uz-Cyrl": "ка-дэу гёл-же",
+        "ru": "ка-ды гёл-джэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-kartenzahlung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-geheimzahl",
+      "slug": "geheimzahl",
+      "term": "비밀번호",
+      "icon": "key",
+      "tr": {
+        "uz": "PIN-kod",
+        "uz-Cyrl": "ПИН-код",
+        "ru": "ПИН-код"
+      },
+      "pron": {
+        "uz": "bi-mil-bon-hoʻ",
+        "uz-Cyrl": "би-мил-бон-ҳў",
+        "ru": "би-мил-бон-хо"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-geheimzahl.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-kontaktlos",
+      "slug": "kontaktlos",
+      "term": "비접촉으로",
+      "icon": "receipt",
+      "tr": {
+        "uz": "kontaktsiz",
+        "uz-Cyrl": "контактсиз",
+        "ru": "бесконтактно"
+      },
+      "pron": {
+        "uz": "bi-jop-choʻ-geu-roʻ",
+        "uz-Cyrl": "би-жоп-чў-гэу-рў",
+        "ru": "би-джоп-чо-гы-ро"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-tolov-geldschein",
+      "slug": "geldschein",
+      "term": "지폐",
+      "icon": "receipt",
+      "tr": {
+        "uz": "qogʻoz pul",
+        "uz-Cyrl": "қоғоз пул",
+        "ru": "купюра"
+      },
+      "pron": {
+        "uz": "ji-pe",
+        "uz-Cyrl": "жи-пе",
+        "ru": "джи-пэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-geldschein.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-muenze",
+      "slug": "muenze",
+      "term": "동전",
+      "icon": "receipt",
+      "tr": {
+        "uz": "tanga",
+        "uz-Cyrl": "танга",
+        "ru": "монета"
+      },
+      "pron": {
+        "uz": "doʻng-jon",
+        "uz-Cyrl": "дўнг-жон",
+        "ru": "донг-джон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-muenze.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-gutschein",
+      "slug": "gutschein",
+      "term": "상품권",
+      "icon": "receipt",
+      "tr": {
+        "uz": "sovgʻa kuponi",
+        "uz-Cyrl": "совға купони",
+        "ru": "подарочный сертификат"
+      },
+      "pron": {
+        "uz": "sang-pum-gvon",
+        "uz-Cyrl": "санг-пум-гвон",
+        "ru": "санг-пум-гвон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-gutschein.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-summe",
+      "slug": "summe",
+      "term": "합계",
+      "icon": "receipt",
+      "tr": {
+        "uz": "jami summa",
+        "uz-Cyrl": "жами сумма",
+        "ru": "сумма"
+      },
+      "pron": {
+        "uz": "hap-kke",
+        "uz-Cyrl": "ҳап-кке",
+        "ru": "хап-ккэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-summe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-stornieren",
+      "slug": "stornieren",
+      "term": "취소하다",
+      "icon": "repeat",
+      "tr": {
+        "uz": "bekor qilmoq (chekni)",
+        "uz-Cyrl": "бекор қилмоқ (чекни)",
+        "ru": "аннулировать (чек)"
+      },
+      "pron": {
+        "uz": "chvi-soʻ-ha-da",
+        "uz-Cyrl": "чви-сў-ҳа-да",
+        "ru": "чви-со-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-tolov-kassenabschluss",
+      "slug": "kassenabschluss",
+      "term": "마감 정산",
+      "icon": "clock",
+      "tr": {
+        "uz": "kassani yopish",
+        "uz-Cyrl": "кассани ёпиш",
+        "ru": "закрытие кассы"
+      },
+      "pron": {
+        "uz": "ma-gam jong-san",
+        "uz-Cyrl": "ма-гам жонг-сан",
+        "ru": "ма-гам джонг-сан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-kassenabschluss.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-abrechnen",
+      "slug": "abrechnen",
+      "term": "정산하다",
+      "icon": "receipt",
+      "tr": {
+        "uz": "hisob-kitob qilmoq",
+        "uz-Cyrl": "ҳисоб-китоб қилмоқ",
+        "ru": "подсчитывать кассу"
+      },
+      "pron": {
+        "uz": "jong-san-ha-da",
+        "uz-Cyrl": "жонг-сан-ҳа-да",
+        "ru": "джонг-сан-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-tolov-falschgeld",
+      "slug": "falschgeld",
+      "term": "위조지폐",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "qalbaki pul",
+        "uz-Cyrl": "қалбаки пул",
+        "ru": "фальшивые деньги"
+      },
+      "pron": {
+        "uz": "vi-joʻ-ji-pe",
+        "uz-Cyrl": "ви-жў-жи-пе",
+        "ru": "ви-джо-джи-пэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-falschgeld.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-das-stimmt-nicht",
+      "slug": "das-stimmt-nicht",
+      "term": "그건 틀려요.",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "Bu toʻgʻri emas.",
+        "uz-Cyrl": "Бу тўғри эмас.",
+        "ru": "Это неверно."
+      },
+      "pron": {
+        "uz": "geu-gon teul-lyo-yoʻ.",
+        "uz-Cyrl": "гэу-гон тэул-лё-йў.",
+        "ru": "гы-гон тыл-лё-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-tolov-haben-sie-es-passend",
+      "slug": "haben-sie-es-passend",
+      "term": "잔돈 딱 맞게 있으세요?",
+      "icon": "receipt",
+      "tr": {
+        "uz": "Aniq pulingiz bormi (qaytimsiz)?",
+        "uz-Cyrl": "Аниқ пулингиз борми (қайтимсиз)?",
+        "ru": "У вас без сдачи?"
+      },
+      "pron": {
+        "uz": "jan-doʻn ttak mat-kke i-sseu-se-yoʻ?",
+        "uz-Cyrl": "жан-дўн ттак мат-кке и-ссэу-се-йў?",
+        "ru": "джан-дон ттак мат-ккэ и-ссы-сэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-tolov-das-macht-zwoelf-euro",
+      "slug": "das-macht-zwoelf-euro",
+      "term": "12,000원입니다.",
+      "icon": "receipt",
+      "tr": {
+        "uz": "Hammasi oʻn ikki yevro.",
+        "uz-Cyrl": "Ҳаммаси ўн икки евро.",
+        "ru": "С вас двенадцать евро."
+      },
+      "pron": {
+        "uz": "12,000-vo-nim-ni-da.",
+        "uz-Cyrl": "12,000-во-ним-ни-да.",
+        "ru": "12,000-во-ним-ни-да."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-tolov-kassenschublade",
+      "slug": "kassenschublade",
+      "term": "돈 서랍",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "kassa tortmasi",
+        "uz-Cyrl": "касса тортмаси",
+        "ru": "денежный ящик кассы"
+      },
+      "pron": {
+        "uz": "doʻn so-rap",
+        "uz-Cyrl": "дўн со-рап",
+        "ru": "дон со-рап"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-kassenschublade.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-diebstahl",
+      "slug": "diebstahl",
+      "term": "도난",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "oʻgʻirlik",
+        "uz-Cyrl": "ўғирлик",
+        "ru": "кража"
+      },
+      "pron": {
+        "uz": "doʻ-nan",
+        "uz-Cyrl": "дў-нан",
+        "ru": "до-нан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-diebstahl.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-ladendetektiv",
+      "slug": "ladendetektiv",
+      "term": "매장 보안 요원",
+      "icon": "eye",
+      "tr": {
+        "uz": "doʻkon detektivi",
+        "uz-Cyrl": "дўкон детективи",
+        "ru": "охранник-детектив магазина"
+      },
+      "pron": {
+        "uz": "me-jang boʻ-an yoʻ-von",
+        "uz-Cyrl": "ме-жанг бў-ан йў-вон",
+        "ru": "мэ-джанг бо-ан ё-вон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-ladendetektiv.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-kamera",
+      "slug": "kamera",
+      "term": "카메라",
+      "icon": "eye",
+      "tr": {
+        "uz": "kamera",
+        "uz-Cyrl": "камера",
+        "ru": "камера"
+      },
+      "pron": {
+        "uz": "ka-me-ra",
+        "uz-Cyrl": "ка-ме-ра",
+        "ru": "ка-мэ-ра"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-kamera.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-alarm",
+      "slug": "alarm",
+      "term": "경보",
+      "icon": "volume",
+      "tr": {
+        "uz": "signal (trevoga)",
+        "uz-Cyrl": "сигнал (тревога)",
+        "ru": "тревога, сигнализация"
+      },
+      "pron": {
+        "uz": "gyong-boʻ",
+        "uz-Cyrl": "гёнг-бў",
+        "ru": "гёнг-бо"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-alarm.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-beobachten",
+      "slug": "beobachten",
+      "term": "지켜보다",
+      "icon": "eye",
+      "tr": {
+        "uz": "kuzatmoq",
+        "uz-Cyrl": "кузатмоқ",
+        "ru": "наблюдать"
+      },
+      "pron": {
+        "uz": "ji-kyo-boʻ-da",
+        "uz-Cyrl": "жи-кё-бў-да",
+        "ru": "джи-кё-бо-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-xavfsizlik-verdaechtig",
+      "slug": "verdaechtig",
+      "term": "수상한",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "shubhali",
+        "uz-Cyrl": "шубҳали",
+        "ru": "подозрительный"
+      },
+      "pron": {
+        "uz": "su-sang-han",
+        "uz-Cyrl": "су-санг-ҳан",
+        "ru": "су-санг-хан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-xavfsizlik-tasche",
+      "slug": "tasche",
+      "term": "가방",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "sumka",
+        "uz-Cyrl": "сумка",
+        "ru": "сумка"
+      },
+      "pron": {
+        "uz": "ga-bang",
+        "uz-Cyrl": "га-банг",
+        "ru": "га-банг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-tasche.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-marktleiter",
+      "slug": "marktleiter",
+      "term": "점장",
+      "icon": "user",
+      "tr": {
+        "uz": "doʻkon rahbari",
+        "uz-Cyrl": "дўкон раҳбари",
+        "ru": "директор магазина"
+      },
+      "pron": {
+        "uz": "jom-jang",
+        "uz-Cyrl": "жом-жанг",
+        "ru": "джом-джанг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-marktleiter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-polizei",
+      "slug": "polizei",
+      "term": "경찰",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "politsiya",
+        "uz-Cyrl": "полиция",
+        "ru": "полиция"
+      },
+      "pron": {
+        "uz": "gyong-chal",
+        "uz-Cyrl": "гёнг-чал",
+        "ru": "гёнг-чал"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-polizei.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-bleiben-sie-ruhig",
+      "slug": "bleiben-sie-ruhig",
+      "term": "침착하세요.",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "Xotirjam boʻling.",
+        "uz-Cyrl": "Хотиржам бўлинг.",
+        "ru": "Сохраняйте спокойствие."
+      },
+      "pron": {
+        "uz": "chim-cha-ka-se-yoʻ.",
+        "uz-Cyrl": "чим-ча-ка-се-йў.",
+        "ru": "чим-ча-ка-сэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-xavfsizlik-ich-hole-den-marktleiter",
+      "slug": "ich-hole-den-marktleiter",
+      "term": "점장님을 불러올게요.",
+      "icon": "user",
+      "tr": {
+        "uz": "Doʻkon rahbarini chaqirib kelaman.",
+        "uz-Cyrl": "Дўкон раҳбарини чақириб келаман.",
+        "ru": "Я позову директора."
+      },
+      "pron": {
+        "uz": "jom-jang-ni-meul bul-lo-oʻl-ge-yoʻ.",
+        "uz-Cyrl": "жом-жанг-ни-мэул бул-ло-ўл-ге-йў.",
+        "ru": "джом-джанг-ни-мыл бул-ло-ол-гэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-xavfsizlik-ueberfall",
+      "slug": "ueberfall",
+      "term": "강도",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "bosqin (talonchilik)",
+        "uz-Cyrl": "босқин (талончилик)",
+        "ru": "нападение, ограбление"
+      },
+      "pron": {
+        "uz": "gang-doʻ",
+        "uz-Cyrl": "ганг-дў",
+        "ru": "ганг-до"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-ueberfall.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-scherbe",
+      "slug": "scherbe",
+      "term": "깨진 조각",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "siniq shisha",
+        "uz-Cyrl": "синиқ шиша",
+        "ru": "осколок"
+      },
+      "pron": {
+        "uz": "kke-jin joʻ-gak",
+        "uz-Cyrl": "кке-жин жў-гак",
+        "ru": "ккэ-джин джо-гак"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-scherbe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-erste-hilfe-kasten",
+      "slug": "erste-hilfe-kasten",
+      "term": "구급상자",
+      "icon": "first-aid-kit",
+      "tr": {
+        "uz": "birinchi yordam qutisi",
+        "uz-Cyrl": "биринчи ёрдам қутиси",
+        "ru": "аптечка"
+      },
+      "pron": {
+        "uz": "gu-geup-ssang-ja",
+        "uz-Cyrl": "гу-гэуп-ссанг-жа",
+        "ru": "гу-гып-ссанг-джа"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-erste-hilfe-kasten.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-notausgang",
+      "slug": "notausgang",
+      "term": "비상구",
+      "icon": "run",
+      "tr": {
+        "uz": "favqulodda chiqish",
+        "uz-Cyrl": "фавқулодда чиқиш",
+        "ru": "запасной выход"
+      },
+      "pron": {
+        "uz": "bi-sang-gu",
+        "uz-Cyrl": "би-санг-гу",
+        "ru": "би-санг-гу"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-notausgang.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-broetchen",
+      "slug": "broetchen",
+      "term": "작은 빵",
+      "icon": "cookie",
+      "tr": {
+        "uz": "bulochka (kichik non)",
+        "uz-Cyrl": "булочка (кичик нон)",
+        "ru": "булочка"
+      },
+      "pron": {
+        "uz": "ja-geun ppang",
+        "uz-Cyrl": "жа-гэун ппанг",
+        "ru": "джа-гын ппанг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-broetchen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-vollkornbrot",
+      "slug": "vollkornbrot",
+      "term": "통밀빵",
+      "icon": "cookie",
+      "tr": {
+        "uz": "toʻliq donli non",
+        "uz-Cyrl": "тўлиқ донли нон",
+        "ru": "цельнозерновой хлеб"
+      },
+      "pron": {
+        "uz": "toʻng-mil-ppang",
+        "uz-Cyrl": "тўнг-мил-ппанг",
+        "ru": "тонг-мил-ппанг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-vollkornbrot.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-brezel",
+      "slug": "brezel",
+      "term": "프레첼",
+      "icon": "cookie",
+      "tr": {
+        "uz": "brezel (tuzli pishiriq)",
+        "uz-Cyrl": "брецель (тузли пишириқ)",
+        "ru": "брецель"
+      },
+      "pron": {
+        "uz": "peu-re-chel",
+        "uz-Cyrl": "пэу-ре-чел",
+        "ru": "пы-рэ-чэл"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-brezel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-kuchen",
+      "slug": "kuchen",
+      "term": "케이크",
+      "icon": "cookie",
+      "tr": {
+        "uz": "pirog (shirin)",
+        "uz-Cyrl": "пирог (ширин)",
+        "ru": "пирог, торт"
+      },
+      "pron": {
+        "uz": "ke-i-keu",
+        "uz-Cyrl": "ке-и-кэу",
+        "ru": "кэ-и-кы"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-kuchen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-croissant",
+      "slug": "croissant",
+      "term": "크루아상",
+      "icon": "cookie",
+      "tr": {
+        "uz": "kruassan",
+        "uz-Cyrl": "круассан",
+        "ru": "круассан"
+      },
+      "pron": {
+        "uz": "keu-ru-a-sang",
+        "uz-Cyrl": "кэу-ру-а-санг",
+        "ru": "кы-ру-а-санг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-croissant.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-theke",
+      "slug": "theke",
+      "term": "카운터",
+      "icon": "square",
+      "tr": {
+        "uz": "peshtaxta",
+        "uz-Cyrl": "пештахта",
+        "ru": "прилавок"
+      },
+      "pron": {
+        "uz": "ka-un-to",
+        "uz-Cyrl": "ка-ун-то",
+        "ru": "ка-ун-то"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-theke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-zange",
+      "slug": "zange",
+      "term": "집게",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "qisqich (non olish uchun)",
+        "uz-Cyrl": "қисқич (нон олиш учун)",
+        "ru": "щипцы"
+      },
+      "pron": {
+        "uz": "jip-kke",
+        "uz-Cyrl": "жип-кке",
+        "ru": "джип-ккэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-zange.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-frisch",
+      "slug": "frisch",
+      "term": "신선한",
+      "icon": "leaf",
+      "tr": {
+        "uz": "yangi (yangi pishgan)",
+        "uz-Cyrl": "янги (янги пишган)",
+        "ru": "свежий"
+      },
+      "pron": {
+        "uz": "sin-son-han",
+        "uz-Cyrl": "син-сон-ҳан",
+        "ru": "син-сон-хан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-non-von-gestern",
+      "slug": "von-gestern",
+      "term": "어제 만든",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "kechagi",
+        "uz-Cyrl": "кечаги",
+        "ru": "вчерашний"
+      },
+      "pron": {
+        "uz": "o-je man-deun",
+        "uz-Cyrl": "о-же ман-дэун",
+        "ru": "о-джэ ман-дын"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-non-schneiden",
+      "slug": "schneiden",
+      "term": "썰다",
+      "icon": "tools-kitchen-2",
+      "tr": {
+        "uz": "kesmoq",
+        "uz-Cyrl": "кесмоқ",
+        "ru": "резать, нарезать"
+      },
+      "pron": {
+        "uz": "ssol-da",
+        "uz-Cyrl": "ссол-да",
+        "ru": "ссол-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-non-brotschneidemaschine",
+      "slug": "brotschneidemaschine",
+      "term": "빵 슬라이서",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "non kesish mashinasi",
+        "uz-Cyrl": "нон кесиш машинаси",
+        "ru": "хлеборезка"
+      },
+      "pron": {
+        "uz": "ppang seul-la-i-so",
+        "uz-Cyrl": "ппанг сэул-ла-и-со",
+        "ru": "ппанг сыл-ла-и-со"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-brotschneidemaschine.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-stueck",
+      "slug": "stueck",
+      "term": "개",
+      "icon": "number-1",
+      "tr": {
+        "uz": "dona; boʻlak",
+        "uz-Cyrl": "дона; бўлак",
+        "ru": "штука; кусок"
+      },
+      "pron": {
+        "uz": "ge",
+        "uz-Cyrl": "ге",
+        "ru": "гэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-stueck.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-noch-etwas",
+      "slug": "noch-etwas",
+      "term": "더 필요한 거 있으세요?",
+      "icon": "help",
+      "tr": {
+        "uz": "Yana biror narsa?",
+        "uz-Cyrl": "Яна бирор нарса?",
+        "ru": "Что-нибудь ещё?"
+      },
+      "pron": {
+        "uz": "do pi-ryoʻ-han go i-sseu-se-yoʻ?",
+        "uz-Cyrl": "до пи-рйў-ҳан го и-ссэу-се-йў?",
+        "ru": "до пи-рё-хан го и-ссы-сэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-non-zum-mitnehmen",
+      "slug": "zum-mitnehmen",
+      "term": "포장해 드릴까요?",
+      "icon": "backpack",
+      "tr": {
+        "uz": "Olib ketasizmi?",
+        "uz-Cyrl": "Олиб кетасизми?",
+        "ru": "С собой?"
+      },
+      "pron": {
+        "uz": "poʻ-jang-he deu-ril-kka-yoʻ?",
+        "uz-Cyrl": "пў-жанг-ҳе дэу-рил-кка-йў?",
+        "ru": "по-джанг-хэ ды-рил-кка-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-non-glutenfrei",
+      "slug": "glutenfrei",
+      "term": "글루텐 프리",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "glyutensiz",
+        "uz-Cyrl": "глютенсиз",
+        "ru": "без глютена"
+      },
+      "pron": {
+        "uz": "geul-lu-ten peu-ri",
+        "uz-Cyrl": "гэул-лу-тен пэу-ри",
+        "ru": "гыл-лу-тэн пы-ри"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-inventur",
+      "slug": "inventur",
+      "term": "재고 조사",
+      "icon": "file-text",
+      "tr": {
+        "uz": "inventarizatsiya",
+        "uz-Cyrl": "инвентаризация",
+        "ru": "инвентаризация"
+      },
+      "pron": {
+        "uz": "je-goʻ joʻ-sa",
+        "uz-Cyrl": "же-гў жў-са",
+        "ru": "джэ-го джо-са"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-inventur.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-zaehlen",
+      "slug": "zaehlen",
+      "term": "세다",
+      "icon": "number-1",
+      "tr": {
+        "uz": "sanamoq",
+        "uz-Cyrl": "санамоқ",
+        "ru": "считать"
+      },
+      "pron": {
+        "uz": "se-da",
+        "uz-Cyrl": "се-да",
+        "ru": "сэ-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-bestand",
+      "slug": "bestand",
+      "term": "재고",
+      "icon": "building",
+      "tr": {
+        "uz": "qoldiq (tovar zaxirasi)",
+        "uz-Cyrl": "қолдиқ (товар захираси)",
+        "ru": "остаток, запас"
+      },
+      "pron": {
+        "uz": "je-goʻ",
+        "uz-Cyrl": "же-гў",
+        "ru": "джэ-го"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-bestand.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-scanner",
+      "slug": "scanner",
+      "term": "스캐너",
+      "icon": "eye",
+      "tr": {
+        "uz": "skaner",
+        "uz-Cyrl": "сканер",
+        "ru": "сканер"
+      },
+      "pron": {
+        "uz": "seu-ke-no",
+        "uz-Cyrl": "сэу-ке-но",
+        "ru": "сы-кэ-но"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-scanner.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-zaehlliste",
+      "slug": "zaehlliste",
+      "term": "집계표",
+      "icon": "file-text",
+      "tr": {
+        "uz": "sanash roʻyxati",
+        "uz-Cyrl": "санаш рўйхати",
+        "ru": "счётный лист"
+      },
+      "pron": {
+        "uz": "jip-kke-pyoʻ",
+        "uz-Cyrl": "жип-кке-пйў",
+        "ru": "джип-ккэ-пё"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-zaehlliste.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-barcode",
+      "slug": "barcode",
+      "term": "바코드",
+      "icon": "receipt",
+      "tr": {
+        "uz": "shtrix-kod",
+        "uz-Cyrl": "штрих-код",
+        "ru": "штрихкод"
+      },
+      "pron": {
+        "uz": "ba-koʻ-deu",
+        "uz-Cyrl": "ба-кў-дэу",
+        "ru": "ба-ко-ды"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-barcode.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-artikelnummer",
+      "slug": "artikelnummer",
+      "term": "품번",
+      "icon": "receipt",
+      "tr": {
+        "uz": "artikul raqami",
+        "uz-Cyrl": "артикул рақами",
+        "ru": "номер артикула"
+      },
+      "pron": {
+        "uz": "pum-bon",
+        "uz-Cyrl": "пум-бон",
+        "ru": "пум-бон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-artikelnummer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-fehlen",
+      "slug": "fehlen",
+      "term": "부족하다",
+      "icon": "help",
+      "tr": {
+        "uz": "yetishmaslik, yoʻq boʻlmoq",
+        "uz-Cyrl": "етишмаслик, йўқ бўлмоқ",
+        "ru": "не хватать, отсутствовать"
+      },
+      "pron": {
+        "uz": "bu-joʻ-ka-da",
+        "uz-Cyrl": "бу-жў-ка-да",
+        "ru": "бу-джо-ка-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-differenz",
+      "slug": "differenz",
+      "term": "차이",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "farq (hisobdagi)",
+        "uz-Cyrl": "фарқ (ҳисобдаги)",
+        "ru": "расхождение, разница"
+      },
+      "pron": {
+        "uz": "cha-i",
+        "uz-Cyrl": "ча-и",
+        "ru": "ча-и"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-differenz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-eintragen",
+      "slug": "eintragen",
+      "term": "기입하다",
+      "icon": "file-text",
+      "tr": {
+        "uz": "yozib qoʻymoq (roʻyxatga)",
+        "uz-Cyrl": "ёзиб қўймоқ (рўйхатга)",
+        "ru": "вносить, записывать"
+      },
+      "pron": {
+        "uz": "gi-i-pa-da",
+        "uz-Cyrl": "ги-и-па-да",
+        "ru": "ги-и-па-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-schwund",
+      "slug": "schwund",
+      "term": "재고 손실",
+      "icon": "mood-sad",
+      "tr": {
+        "uz": "kamomad (yoʻqolgan tovar)",
+        "uz-Cyrl": "камомад (йўқолган товар)",
+        "ru": "убыль, недостача"
+      },
+      "pron": {
+        "uz": "je-goʻ soʻn-sil",
+        "uz-Cyrl": "же-гў сўн-сил",
+        "ru": "джэ-го сон-сил"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-schwund.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-nachbestellen",
+      "slug": "nachbestellen",
+      "term": "추가 주문하다",
+      "icon": "repeat",
+      "tr": {
+        "uz": "qayta buyurtma bermoq",
+        "uz-Cyrl": "қайта буюртма бермоқ",
+        "ru": "дозаказать"
+      },
+      "pron": {
+        "uz": "chu-ga ju-mun-ha-da",
+        "uz-Cyrl": "чу-га жу-мун-ҳа-да",
+        "ru": "чу-га джу-мун-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-trittleiter",
+      "slug": "trittleiter",
+      "term": "발판 사다리",
+      "icon": "ladder",
+      "tr": {
+        "uz": "kichik narvon (stremyanka)",
+        "uz-Cyrl": "кичик нарвон (стремянка)",
+        "ru": "стремянка"
+      },
+      "pron": {
+        "uz": "bal-pan sa-da-ri",
+        "uz-Cyrl": "бал-пан са-да-ри",
+        "ru": "бал-пан са-да-ри"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-trittleiter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-stueckzahl",
+      "slug": "stueckzahl",
+      "term": "개수",
+      "icon": "number-1",
+      "tr": {
+        "uz": "dona soni",
+        "uz-Cyrl": "дона сони",
+        "ru": "количество штук"
+      },
+      "pron": {
+        "uz": "ge-su",
+        "uz-Cyrl": "ге-су",
+        "ru": "гэ-су"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-stueckzahl.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-doppelt",
+      "slug": "doppelt",
+      "term": "두 번",
+      "icon": "repeat",
+      "tr": {
+        "uz": "ikki marta; ikki baravar",
+        "uz-Cyrl": "икки марта; икки баравар",
+        "ru": "дважды; двойной"
+      },
+      "pron": {
+        "uz": "du bon",
+        "uz-Cyrl": "ду бон",
+        "ru": "ду бон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-beschwerde",
+      "slug": "beschwerde",
+      "term": "불만",
+      "icon": "mood-sad",
+      "tr": {
+        "uz": "shikoyat",
+        "uz-Cyrl": "шикоят",
+        "ru": "жалоба"
+      },
+      "pron": {
+        "uz": "bul-man",
+        "uz-Cyrl": "бул-ман",
+        "ru": "бул-ман"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-beschwerde.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-garantie",
+      "slug": "garantie",
+      "term": "보증",
+      "icon": "check",
+      "tr": {
+        "uz": "kafolat",
+        "uz-Cyrl": "кафолат",
+        "ru": "гарантия"
+      },
+      "pron": {
+        "uz": "boʻ-jeung",
+        "uz-Cyrl": "бў-жэунг",
+        "ru": "бо-джынг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-garantie.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-defekt",
+      "slug": "defekt",
+      "term": "고장 난",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "nosoz",
+        "uz-Cyrl": "носоз",
+        "ru": "неисправный"
+      },
+      "pron": {
+        "uz": "goʻ-jang nan",
+        "uz-Cyrl": "гў-жанг нан",
+        "ru": "го-джанг нан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-kaufbeleg",
+      "slug": "kaufbeleg",
+      "term": "구매 영수증",
+      "icon": "receipt",
+      "tr": {
+        "uz": "xarid cheki",
+        "uz-Cyrl": "харид чеки",
+        "ru": "чек, документ о покупке"
+      },
+      "pron": {
+        "uz": "gu-me yong-su-jeung",
+        "uz-Cyrl": "гу-ме ёнг-су-жэунг",
+        "ru": "гу-мэ ёнг-су-джынг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-kaufbeleg.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-rueckgabe",
+      "slug": "rueckgabe",
+      "term": "반품",
+      "icon": "repeat",
+      "tr": {
+        "uz": "qaytarish (tovarni)",
+        "uz-Cyrl": "қайтариш (товарни)",
+        "ru": "возврат (товара)"
+      },
+      "pron": {
+        "uz": "ban-pum",
+        "uz-Cyrl": "бан-пум",
+        "ru": "бан-пум"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-rueckgabe.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-ich-moechte-mein-geld-zurueck",
+      "slug": "ich-moechte-mein-geld-zurueck",
+      "term": "환불받고 싶어요.",
+      "icon": "receipt",
+      "tr": {
+        "uz": "Pulimni qaytarib olmoqchiman.",
+        "uz-Cyrl": "Пулимни қайтариб олмоқчиман.",
+        "ru": "Я хочу вернуть свои деньги."
+      },
+      "pron": {
+        "uz": "hvan-bul-bat-kkoʻ si-po-yoʻ.",
+        "uz-Cyrl": "ҳван-бул-бат-ккў си-по-йў.",
+        "ru": "хван-бул-бат-кко си-по-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-originalverpackung",
+      "slug": "originalverpackung",
+      "term": "원래 포장",
+      "icon": "square",
+      "tr": {
+        "uz": "asl qadoq",
+        "uz-Cyrl": "асл қадоқ",
+        "ru": "оригинальная упаковка"
+      },
+      "pron": {
+        "uz": "vol-le poʻ-jang",
+        "uz-Cyrl": "вол-ле пў-жанг",
+        "ru": "вол-лэ по-джанг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-originalverpackung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-unbenutzt",
+      "slug": "unbenutzt",
+      "term": "사용하지 않은",
+      "icon": "check",
+      "tr": {
+        "uz": "ishlatilmagan",
+        "uz-Cyrl": "ишлатилмаган",
+        "ru": "неиспользованный"
+      },
+      "pron": {
+        "uz": "sa-yoʻng-ha-ji a-neun",
+        "uz-Cyrl": "са-йўнг-ҳа-жи а-нэун",
+        "ru": "са-ёнг-ха-джи а-нын"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-frist",
+      "slug": "frist",
+      "term": "기한",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "muddat",
+        "uz-Cyrl": "муддат",
+        "ru": "срок"
+      },
+      "pron": {
+        "uz": "gi-han",
+        "uz-Cyrl": "ги-ҳан",
+        "ru": "ги-хан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-frist.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-ersetzen",
+      "slug": "ersetzen",
+      "term": "교체하다",
+      "icon": "repeat",
+      "tr": {
+        "uz": "almashtirib bermoq",
+        "uz-Cyrl": "алмаштириб бермоқ",
+        "ru": "заменить"
+      },
+      "pron": {
+        "uz": "gyoʻ-che-ha-da",
+        "uz-Cyrl": "гйў-че-ҳа-да",
+        "ru": "гё-чэ-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-gutschrift",
+      "slug": "gutschrift",
+      "term": "적립 환불",
+      "icon": "receipt",
+      "tr": {
+        "uz": "qaytarilgan summa (hisobga)",
+        "uz-Cyrl": "қайтарилган сумма (ҳисобга)",
+        "ru": "возврат на счёт, кредит-нота"
+      },
+      "pron": {
+        "uz": "jong-nip hvan-bul",
+        "uz-Cyrl": "жонг-нип ҳван-бул",
+        "ru": "джонг-нип хван-бул"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-gutschrift.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-unfreundlich",
+      "slug": "unfreundlich",
+      "term": "불친절한",
+      "icon": "mood-sad",
+      "tr": {
+        "uz": "qoʻpol, xushmuomala emas",
+        "uz-Cyrl": "қўпол, хушмуомала эмас",
+        "ru": "невежливый"
+      },
+      "pron": {
+        "uz": "bul-chin-jol-han",
+        "uz-Cyrl": "бул-чин-жол-ҳан",
+        "ru": "бул-чин-джол-хан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-sich-entschuldigen",
+      "slug": "sich-entschuldigen",
+      "term": "사과하다",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "uzr soʻramoq",
+        "uz-Cyrl": "узр сўрамоқ",
+        "ru": "извиняться"
+      },
+      "pron": {
+        "uz": "sa-gva-ha-da",
+        "uz-Cyrl": "са-гва-ҳа-да",
+        "ru": "са-гва-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-einen-moment-ich-frage-nach",
+      "slug": "einen-moment-ich-frage-nach",
+      "term": "잠시만요, 확인해 볼게요.",
+      "icon": "help",
+      "tr": {
+        "uz": "Bir daqiqa, soʻrab bilaman.",
+        "uz-Cyrl": "Бир дақиқа, сўраб биламан.",
+        "ru": "Минуточку, я уточню."
+      },
+      "pron": {
+        "uz": "jam-si-ma-nyoʻ, hva-gin-he boʻl-ge-yoʻ.",
+        "uz-Cyrl": "жам-си-ма-нйў, ҳва-гин-ҳе бўл-ге-йў.",
+        "ru": "джам-си-ма-нё, хва-гин-хэ бол-гэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-kundenservice",
+      "slug": "kundenservice",
+      "term": "고객 서비스",
+      "icon": "messages",
+      "tr": {
+        "uz": "mijozlarga xizmat boʻlimi",
+        "uz-Cyrl": "мижозларга хизмат бўлими",
+        "ru": "служба поддержки клиентов"
+      },
+      "pron": {
+        "uz": "goʻ-gek so-bi-seu",
+        "uz-Cyrl": "гў-гек со-би-сэу",
+        "ru": "го-гэк со-би-сы"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-kundenservice.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-oeffnungszeit",
+      "slug": "oeffnungszeit",
+      "term": "영업 시간",
+      "icon": "clock",
+      "tr": {
+        "uz": "ish vaqti (doʻkonning)",
+        "uz-Cyrl": "иш вақти (дўконнинг)",
+        "ru": "часы работы"
+      },
+      "pron": {
+        "uz": "yong-op si-gan",
+        "uz-Cyrl": "ёнг-оп си-ган",
+        "ru": "ёнг-оп си-ган"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-oeffnungszeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-aufschliessen",
+      "slug": "aufschliessen",
+      "term": "문을 열다",
+      "icon": "key",
+      "tr": {
+        "uz": "qulfni ochmoq",
+        "uz-Cyrl": "қулфни очмоқ",
+        "ru": "отпирать"
+      },
+      "pron": {
+        "uz": "mu-neul yol-da",
+        "uz-Cyrl": "му-нэул ёл-да",
+        "ru": "му-ныл ёл-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-ochish-yopish-abschliessen",
+      "slug": "abschliessen",
+      "term": "문을 잠그다",
+      "icon": "key",
+      "tr": {
+        "uz": "qulflamoq",
+        "uz-Cyrl": "қулфламоқ",
+        "ru": "запирать"
+      },
+      "pron": {
+        "uz": "mu-neul jam-geu-da",
+        "uz-Cyrl": "му-нэул жам-гэу-да",
+        "ru": "му-ныл джам-гы-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-ochish-yopish-schluessel",
+      "slug": "schluessel",
+      "term": "열쇠",
+      "icon": "key",
+      "tr": {
+        "uz": "kalit",
+        "uz-Cyrl": "калит",
+        "ru": "ключ"
+      },
+      "pron": {
+        "uz": "yol-sve",
+        "uz-Cyrl": "ёл-све",
+        "ru": "ёл-свэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-schluessel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-alarmanlage",
+      "slug": "alarmanlage",
+      "term": "경보 장치",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "signalizatsiya",
+        "uz-Cyrl": "сигнализация",
+        "ru": "сигнализация"
+      },
+      "pron": {
+        "uz": "gyong-boʻ jang-chi",
+        "uz-Cyrl": "гёнг-бў жанг-чи",
+        "ru": "гёнг-бо джанг-чи"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-alarmanlage.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-licht",
+      "slug": "licht",
+      "term": "조명",
+      "icon": "bulb",
+      "tr": {
+        "uz": "chiroq, yorugʻlik",
+        "uz-Cyrl": "чироқ, ёруғлик",
+        "ru": "свет"
+      },
+      "pron": {
+        "uz": "joʻ-myong",
+        "uz-Cyrl": "жў-мёнг",
+        "ru": "джо-мёнг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-licht.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-einschalten",
+      "slug": "einschalten",
+      "term": "켜다",
+      "icon": "power",
+      "tr": {
+        "uz": "yoqmoq",
+        "uz-Cyrl": "ёқмоқ",
+        "ru": "включать"
+      },
+      "pron": {
+        "uz": "kyo-da",
+        "uz-Cyrl": "кё-да",
+        "ru": "кё-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-ochish-yopish-ausschalten",
+      "slug": "ausschalten",
+      "term": "끄다",
+      "icon": "power",
+      "tr": {
+        "uz": "oʻchirmoq",
+        "uz-Cyrl": "ўчирмоқ",
+        "ru": "выключать"
+      },
+      "pron": {
+        "uz": "kkeu-da",
+        "uz-Cyrl": "ккэу-да",
+        "ru": "ккы-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-ochish-yopish-ladenschluss",
+      "slug": "ladenschluss",
+      "term": "폐점",
+      "icon": "clock",
+      "tr": {
+        "uz": "doʻkon yopilishi",
+        "uz-Cyrl": "дўкон ёпилиши",
+        "ru": "закрытие магазина"
+      },
+      "pron": {
+        "uz": "pe-jom",
+        "uz-Cyrl": "пе-жом",
+        "ru": "пэ-джом"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-ladenschluss.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-rundgang",
+      "slug": "rundgang",
+      "term": "순찰",
+      "icon": "run",
+      "tr": {
+        "uz": "aylanib tekshirish",
+        "uz-Cyrl": "айланиб текшириш",
+        "ru": "обход"
+      },
+      "pron": {
+        "uz": "sun-chal",
+        "uz-Cyrl": "сун-чал",
+        "ru": "сун-чал"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-rundgang.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-eingangstuer",
+      "slug": "eingangstuer",
+      "term": "출입문",
+      "icon": "door-enter",
+      "tr": {
+        "uz": "kirish eshigi",
+        "uz-Cyrl": "кириш эшиги",
+        "ru": "входная дверь"
+      },
+      "pron": {
+        "uz": "chu-rim-mun",
+        "uz-Cyrl": "чу-рим-мун",
+        "ru": "чу-рим-мун"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-eingangstuer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-tresor",
+      "slug": "tresor",
+      "term": "금고",
+      "icon": "key",
+      "tr": {
+        "uz": "seyf",
+        "uz-Cyrl": "сейф",
+        "ru": "сейф"
+      },
+      "pron": {
+        "uz": "geum-goʻ",
+        "uz-Cyrl": "гэум-гў",
+        "ru": "гым-го"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-tresor.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-wir-schliessen-in-zehn-minuten",
+      "slug": "wir-schliessen-in-zehn-minuten",
+      "term": "10분 후에 문 닫습니다.",
+      "icon": "clock",
+      "tr": {
+        "uz": "Oʻn daqiqadan keyin yopamiz.",
+        "uz-Cyrl": "Ўн дақиқадан кейин ёпамиз.",
+        "ru": "Мы закрываемся через десять минут."
+      },
+      "pron": {
+        "uz": "10-bun hu-e mun dat-sseum-ni-da.",
+        "uz-Cyrl": "10-бун ҳу-э мун дат-ссэум-ни-да.",
+        "ru": "10-бун ху-э мун дат-ссым-ни-да."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-ochish-yopish-fluchtweg",
+      "slug": "fluchtweg",
+      "term": "대피로",
+      "icon": "door-exit",
+      "tr": {
+        "uz": "evakuatsiya yoʻli",
+        "uz-Cyrl": "эвакуация йўли",
+        "ru": "путь эвакуации"
+      },
+      "pron": {
+        "uz": "de-pi-roʻ",
+        "uz-Cyrl": "де-пи-рў",
+        "ru": "дэ-пи-ро"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-fluchtweg.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-rollgitter",
+      "slug": "rollgitter",
+      "term": "셔터",
+      "icon": "building",
+      "tr": {
+        "uz": "temir jalyuzi (yigʻiladigan panjara)",
+        "uz-Cyrl": "темир жалюзи (йиғиладиган панжара)",
+        "ru": "рольставни, рольрешётка"
+      },
+      "pron": {
+        "uz": "syo-to",
+        "uz-Cyrl": "сё-то",
+        "ru": "сё-то"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-rollgitter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-kleingeld",
+      "slug": "kleingeld",
+      "term": "잔돈",
+      "icon": "receipt",
+      "tr": {
+        "uz": "mayda pul",
+        "uz-Cyrl": "майда пул",
+        "ru": "мелочь"
+      },
+      "pron": {
+        "uz": "jan-doʻn",
+        "uz-Cyrl": "жан-дўн",
+        "ru": "джан-дон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kleingeld.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-kassenband",
+      "slug": "kassenband",
+      "term": "계산대 벨트",
+      "icon": "repeat",
+      "tr": {
+        "uz": "kassa lentasi",
+        "uz-Cyrl": "касса лентаси",
+        "ru": "лента на кассе"
+      },
+      "pron": {
+        "uz": "ge-san-de bel-teu",
+        "uz-Cyrl": "ге-сан-де бел-тэу",
+        "ru": "гэ-сан-дэ бэл-ты"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-kassenband.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-warentrenner",
+      "slug": "warentrenner",
+      "term": "계산대 칸막이",
+      "icon": "ruler",
+      "tr": {
+        "uz": "xaridlarni ajratgich (kassa lentasida)",
+        "uz-Cyrl": "харидларни ажратгич (касса лентасида)",
+        "ru": "разделитель товаров (на ленте)"
+      },
+      "pron": {
+        "uz": "ge-san-de kan-ma-gi",
+        "uz-Cyrl": "ге-сан-де кан-ма-ги",
+        "ru": "гэ-сан-дэ кан-ма-ги"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-warentrenner.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kassa-sammeln-sie-punkte",
+      "slug": "sammeln-sie-punkte",
+      "term": "포인트 적립하세요?",
+      "icon": "help",
+      "tr": {
+        "uz": "Ball yigʻasizmi? (bonus karta)",
+        "uz-Cyrl": "Балл йиғасизми? (бонус карта)",
+        "ru": "Вы собираете баллы? (бонусная карта)"
+      },
+      "pron": {
+        "uz": "poʻ-in-teu jong-ni-pa-se-yoʻ?",
+        "uz-Cyrl": "пў-ин-тэу жонг-ни-па-се-йў?",
+        "ru": "по-ин-ты джонг-ни-па-сэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kassa-wiegen",
+      "slug": "wiegen",
+      "term": "무게를 달다",
+      "icon": "ruler",
+      "tr": {
+        "uz": "tortmoq (tarozida)",
+        "uz-Cyrl": "тортмоқ (тарозида)",
+        "ru": "взвешивать"
+      },
+      "pron": {
+        "uz": "mu-ge-reul dal-da",
+        "uz-Cyrl": "му-ге-рэул дал-да",
+        "ru": "му-гэ-рыл дал-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "kassa",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-javon-vorne",
+      "slug": "vorne",
+      "term": "앞쪽에",
+      "icon": "map-pin",
+      "tr": {
+        "uz": "oldinda, oldinga",
+        "uz-Cyrl": "олдинда, олдинга",
+        "ru": "впереди, вперёд"
+      },
+      "pron": {
+        "uz": "ap-jjoʻ-ge",
+        "uz-Cyrl": "ап-жжў-ге",
+        "ru": "ап-ччо-гэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-javon-einraeumen",
+      "slug": "einraeumen",
+      "term": "진열하다",
+      "icon": "square",
+      "tr": {
+        "uz": "javonga terib qoʻymoq",
+        "uz-Cyrl": "жавонга териб қўймоқ",
+        "ru": "раскладывать (по полкам)"
+      },
+      "pron": {
+        "uz": "ji-nyol-ha-da",
+        "uz-Cyrl": "жи-нёл-ҳа-да",
+        "ru": "джи-нёл-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-javon-flasche",
+      "slug": "flasche",
+      "term": "병",
+      "icon": "glass",
+      "tr": {
+        "uz": "shisha (butilka)",
+        "uz-Cyrl": "шиша (бутилка)",
+        "ru": "бутылка"
+      },
+      "pron": {
+        "uz": "byong",
+        "uz-Cyrl": "бёнг",
+        "ru": "бёнг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-flasche.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-javon-oben",
+      "slug": "oben",
+      "term": "위쪽에",
+      "icon": "ladder",
+      "tr": {
+        "uz": "yuqorida",
+        "uz-Cyrl": "юқорида",
+        "ru": "наверху"
+      },
+      "pron": {
+        "uz": "vi-jjoʻ-ge",
+        "uz-Cyrl": "ви-жжў-ге",
+        "ru": "ви-ччо-гэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-javon-leer",
+      "slug": "leer",
+      "term": "빈",
+      "icon": "square",
+      "tr": {
+        "uz": "boʻsh",
+        "uz-Cyrl": "бўш",
+        "ru": "пустой"
+      },
+      "pron": {
+        "uz": "bin",
+        "uz-Cyrl": "бин",
+        "ru": "бин"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "javon",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-kann-ich-ihnen-helfen",
+      "slug": "kann-ich-ihnen-helfen",
+      "term": "도와드릴까요?",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "Sizga yordam bera olamanmi?",
+        "uz-Cyrl": "Сизга ёрдам бера оламанми?",
+        "ru": "Могу я вам помочь?"
+      },
+      "pron": {
+        "uz": "doʻ-va-deu-ril-kka-yoʻ?",
+        "uz-Cyrl": "дў-ва-дэу-рил-кка-йў?",
+        "ru": "до-ва-ды-рил-кка-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-kommen-sie-bitte-mit",
+      "slug": "kommen-sie-bitte-mit",
+      "term": "저를 따라오세요.",
+      "icon": "users",
+      "tr": {
+        "uz": "Iltimos, men bilan yuring.",
+        "uz-Cyrl": "Илтимос, мен билан юринг.",
+        "ru": "Пройдёмте, пожалуйста, со мной."
+      },
+      "pron": {
+        "uz": "jo-reul tta-ra-oʻ-se-yoʻ.",
+        "uz-Cyrl": "жо-рэул тта-ра-ў-се-йў.",
+        "ru": "джо-рыл тта-ра-о-сэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-ich-frage-eine-kollegin",
+      "slug": "ich-frage-eine-kollegin",
+      "term": "동료에게 물어볼게요.",
+      "icon": "users",
+      "tr": {
+        "uz": "Hamkasbimdan soʻrayman.",
+        "uz-Cyrl": "Ҳамкасбимдан сўрайман.",
+        "ru": "Я спрошу коллегу."
+      },
+      "pron": {
+        "uz": "doʻng-nyoʻ-e-ge mu-ro-boʻl-ge-yoʻ.",
+        "uz-Cyrl": "дўнг-нйў-э-ге му-ро-бўл-ге-йў.",
+        "ru": "донг-нё-э-гэ му-ро-бол-гэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-empfehlung",
+      "slug": "empfehlung",
+      "term": "추천",
+      "icon": "mood-smile",
+      "tr": {
+        "uz": "tavsiya",
+        "uz-Cyrl": "тавсия",
+        "ru": "рекомендация, совет"
+      },
+      "pron": {
+        "uz": "chu-chon",
+        "uz-Cyrl": "чу-чон",
+        "ru": "чу-чон"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-empfehlung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-kunde",
+      "slug": "kunde",
+      "term": "손님",
+      "icon": "user",
+      "tr": {
+        "uz": "mijoz, xaridor (erkak)",
+        "uz-Cyrl": "мижоз, харидор (эркак)",
+        "ru": "клиент, покупатель"
+      },
+      "pron": {
+        "uz": "soʻn-nim",
+        "uz-Cyrl": "сўн-ним",
+        "ru": "сон-ним"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "mijoz",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-kunde.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-lieferschein",
+      "slug": "lieferschein",
+      "term": "납품서",
+      "icon": "file-text",
+      "tr": {
+        "uz": "yuk xati (nakladnoy)",
+        "uz-Cyrl": "юк хати (накладной)",
+        "ru": "накладная"
+      },
+      "pron": {
+        "uz": "nap-pum-so",
+        "uz-Cyrl": "нап-пум-со",
+        "ru": "нап-пум-со"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-lieferschein.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-palette",
+      "slug": "palette",
+      "term": "팔레트",
+      "icon": "square",
+      "tr": {
+        "uz": "poddon",
+        "uz-Cyrl": "поддон",
+        "ru": "поддон, паллета"
+      },
+      "pron": {
+        "uz": "pal-le-teu",
+        "uz-Cyrl": "пал-ле-тэу",
+        "ru": "пал-лэ-ты"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-palette.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-hubwagen",
+      "slug": "hubwagen",
+      "term": "핸드 팔레트 트럭",
+      "icon": "truck",
+      "tr": {
+        "uz": "qoʻl aravasi (poddon uchun)",
+        "uz-Cyrl": "қўл араваси (поддон учун)",
+        "ru": "гидравлическая тележка, рохля"
+      },
+      "pron": {
+        "uz": "hen-deu pal-le-teu teu-rok",
+        "uz-Cyrl": "ҳен-дэу пал-ле-тэу тэу-рок",
+        "ru": "хэн-ды пал-лэ-ты ты-рок"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-hubwagen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-qabul-auspacken",
+      "slug": "auspacken",
+      "term": "포장을 풀다",
+      "icon": "backpack",
+      "tr": {
+        "uz": "qutidan chiqarmoq",
+        "uz-Cyrl": "қутидан чиқармоқ",
+        "ru": "распаковывать"
+      },
+      "pron": {
+        "uz": "poʻ-jang-eul pul-da",
+        "uz-Cyrl": "пў-жанг-эул пул-да",
+        "ru": "по-джанг-ыл пул-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-qabul-kuehlraum",
+      "slug": "kuehlraum",
+      "term": "냉장실",
+      "icon": "thermometer",
+      "tr": {
+        "uz": "sovutish xonasi",
+        "uz-Cyrl": "совутиш хонаси",
+        "ru": "холодильная камера"
+      },
+      "pron": {
+        "uz": "neng-jang-sil",
+        "uz-Cyrl": "ненг-жанг-сил",
+        "ru": "нэнг-джанг-сил"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "qabul",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-kuehlraum.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-jacke",
+      "slug": "jacke",
+      "term": "재킷",
+      "icon": "shirt",
+      "tr": {
+        "uz": "kurtka",
+        "uz-Cyrl": "куртка",
+        "ru": "куртка"
+      },
+      "pron": {
+        "uz": "je-kit",
+        "uz-Cyrl": "же-кит",
+        "ru": "джэ-кит"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-jacke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-pullover",
+      "slug": "pullover",
+      "term": "스웨터",
+      "icon": "shirt",
+      "tr": {
+        "uz": "sviter",
+        "uz-Cyrl": "свитер",
+        "ru": "свитер"
+      },
+      "pron": {
+        "uz": "seu-ve-to",
+        "uz-Cyrl": "сэу-ве-то",
+        "ru": "сы-вэ-то"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-pullover.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-eng",
+      "slug": "eng",
+      "term": "꽉 끼는",
+      "icon": "ruler",
+      "tr": {
+        "uz": "tor (siqib turadi)",
+        "uz-Cyrl": "тор (сиқиб туради)",
+        "ru": "тесный, узкий"
+      },
+      "pron": {
+        "uz": "kkvak kki-neun",
+        "uz-Cyrl": "кквак кки-нэун",
+        "ru": "кквак кки-нын"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-kiyim-socke",
+      "slug": "socke",
+      "term": "양말",
+      "icon": "shoe",
+      "tr": {
+        "uz": "paypoq",
+        "uz-Cyrl": "пайпоқ",
+        "ru": "носок"
+      },
+      "pron": {
+        "uz": "yang-mal",
+        "uz-Cyrl": "янг-мал",
+        "ru": "янг-мал"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-socke.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-kiyim-passen",
+      "slug": "passen",
+      "term": "맞다",
+      "icon": "check",
+      "tr": {
+        "uz": "toʻgʻri kelmoq (oʻlchamga)",
+        "uz-Cyrl": "тўғри келмоқ (ўлчамга)",
+        "ru": "подходить (по размеру)"
+      },
+      "pron": {
+        "uz": "mat-tta",
+        "uz-Cyrl": "мат-тта",
+        "ru": "мат-тта"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "kiyim",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-bolimlar-ei",
+      "slug": "ei",
+      "term": "달걀",
+      "icon": "egg",
+      "tr": {
+        "uz": "tuxum",
+        "uz-Cyrl": "тухум",
+        "ru": "яйцо"
+      },
+      "pron": {
+        "uz": "dal-gyal",
+        "uz-Cyrl": "дал-гял",
+        "ru": "дал-гял"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-ei.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-wurst",
+      "slug": "wurst",
+      "term": "소시지",
+      "icon": "meat",
+      "tr": {
+        "uz": "kolbasa",
+        "uz-Cyrl": "колбаса",
+        "ru": "колбаса"
+      },
+      "pron": {
+        "uz": "soʻ-si-ji",
+        "uz-Cyrl": "сў-си-жи",
+        "ru": "со-си-джи"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-wurst.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-tiernahrung",
+      "slug": "tiernahrung",
+      "term": "반려동물 사료",
+      "icon": "paw",
+      "tr": {
+        "uz": "hayvonlar uchun ozuqa",
+        "uz-Cyrl": "ҳайвонлар учун озуқа",
+        "ru": "корм для животных"
+      },
+      "pron": {
+        "uz": "bal-lyo-doʻng-mul sa-ryoʻ",
+        "uz-Cyrl": "бал-лё-дўнг-мул са-рйў",
+        "ru": "бал-лё-донг-мул са-рё"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-tiernahrung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-gang",
+      "slug": "gang",
+      "term": "통로",
+      "icon": "map-pin",
+      "tr": {
+        "uz": "qator, yoʻlak (doʻkonda)",
+        "uz-Cyrl": "қатор, йўлак (дўконда)",
+        "ru": "проход, ряд (в магазине)"
+      },
+      "pron": {
+        "uz": "toʻng-noʻ",
+        "uz-Cyrl": "тўнг-нў",
+        "ru": "тонг-но"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-gang.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-bolimlar-gewuerz",
+      "slug": "gewuerz",
+      "term": "향신료",
+      "icon": "leaf",
+      "tr": {
+        "uz": "ziravor",
+        "uz-Cyrl": "зиравор",
+        "ru": "специя, приправа"
+      },
+      "pron": {
+        "uz": "hyang-sil-lyoʻ",
+        "uz-Cyrl": "ҳянг-сил-лйў",
+        "ru": "хянг-сил-лё"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "bolimlar",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-gewuerz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-ec-karte",
+      "slug": "ec-karte",
+      "term": "체크카드",
+      "icon": "id",
+      "tr": {
+        "uz": "bank kartasi (EC)",
+        "uz-Cyrl": "банк картаси (ЕС)",
+        "ru": "банковская карта (EC)"
+      },
+      "pron": {
+        "uz": "che-keu-ka-deu",
+        "uz-Cyrl": "че-кэу-ка-дэу",
+        "ru": "чэ-кы-ка-ды"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-ec-karte.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-rechnung",
+      "slug": "rechnung",
+      "term": "계산서",
+      "icon": "receipt",
+      "tr": {
+        "uz": "hisob-faktura (schyot)",
+        "uz-Cyrl": "ҳисоб-фактура (счёт)",
+        "ru": "счёт"
+      },
+      "pron": {
+        "uz": "ge-san-so",
+        "uz-Cyrl": "ге-сан-со",
+        "ru": "гэ-сан-со"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-rechnung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-betrag",
+      "slug": "betrag",
+      "term": "금액",
+      "icon": "receipt",
+      "tr": {
+        "uz": "toʻlov miqdori",
+        "uz-Cyrl": "тўлов миқдори",
+        "ru": "сумма (к оплате)"
+      },
+      "pron": {
+        "uz": "geu-mek",
+        "uz-Cyrl": "гэу-мек",
+        "ru": "гы-мэк"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-betrag.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-tolov-die-zahlung-hat-nicht-funktioniert",
+      "slug": "die-zahlung-hat-nicht-funktioniert",
+      "term": "결제가 안 됐어요.",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "Toʻlov oʻtmadi.",
+        "uz-Cyrl": "Тўлов ўтмади.",
+        "ru": "Оплата не прошла."
+      },
+      "pron": {
+        "uz": "gyol-je-ga an dve-sso-yoʻ.",
+        "uz-Cyrl": "гёл-же-га ан две-ссо-йў.",
+        "ru": "гёл-джэ-га ан двэ-ссо-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-tolov-kreditkarte",
+      "slug": "kreditkarte",
+      "term": "신용 카드",
+      "icon": "id",
+      "tr": {
+        "uz": "kredit karta",
+        "uz-Cyrl": "кредит карта",
+        "ru": "кредитная карта"
+      },
+      "pron": {
+        "uz": "si-nyoʻng ka-deu",
+        "uz-Cyrl": "си-нйўнг ка-дэу",
+        "ru": "си-нёнг ка-ды"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "tolov",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-kreditkarte.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-ladendieb",
+      "slug": "ladendieb",
+      "term": "좀도둑",
+      "icon": "eye",
+      "tr": {
+        "uz": "doʻkon oʻgʻrisi",
+        "uz-Cyrl": "дўкон ўғриси",
+        "ru": "магазинный вор"
+      },
+      "pron": {
+        "uz": "joʻm-doʻ-duk",
+        "uz-Cyrl": "жўм-дў-дук",
+        "ru": "джом-до-дук"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-ladendieb.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-fassen-sie-das-nicht-an",
+      "slug": "fassen-sie-das-nicht-an",
+      "term": "만지지 마세요!",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "Bunga tegmang!",
+        "uz-Cyrl": "Бунга тегманг!",
+        "ru": "Не трогайте это!"
+      },
+      "pron": {
+        "uz": "man-ji-ji ma-se-yoʻ!",
+        "uz-Cyrl": "ман-жи-жи ма-се-йў!",
+        "ru": "ман-джи-джи ма-сэ-ё!"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-xavfsizlik-sicherheitsdienst",
+      "slug": "sicherheitsdienst",
+      "term": "경비 업체",
+      "icon": "eye",
+      "tr": {
+        "uz": "qoʻriqlash xizmati",
+        "uz-Cyrl": "қўриқлаш хизмати",
+        "ru": "служба охраны"
+      },
+      "pron": {
+        "uz": "gyong-bi op-che",
+        "uz-Cyrl": "гёнг-би оп-че",
+        "ru": "гёнг-би оп-чэ"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-sicherheitsdienst.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-xavfsizlik-bringen-sie-sich-nicht-in-gefahr",
+      "slug": "bringen-sie-sich-nicht-in-gefahr",
+      "term": "위험한 행동은 하지 마세요.",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "Oʻzingizni xavf ostiga qoʻymang.",
+        "uz-Cyrl": "Ўзингизни хавф остига қўйманг.",
+        "ru": "Не подвергайте себя опасности."
+      },
+      "pron": {
+        "uz": "vi-hom-han heng-doʻng-eun ha-ji ma-se-yoʻ.",
+        "uz-Cyrl": "ви-ҳом-ҳан ҳенг-дўнг-эун ҳа-жи ма-се-йў.",
+        "ru": "ви-хом-хан хэнг-донг-ын ха-джи ма-сэ-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-xavfsizlik-pfuetze",
+      "slug": "pfuetze",
+      "term": "물웅덩이",
+      "icon": "droplet",
+      "tr": {
+        "uz": "koʻlmak (polga toʻkilgan suyuqlik)",
+        "uz-Cyrl": "кўлмак (полга тўкилган суюқлик)",
+        "ru": "лужа (на полу)"
+      },
+      "pron": {
+        "uz": "mu-rung-dong-i",
+        "uz-Cyrl": "му-рунг-донг-и",
+        "ru": "му-рунг-донг-и"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "xavfsizlik",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-pfuetze.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-baguette",
+      "slug": "baguette",
+      "term": "바게트",
+      "icon": "cookie",
+      "tr": {
+        "uz": "baget",
+        "uz-Cyrl": "багет",
+        "ru": "багет"
+      },
+      "pron": {
+        "uz": "ba-ge-teu",
+        "uz-Cyrl": "ба-ге-тэу",
+        "ru": "ба-гэ-ты"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-baguette.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-warm",
+      "slug": "warm",
+      "term": "따뜻한",
+      "icon": "flame",
+      "tr": {
+        "uz": "iliq, issiq",
+        "uz-Cyrl": "илиқ, иссиқ",
+        "ru": "тёплый"
+      },
+      "pron": {
+        "uz": "tta-tteu-tan",
+        "uz-Cyrl": "тта-ттэу-тан",
+        "ru": "тта-тты-тан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-non-backofen",
+      "slug": "backofen",
+      "term": "오븐",
+      "icon": "flame",
+      "tr": {
+        "uz": "pech (duxovka)",
+        "uz-Cyrl": "печь (духовка)",
+        "ru": "печь, духовка"
+      },
+      "pron": {
+        "uz": "oʻ-beun",
+        "uz-Cyrl": "ў-бэун",
+        "ru": "о-бын"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-backofen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-koernerbroetchen",
+      "slug": "koernerbroetchen",
+      "term": "곡물 빵",
+      "icon": "cookie",
+      "tr": {
+        "uz": "donli bulochka",
+        "uz-Cyrl": "донли булочка",
+        "ru": "булочка с зёрнами"
+      },
+      "pron": {
+        "uz": "goʻng-mul ppang",
+        "uz-Cyrl": "гўнг-мул ппанг",
+        "ru": "гонг-мул ппанг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-koernerbroetchen.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-non-einpacken",
+      "slug": "einpacken",
+      "term": "포장하다",
+      "icon": "backpack",
+      "tr": {
+        "uz": "oʻrab bermoq, qadoqlamoq",
+        "uz-Cyrl": "ўраб бермоқ, қадоқламоқ",
+        "ru": "упаковывать, заворачивать"
+      },
+      "pron": {
+        "uz": "poʻ-jang-ha-da",
+        "uz-Cyrl": "пў-жанг-ҳа-да",
+        "ru": "по-джанг-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer"
+      ],
+      "situation": "non",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-abhaken",
+      "slug": "abhaken",
+      "term": "체크 표시하다",
+      "icon": "check",
+      "tr": {
+        "uz": "belgilab chiqmoq (✓ qoʻymoq)",
+        "uz-Cyrl": "белгилаб чиқмоқ (✓ қўймоқ)",
+        "ru": "отмечать галочкой"
+      },
+      "pron": {
+        "uz": "che-keu pyoʻ-si-ha-da",
+        "uz-Cyrl": "че-кэу пйў-си-ҳа-да",
+        "ru": "чэ-кы пё-си-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-mindestmenge",
+      "slug": "mindestmenge",
+      "term": "최소 수량",
+      "icon": "number-1",
+      "tr": {
+        "uz": "eng kam miqdor (zaxira)",
+        "uz-Cyrl": "энг кам миқдор (захира)",
+        "ru": "минимальный запас"
+      },
+      "pron": {
+        "uz": "chve-soʻ su-ryang",
+        "uz-Cyrl": "чве-сў су-рянг",
+        "ru": "чвэ-со су-рянг"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-mindestmenge.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-abgelaufen",
+      "slug": "abgelaufen",
+      "term": "기한이 지난",
+      "icon": "calendar-event",
+      "tr": {
+        "uz": "muddati oʻtgan",
+        "uz-Cyrl": "муддати ўтган",
+        "ru": "просроченный"
+      },
+      "pron": {
+        "uz": "gi-ha-ni ji-nan",
+        "uz-Cyrl": "ги-ҳа-ни жи-нан",
+        "ru": "ги-ха-ни джи-нан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-ergebnis",
+      "slug": "ergebnis",
+      "term": "결과",
+      "icon": "file-text",
+      "tr": {
+        "uz": "natija",
+        "uz-Cyrl": "натижа",
+        "ru": "результат"
+      },
+      "pron": {
+        "uz": "gyol-gva",
+        "uz-Cyrl": "гёл-гва",
+        "ru": "гёл-гва"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-ergebnis.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-inventarizatsiya-lagerfach",
+      "slug": "lagerfach",
+      "term": "보관 칸",
+      "icon": "square",
+      "tr": {
+        "uz": "ombor katagi (yacheyka)",
+        "uz-Cyrl": "омбор катаги (ячейка)",
+        "ru": "ячейка склада"
+      },
+      "pron": {
+        "uz": "boʻ-gvan kan",
+        "uz-Cyrl": "бў-гван кан",
+        "ru": "бо-гван кан"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "inventarizatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-lagerfach.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-mangel",
+      "slug": "mangel",
+      "term": "결함",
+      "icon": "alert-triangle",
+      "tr": {
+        "uz": "nuqson",
+        "uz-Cyrl": "нуқсон",
+        "ru": "дефект, недостаток"
+      },
+      "pron": {
+        "uz": "gyol-ham",
+        "uz-Cyrl": "гёл-ҳам",
+        "ru": "гёл-хам"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-mangel.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-haben-sie-den-kassenbon-dabei",
+      "slug": "haben-sie-den-kassenbon-dabei",
+      "term": "영수증 가지고 계세요?",
+      "icon": "receipt",
+      "tr": {
+        "uz": "Kassa chekingiz yoningizdami?",
+        "uz-Cyrl": "Касса чекингиз ёнингиздами?",
+        "ru": "У вас есть с собой чек?"
+      },
+      "pron": {
+        "uz": "yong-su-jeung ga-ji-goʻ ge-se-yoʻ?",
+        "uz-Cyrl": "ёнг-су-жэунг га-жи-гў ге-се-йў?",
+        "ru": "ёнг-су-джынг га-джи-го гэ-сэ-ё?"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-erstattung",
+      "slug": "erstattung",
+      "term": "환불",
+      "icon": "receipt",
+      "tr": {
+        "uz": "pulni qaytarish",
+        "uz-Cyrl": "пулни қайтариш",
+        "ru": "возврат денег"
+      },
+      "pron": {
+        "uz": "hvan-bul",
+        "uz-Cyrl": "ҳван-бул",
+        "ru": "хван-бул"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-erstattung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-reklamatsiya-ich-verstehe-ihren-aerger",
+      "slug": "ich-verstehe-ihren-aerger",
+      "term": "화나신 거 이해합니다.",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "Noroziligingizni tushunaman.",
+        "uz-Cyrl": "Норозилигингизни тушунаман.",
+        "ru": "Я понимаю ваше недовольство."
+      },
+      "pron": {
+        "uz": "hva-na-sin go i-he-ham-ni-da.",
+        "uz-Cyrl": "ҳва-на-син го и-ҳе-ҳам-ни-да.",
+        "ru": "хва-на-син го и-хэ-хам-ни-да."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-reklamatsiya-umtauschen",
+      "slug": "umtauschen",
+      "term": "교환하다",
+      "icon": "repeat",
+      "tr": {
+        "uz": "almashtirmoq (mahsulotni)",
+        "uz-Cyrl": "алмаштирмоқ (маҳсулотни)",
+        "ru": "обменивать (товар)"
+      },
+      "pron": {
+        "uz": "gyoʻ-hvan-ha-da",
+        "uz-Cyrl": "гйў-ҳван-ҳа-да",
+        "ru": "гё-хван-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "reklamatsiya",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-ochish-yopish-kontrollieren",
+      "slug": "kontrollieren",
+      "term": "점검하다",
+      "icon": "eye",
+      "tr": {
+        "uz": "tekshirmoq, nazorat qilmoq",
+        "uz-Cyrl": "текширмоқ, назорат қилмоқ",
+        "ru": "проверять, контролировать"
+      },
+      "pron": {
+        "uz": "jom-gom-ha-da",
+        "uz-Cyrl": "жом-гом-ҳа-да",
+        "ru": "джом-гом-ха-да"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-ochish-yopish-hintertuer",
+      "slug": "hintertuer",
+      "term": "뒷문",
+      "icon": "door",
+      "tr": {
+        "uz": "orqa eshik",
+        "uz-Cyrl": "орқа эшик",
+        "ru": "задняя дверь"
+      },
+      "pron": {
+        "uz": "dvin-mun",
+        "uz-Cyrl": "двин-мун",
+        "ru": "двин-мун"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-hintertuer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-code",
+      "slug": "code",
+      "term": "비밀번호",
+      "icon": "key",
+      "tr": {
+        "uz": "kod",
+        "uz-Cyrl": "код",
+        "ru": "код"
+      },
+      "pron": {
+        "uz": "bi-mil-bon-hoʻ",
+        "uz-Cyrl": "би-мил-бон-ҳў",
+        "ru": "би-мил-бон-хо"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-code.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-ochish-yopish-der-letzte-kunde-ist-gegangen",
+      "slug": "der-letzte-kunde-ist-gegangen",
+      "term": "마지막 손님이 나갔어요.",
+      "icon": "door-exit",
+      "tr": {
+        "uz": "Oxirgi mijoz chiqib ketdi.",
+        "uz-Cyrl": "Охирги мижоз чиқиб кетди.",
+        "ru": "Последний клиент ушёл."
+      },
+      "pron": {
+        "uz": "ma-ji-mak soʻn-ni-mi na-ga-sso-yoʻ.",
+        "uz-Cyrl": "ма-жи-мак сўн-ни-ми на-га-ссо-йў.",
+        "ru": "ма-джи-мак сон-ни-ми на-га-ссо-ё."
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-ochish-yopish-fenster",
+      "slug": "fenster",
+      "term": "창문",
+      "icon": "square",
+      "tr": {
+        "uz": "deraza",
+        "uz-Cyrl": "дераза",
+        "ru": "окно"
+      },
+      "pron": {
+        "uz": "chang-mun",
+        "uz-Cyrl": "чанг-мун",
+        "ru": "чанг-мун"
+      },
+      "level": "ko-T1",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "ochish-yopish",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-fenster.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-beratung",
+      "slug": "beratung",
+      "term": "상담",
+      "icon": "message-circle",
+      "tr": {
+        "uz": "maslahat (mijozga)",
+        "uz-Cyrl": "маслаҳат (мижозга)",
+        "ru": "консультация"
+      },
+      "pron": {
+        "uz": "sang-dam",
+        "uz-Cyrl": "санг-дам",
+        "ru": "санг-дам"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-beratung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-beratungsgespraech",
+      "slug": "beratungsgespraech",
+      "term": "상담 대화",
+      "icon": "messages",
+      "tr": {
+        "uz": "maslahat suhbati",
+        "uz-Cyrl": "маслаҳат суҳбати",
+        "ru": "консультационная беседа"
+      },
+      "pron": {
+        "uz": "sang-dam de-hva",
+        "uz-Cyrl": "санг-дам де-ҳва",
+        "ru": "санг-дам дэ-хва"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-beratungsgespraech.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-sortiment",
+      "slug": "sortiment",
+      "term": "상품 구성",
+      "icon": "package",
+      "tr": {
+        "uz": "assortiment (doʻkondagi tovarlar)",
+        "uz-Cyrl": "ассортимент (дўкондаги товарлар)",
+        "ru": "ассортимент"
+      },
+      "pron": {
+        "uz": "sang-pum gu-song",
+        "uz-Cyrl": "санг-пум гу-сонг",
+        "ru": "санг-пум гу-сонг"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-sortiment.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-alternative",
+      "slug": "alternative",
+      "term": "대안",
+      "icon": "repeat",
+      "tr": {
+        "uz": "muqobil variant",
+        "uz-Cyrl": "муқобил вариант",
+        "ru": "альтернатива"
+      },
+      "pron": {
+        "uz": "de-an",
+        "uz-Cyrl": "де-ан",
+        "ru": "дэ-ан"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-alternative.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-vergleichen",
+      "slug": "vergleichen",
+      "term": "비교하다",
+      "icon": "eye",
+      "tr": {
+        "uz": "taqqoslamoq",
+        "uz-Cyrl": "таққосламоқ",
+        "ru": "сравнивать"
+      },
+      "pron": {
+        "uz": "bi-gyoʻ-ha-da",
+        "uz-Cyrl": "би-гйў-ҳа-да",
+        "ru": "би-гё-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-qualitaet",
+      "slug": "qualitaet",
+      "term": "품질",
+      "icon": "check",
+      "tr": {
+        "uz": "sifat",
+        "uz-Cyrl": "сифат",
+        "ru": "качество"
+      },
+      "pron": {
+        "uz": "pum-jil",
+        "uz-Cyrl": "пум-жил",
+        "ru": "пум-джил"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-qualitaet.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-lieferzeit",
+      "slug": "lieferzeit",
+      "term": "배송 기간",
+      "icon": "truck",
+      "tr": {
+        "uz": "yetkazib berish muddati",
+        "uz-Cyrl": "етказиб бериш муддати",
+        "ru": "срок доставки"
+      },
+      "pron": {
+        "uz": "be-soʻng gi-gan",
+        "uz-Cyrl": "бе-сўнг ги-ган",
+        "ru": "бэ-сонг ги-ган"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-lieferzeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-vorraetig",
+      "slug": "vorraetig",
+      "term": "재고 있는",
+      "icon": "package",
+      "tr": {
+        "uz": "mavjud (doʻkonda yoki omborda bor)",
+        "uz-Cyrl": "мавжуд (дўконда ёки омборда бор)",
+        "ru": "в наличии"
+      },
+      "pron": {
+        "uz": "je-goʻ in-neun",
+        "uz-Cyrl": "же-гў ин-нэун",
+        "ru": "джэ-го ин-нын"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-bestellung",
+      "slug": "bestellung",
+      "term": "주문",
+      "icon": "file-text",
+      "tr": {
+        "uz": "buyurtma",
+        "uz-Cyrl": "буюртма",
+        "ru": "заказ"
+      },
+      "pron": {
+        "uz": "ju-mun",
+        "uz-Cyrl": "жу-мун",
+        "ru": "джу-мун"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-bestellung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-abholung",
+      "slug": "abholung",
+      "term": "매장 수령",
+      "icon": "map-pin",
+      "tr": {
+        "uz": "olib ketish (doʻkondan)",
+        "uz-Cyrl": "олиб кетиш (дўкондан)",
+        "ru": "получение в магазине (самовывоз)"
+      },
+      "pron": {
+        "uz": "me-jang su-ryong",
+        "uz-Cyrl": "ме-жанг су-рёнг",
+        "ru": "мэ-джанг су-рёнг"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-abholung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-kundenwunsch",
+      "slug": "kundenwunsch",
+      "term": "고객 요구",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "mijoz xohishi",
+        "uz-Cyrl": "мижоз хоҳиши",
+        "ru": "пожелание клиента"
+      },
+      "pron": {
+        "uz": "goʻ-gek yoʻ-gu",
+        "uz-Cyrl": "гў-гек йў-гу",
+        "ru": "го-гэк ё-гу"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-kundenwunsch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-filialleiter",
+      "slug": "filialleiter",
+      "term": "지점장",
+      "icon": "user",
+      "tr": {
+        "uz": "filial (doʻkon) rahbari",
+        "uz-Cyrl": "филиал (дўкон) раҳбари",
+        "ru": "директор филиала"
+      },
+      "pron": {
+        "uz": "ji-jom-jang",
+        "uz-Cyrl": "жи-жом-жанг",
+        "ru": "джи-джом-джанг"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-filialleiter.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-darf-ich-ihnen-etwas-zeigen",
+      "slug": "darf-ich-ihnen-etwas-zeigen",
+      "term": "뭐 좀 보여 드릴까요?",
+      "icon": "eye",
+      "tr": {
+        "uz": "Sizga biror narsani koʻrsatsam maylimi?",
+        "uz-Cyrl": "Сизга бирор нарсани кўрсатсам майлими?",
+        "ru": "Можно вам что-нибудь показать?"
+      },
+      "pron": {
+        "uz": "mvo joʻm boʻ-yo deu-ril-kka-yoʻ?",
+        "uz-Cyrl": "мво жўм бў-ё дэу-рил-кка-йў?",
+        "ru": "мво джом бо-ё ды-рил-кка-ё?"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-ich-frage-kurz-im-lager-nach",
+      "slug": "ich-frage-kurz-im-lager-nach",
+      "term": "창고에 잠깐 확인해 볼게요.",
+      "icon": "building",
+      "tr": {
+        "uz": "Hozir omborxonadan soʻrab kelaman.",
+        "uz-Cyrl": "Ҳозир омборхонадан сўраб келаман.",
+        "ru": "Сейчас уточню на складе."
+      },
+      "pron": {
+        "uz": "chang-goʻ-e jam-kkan hva-gin-he boʻl-ge-yoʻ.",
+        "uz-Cyrl": "чанг-гў-э жам-ккан ҳва-гин-ҳе бўл-ге-йў.",
+        "ru": "чанг-го-э джам-ккан хва-гин-хэ бол-гэ-ё."
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-das-kann-ich-ihnen-leider-nicht-versprechen",
+      "slug": "das-kann-ich-ihnen-leider-nicht-versprechen",
+      "term": "죄송하지만 그건 약속드릴 수 없어요.",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "Afsuski, buni sizga vaʼda qila olmayman.",
+        "uz-Cyrl": "Афсуски, буни сизга ваъда қила олмайман.",
+        "ru": "К сожалению, этого я вам обещать не могу."
+      },
+      "pron": {
+        "uz": "jve-soʻng-ha-ji-man geu-gon yak-ssoʻk-tteu-ril su op-so-yoʻ.",
+        "uz-Cyrl": "жве-сўнг-ҳа-жи-ман гэу-гон як-ссўк-ттэу-рил су оп-со-йў.",
+        "ru": "джвэ-сонг-ха-джи-ман гы-гон як-ссок-тты-рил су оп-со-ё."
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-gebrauchsanweisung",
+      "slug": "gebrauchsanweisung",
+      "term": "사용 설명서",
+      "icon": "book",
+      "tr": {
+        "uz": "foydalanish yoʻriqnomasi",
+        "uz-Cyrl": "фойдаланиш йўриқномаси",
+        "ru": "инструкция по применению"
+      },
+      "pron": {
+        "uz": "sa-yoʻng sol-myong-so",
+        "uz-Cyrl": "са-йўнг сол-мёнг-со",
+        "ru": "са-ёнг сол-мёнг-со"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-gebrauchsanweisung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-unterschied",
+      "slug": "unterschied",
+      "term": "차이",
+      "icon": "ruler",
+      "tr": {
+        "uz": "farq",
+        "uz-Cyrl": "фарқ",
+        "ru": "разница"
+      },
+      "pron": {
+        "uz": "cha-i",
+        "uz-Cyrl": "ча-и",
+        "ru": "ча-и"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-unterschied.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-preiswert",
+      "slug": "preiswert",
+      "term": "저렴한",
+      "icon": "receipt",
+      "tr": {
+        "uz": "hamyonbop (narxiga arziydi)",
+        "uz-Cyrl": "ҳамёнбоп (нархига арзийди)",
+        "ru": "недорогой, выгодный"
+      },
+      "pron": {
+        "uz": "jo-ryom-han",
+        "uz-Cyrl": "жо-рём-ҳан",
+        "ru": "джо-рём-хан"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-beraten",
+      "slug": "beraten",
+      "term": "상담하다",
+      "icon": "message-circle",
+      "tr": {
+        "uz": "maslahat bermoq",
+        "uz-Cyrl": "маслаҳат бермоқ",
+        "ru": "консультировать"
+      },
+      "pron": {
+        "uz": "sang-dam-ha-da",
+        "uz-Cyrl": "санг-дам-ҳа-да",
+        "ru": "санг-дам-ха-да"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-mijoz-maslahat-jugendschutz",
+      "slug": "jugendschutz",
+      "term": "청소년 보호",
+      "icon": "id",
+      "tr": {
+        "uz": "voyaga yetmaganlarni himoya qilish (alkogol va tamaki sotish qoidalari)",
+        "uz-Cyrl": "вояга етмаганларни ҳимоя қилиш (алкогол ва тамаки сотиш қоидалари)",
+        "ru": "защита несовершеннолетних (правила продажи алкоголя и табака)"
+      },
+      "pron": {
+        "uz": "chong-soʻ-nyon boʻ-hoʻ",
+        "uz-Cyrl": "чонг-сў-нён бў-ҳў",
+        "ru": "чонг-со-нён бо-хо"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "mijoz-maslahat",
+      "safety": true,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-jugendschutz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-kulanz",
+      "slug": "kulanz",
+      "term": "호의적 처리",
+      "icon": "heart-handshake",
+      "tr": {
+        "uz": "kulans (doʻkonning majburiyatsiz yon berishi)",
+        "uz-Cyrl": "куланс (дўконнинг мажбуриятсиз ён бериши)",
+        "ru": "уступка клиенту без обязательства (куланц)"
+      },
+      "pron": {
+        "uz": "hoʻ-ui-jok cho-ri",
+        "uz-Cyrl": "ҳў-уи-жок чо-ри",
+        "ru": "хо-ый-джок чо-ри"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-kulanz.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-reparaturauftrag",
+      "slug": "reparaturauftrag",
+      "term": "수리 의뢰",
+      "icon": "file-text",
+      "tr": {
+        "uz": "taʼmirlash buyurtmasi",
+        "uz-Cyrl": "таъмирлаш буюртмаси",
+        "ru": "заказ на ремонт"
+      },
+      "pron": {
+        "uz": "su-ri ui-rve",
+        "uz-Cyrl": "су-ри уи-рве",
+        "ru": "су-ри ый-рвэ"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-reparaturauftrag.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-seriennummer",
+      "slug": "seriennummer",
+      "term": "일련번호",
+      "icon": "number-1",
+      "tr": {
+        "uz": "seriya raqami",
+        "uz-Cyrl": "серия рақами",
+        "ru": "серийный номер"
+      },
+      "pron": {
+        "uz": "il-lyon-bon-hoʻ",
+        "uz-Cyrl": "ил-лён-бон-ҳў",
+        "ru": "ил-лён-бон-хо"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-seriennummer.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-veraergert",
+      "slug": "veraergert",
+      "term": "화가 난",
+      "icon": "mood-sad",
+      "tr": {
+        "uz": "jahli chiqqan",
+        "uz-Cyrl": "жаҳли чиққан",
+        "ru": "рассерженный"
+      },
+      "pron": {
+        "uz": "hva-ga nan",
+        "uz-Cyrl": "ҳва-га нан",
+        "ru": "хва-га нан"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-darf-ich-mir-das-geraet-kurz-ansehen",
+      "slug": "darf-ich-mir-das-geraet-kurz-ansehen",
+      "term": "기기를 잠깐 봐도 될까요?",
+      "icon": "eye",
+      "tr": {
+        "uz": "Qurilmani bir koʻrib chiqsam maylimi?",
+        "uz-Cyrl": "Қурилмани бир кўриб чиқсам майлими?",
+        "ru": "Можно мне быстро посмотреть устройство?"
+      },
+      "pron": {
+        "uz": "gi-gi-reul jam-kkan bva-doʻ dvel-kka-yoʻ?",
+        "uz-Cyrl": "ги-ги-рэул жам-ккан бва-дў двел-кка-йў?",
+        "ru": "ги-ги-рыл джам-ккан бва-до двэл-кка-ё?"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-fehlerbeschreibung",
+      "slug": "fehlerbeschreibung",
+      "term": "고장 내용",
+      "icon": "abc",
+      "tr": {
+        "uz": "nosozlik tavsifi",
+        "uz-Cyrl": "носозлик тавсифи",
+        "ru": "описание неисправности"
+      },
+      "pron": {
+        "uz": "goʻ-jang ne-yoʻng",
+        "uz-Cyrl": "гў-жанг не-йўнг",
+        "ru": "го-джанг нэ-ёнг"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-fehlerbeschreibung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-einsendung",
+      "slug": "einsendung",
+      "term": "제조사로 발송",
+      "icon": "package",
+      "tr": {
+        "uz": "joʻnatish (ishlab chiqaruvchiga)",
+        "uz-Cyrl": "жўнатиш (ишлаб чиқарувчига)",
+        "ru": "отправка (производителю)"
+      },
+      "pron": {
+        "uz": "je-joʻ-sa-roʻ bal-soʻng",
+        "uz-Cyrl": "же-жў-са-рў бал-сўнг",
+        "ru": "джэ-джо-са-ро бал-сонг"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-einsendung.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-hersteller",
+      "slug": "hersteller",
+      "term": "제조사",
+      "icon": "building",
+      "tr": {
+        "uz": "ishlab chiqaruvchi (firma)",
+        "uz-Cyrl": "ишлаб чиқарувчи (фирма)",
+        "ru": "производитель"
+      },
+      "pron": {
+        "uz": "je-joʻ-sa",
+        "uz-Cyrl": "же-жў-са",
+        "ru": "джэ-джо-са"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-hersteller.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-bearbeitungszeit",
+      "slug": "bearbeitungszeit",
+      "term": "처리 기간",
+      "icon": "clock",
+      "tr": {
+        "uz": "koʻrib chiqish muddati",
+        "uz-Cyrl": "кўриб чиқиш муддати",
+        "ru": "срок обработки"
+      },
+      "pron": {
+        "uz": "cho-ri gi-gan",
+        "uz-Cyrl": "чо-ри ги-ган",
+        "ru": "чо-ри ги-ган"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-bearbeitungszeit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-laut-werden",
+      "slug": "laut-werden",
+      "term": "언성을 높이다",
+      "icon": "volume",
+      "tr": {
+        "uz": "ovozini koʻtarmoq",
+        "uz-Cyrl": "овозини кўтармоқ",
+        "ru": "повышать голос"
+      },
+      "pron": {
+        "uz": "on-song-eul noʻ-pi-da",
+        "uz-Cyrl": "он-сонг-эул нў-пи-да",
+        "ru": "он-сонг-ыл но-пи-да"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-bitte-sprechen-sie-etwas-leiser",
+      "slug": "bitte-sprechen-sie-etwas-leiser",
+      "term": "조금만 목소리를 낮춰 주시겠어요?",
+      "icon": "hand-stop",
+      "tr": {
+        "uz": "Iltimos, sal pastroq ovozda gapiring.",
+        "uz-Cyrl": "Илтимос, сал пастроқ овозда гапиринг.",
+        "ru": "Пожалуйста, говорите немного тише."
+      },
+      "pron": {
+        "uz": "joʻ-geum-man moʻk-ssoʻ-ri-reul nat-chvo ju-si-ge-sso-yoʻ?",
+        "uz-Cyrl": "жў-гэум-ман мўк-ссў-ри-рэул нат-чво жу-си-ге-ссо-йў?",
+        "ru": "джо-гым-ман мок-ссо-ри-рыл нат-чво джу-си-гэ-ссо-ё?"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-ich-hole-jemanden-der-das-entscheiden-darf",
+      "slug": "ich-hole-jemanden-der-das-entscheiden-darf",
+      "term": "결정할 수 있는 분을 불러올게요.",
+      "icon": "users",
+      "tr": {
+        "uz": "Buni hal qilishga haqli odamni chaqirib kelaman.",
+        "uz-Cyrl": "Буни ҳал қилишга ҳақли одамни чақириб келаман.",
+        "ru": "Я позову того, кто может это решить."
+      },
+      "pron": {
+        "uz": "gyol-jong-hal su in-neun bu-neul bul-lo-oʻl-ge-yoʻ.",
+        "uz-Cyrl": "гёл-жонг-ҳал су ин-нэун бу-нэул бул-ло-ўл-ге-йў.",
+        "ru": "гёл-джонг-хал су ин-нын бу-ныл бул-ло-ол-гэ-ё."
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-gewaehrleistungsanspruch",
+      "slug": "gewaehrleistungsanspruch",
+      "term": "하자 담보 청구권",
+      "icon": "briefcase",
+      "tr": {
+        "uz": "qonuniy kafolat boʻyicha talab huquqi",
+        "uz-Cyrl": "қонуний кафолат бўйича талаб ҳуқуқи",
+        "ru": "право на гарантийное требование (по закону)"
+      },
+      "pron": {
+        "uz": "ha-ja dam-boʻ chong-gu-gvon",
+        "uz-Cyrl": "ҳа-жа дам-бў чонг-гу-гвон",
+        "ru": "ха-джа дам-бо чонг-гу-гвон"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-gewaehrleistungsanspruch.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-kostenvoranschlag",
+      "slug": "kostenvoranschlag",
+      "term": "견적서",
+      "icon": "receipt",
+      "tr": {
+        "uz": "taxminiy xarajat hisobi (smeta)",
+        "uz-Cyrl": "тахминий харажат ҳисоби (смета)",
+        "ru": "предварительная смета"
+      },
+      "pron": {
+        "uz": "gyon-jok-sso",
+        "uz-Cyrl": "гён-жок-ссо",
+        "ru": "гён-джок-ссо"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-kostenvoranschlag.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-gebrauchsspur",
+      "slug": "gebrauchsspur",
+      "term": "사용 흔적",
+      "icon": "shirt",
+      "tr": {
+        "uz": "foydalanish izi",
+        "uz-Cyrl": "фойдаланиш изи",
+        "ru": "след использования"
+      },
+      "pron": {
+        "uz": "sa-yoʻng heun-jok",
+        "uz-Cyrl": "са-йўнг ҳэун-жок",
+        "ru": "са-ёнг хын-джок"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-gebrauchsspur.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-kundenzufriedenheit",
+      "slug": "kundenzufriedenheit",
+      "term": "고객 만족",
+      "icon": "mood-smile",
+      "tr": {
+        "uz": "mijoz mamnunligi",
+        "uz-Cyrl": "мижоз мамнунлиги",
+        "ru": "удовлетворённость клиентов"
+      },
+      "pron": {
+        "uz": "goʻ-gek man-joʻk",
+        "uz-Cyrl": "гў-гек ман-жўк",
+        "ru": "го-гэк ман-джок"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/shikoyat-hal-kundenzufriedenheit.webp",
+        "source": "ai",
+        "checked": false
+      }
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-sachlich",
+      "slug": "sachlich",
+      "term": "객관적으로",
+      "icon": "messages",
+      "tr": {
+        "uz": "xolis, hissiyotga berilmay",
+        "uz-Cyrl": "холис, ҳиссиётга берилмай",
+        "ru": "по делу, объективно"
+      },
+      "pron": {
+        "uz": "gek-kkvan-jo-geu-roʻ",
+        "uz-Cyrl": "гек-ккван-жо-гэу-рў",
+        "ru": "гэк-ккван-джо-гы-ро"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-wir-finden-eine-loesung",
+      "slug": "wir-finden-eine-loesung",
+      "term": "해결 방법을 찾아보겠습니다.",
+      "icon": "check",
+      "tr": {
+        "uz": "Biz yechim topamiz.",
+        "uz-Cyrl": "Биз ечим топамиз.",
+        "ru": "Мы найдём решение."
+      },
+      "pron": {
+        "uz": "he-gyol bang-bo-beul cha-ja-boʻ-get-sseum-ni-da.",
+        "uz-Cyrl": "ҳе-гёл банг-бо-бэул ча-жа-бў-гет-ссэум-ни-да.",
+        "ru": "хэ-гёл банг-бо-был ча-джа-бо-гэт-ссым-ни-да."
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": false,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-bei-bedrohung-rufe-ich-den-sicherheitsdienst",
+      "slug": "bei-bedrohung-rufe-ich-den-sicherheitsdienst",
+      "term": "위협을 받으면 경비원을 부르겠습니다.",
+      "icon": "alert-octagon",
+      "tr": {
+        "uz": "Tahdid boʻlsa, qoʻriqlash xizmatini chaqiraman.",
+        "uz-Cyrl": "Таҳдид бўлса, қўриқлаш хизматини чақираман.",
+        "ru": "При угрозе я вызываю службу охраны."
+      },
+      "pron": {
+        "uz": "vi-hyo-beul ba-deu-myon gyong-bi-vo-neul bu-reu-get-sseum-ni-da.",
+        "uz-Cyrl": "ви-ҳё-бэул ба-дэу-мён гёнг-би-во-нэул бу-рэу-гет-ссэум-ни-да.",
+        "ru": "ви-хё-был ба-ды-мён гёнг-би-во-ныл бу-ры-гэт-ссым-ни-да."
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": true,
+      "status": "review"
+    },
+    {
+      "id": "ko-retail-shikoyat-hal-das-akkugeraet-ist-beschaedigt-nicht-laden",
+      "slug": "das-akkugeraet-ist-beschaedigt-nicht-laden",
+      "term": "배터리 기기가 손상됨 — 충전 금지!",
+      "icon": "bolt",
+      "tr": {
+        "uz": "Akkumulyatorli qurilma shikastlangan — quvvatlamang!",
+        "uz-Cyrl": "Аккумуляторли қурилма шикастланган — қувватламанг!",
+        "ru": "Аккумуляторное устройство повреждено — не заряжать!"
+      },
+      "pron": {
+        "uz": "be-to-ri gi-gi-ga soʻn-sang-dvem — chung-jon geum-ji!",
+        "uz-Cyrl": "бе-то-ри ги-ги-га сўн-санг-двем — чунг-жон гэум-жи!",
+        "ru": "бэ-то-ри ги-ги-га сон-санг-двэм — чунг-джон гым-джи!"
+      },
+      "level": "ko-T2",
+      "field": "retail",
+      "jobs": [
+        "verkaeufer",
+        "kaufmann-einzelhandel"
+      ],
+      "situation": "shikoyat-hal",
+      "safety": true,
+      "status": "review"
+    }
+  ]
+}

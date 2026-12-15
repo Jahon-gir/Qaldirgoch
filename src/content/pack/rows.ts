@@ -139,7 +139,8 @@ export function rowsToPacks(sheets: Sheets, rules: PackRules, opts: Omit<Validat
       const checked = yesNo(r.image_checked)
       if (checked === undefined) err(where, `image_checked "${plain(r.image_checked)}" — "ha" yoki "yoʻq"`)
       w.image = {
-        src: `content/${rules.course}/img/${imageFile.replace(/^\/+/, '')}`,
+        // "content/..." bilan boshlansa — boshqa kursning rasmi (koreyscha soʻzlar nemis kursi rasmlaridan foydalanadi)
+        src: imageFile.startsWith('content/') ? imageFile : `content/${rules.course}/img/${imageFile.replace(/^\/+/, '')}`,
         source: key(r.image_source) as 'ai' | 'own' | 'cc',
         ...(opt(r.image_license) !== undefined && { license: opt(r.image_license) }),
         ...(opt(r.image_author) !== undefined && { author: opt(r.image_author) }),

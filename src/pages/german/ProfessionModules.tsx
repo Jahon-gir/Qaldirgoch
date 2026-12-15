@@ -46,7 +46,7 @@ export default function ProfessionModules() {
         ))
       )}
       {(() => {
-        const info = modules.length ? scopeInfo(fieldScope(soha), soha, course) : null
+        const info = modules.length ? scopeInfo(fieldScope(soha, course.id), soha, course) : null
         return info && (
           <section aria-labelledby="field-test-title" className="space-y-2 pt-2">
             <h2 id="field-test-title" className="px-1 text-lg font-semibold text-trust-text">

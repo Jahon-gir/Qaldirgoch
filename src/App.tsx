@@ -121,6 +121,8 @@ export function AppRoutes() {
         <Route element={<CourseScope id="ko" />}>
           <Route path="til/ko" element={<Language />} />
           <Route path="til/ko/modul/:moduleId" element={<ModulePage />} />
+          <Route path="til/ko/kasblar" element={<Professions />} />
+          <Route path="til/ko/kasblar/:soha" element={<ProfessionModules />} />
         </Route>
         <Route path="xavfsizlik" element={<SafetyLayout />}>
           <Route index element={<Safety />} />

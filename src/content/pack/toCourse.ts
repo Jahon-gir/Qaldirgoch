@@ -121,13 +121,14 @@ function toWord(w: PackWord, id: string, icons?: ReadonlySet<string>): WordExerc
   }
 }
 
-export function packsToCourse(packs: readonly ContentPack[], opts: { icons?: ReadonlySet<string> } = {}): PackCourse {
+/** prefix — kurs id prefiksi (koreyscha "ko-"): modul va dars id'lari nemischa bilan toʻqnashmasin (src/lang/types.ts). */
+export function packsToCourse(packs: readonly ContentPack[], opts: { icons?: ReadonlySet<string>; prefix?: string } = {}): PackCourse {
   const out: PackCourse = { modules: [], lessons: [], exercises: {} }
   for (const p of [...packs].sort((a, b) => a.order - b.order)) {
     for (const s of [...p.situations].sort((a, b) => a.order - b.order)) {
       const words = p.words.filter((w) => w.situation === s.id && w.status !== 'draft')
       if (words.length === 0) continue
-      const moduleId = `${p.field}-${s.id}`
+      const moduleId = `${opts.prefix ?? ''}${p.field}-${s.id}`
       const dialog = s.dialog && s.dialog.status !== 'draft' ? s.dialog : undefined
       const dialog2 = dialog && s.dialog2 && s.dialog2.status !== 'draft' ? s.dialog2 : undefined
       out.modules.push({
