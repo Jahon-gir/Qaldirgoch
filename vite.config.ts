@@ -36,7 +36,7 @@ export default defineConfig({
           {
             urlPattern: ({ url }) => /\/content\/[^/]+\/img\//.test(url.pathname),
             handler: 'CacheFirst',
-            options: { cacheName: 'soz-rasmlari', expiration: { maxEntries: 3000 } }
+            options: { cacheName: 'soz-rasmlari-2', expiration: { maxEntries: 3000 } }
           }
         ],
         // Kontent paketlari alohida boʻlaklarda (0.23.0); chegara zaxira uchun 4 MiB qoldirildi.
