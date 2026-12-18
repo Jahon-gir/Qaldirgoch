@@ -318,7 +318,12 @@
       ],
       "situation": "bino",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/bino-fegen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-bino-flur",
@@ -371,7 +376,12 @@
       ],
       "situation": "bino",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/bino-achtung-rutschig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-vositalar-reinigungsmittel",
@@ -424,7 +434,12 @@
       ],
       "situation": "vositalar",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/xavfli-yuk-aetzend.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-vositalar-nicht-mischen",
@@ -448,7 +463,12 @@
       ],
       "situation": "vositalar",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/vositalar-nicht-mischen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-vositalar-dosierung",
@@ -530,7 +550,12 @@
       ],
       "situation": "vositalar",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-lueften.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-vositalar-etikett",
@@ -757,7 +782,12 @@
       ],
       "situation": "ofis",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ofis-abwischen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ofis-abschliessen",
@@ -781,7 +811,12 @@
       ],
       "situation": "ofis",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ofis-abschliessen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ofis-machen-sie-das-licht-aus",
@@ -920,7 +955,12 @@
       ],
       "situation": "kir",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/kir-buegeln.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-kir-buegeleisen",
@@ -975,7 +1015,12 @@
       ],
       "situation": "kir",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/kir-falten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-kir-waschmittel",
@@ -1233,7 +1278,12 @@
       ],
       "situation": "bino",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/bino-gruendlich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-vositalar-sicherheitsdatenblatt",
@@ -1315,7 +1365,12 @@
       ],
       "situation": "vositalar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/vositalar-verduennen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-vositalar-eimer",
@@ -1397,7 +1452,12 @@
       ],
       "situation": "vositalar",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/xavfli-yuk-giftig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-vositalar-spuelen-sie-die-augen-mit-wasser",
@@ -1421,7 +1481,12 @@
       ],
       "situation": "vositalar",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/vositalar-spuelen-sie-die-augen-mit-wasser.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ofis-stuhl",
@@ -1590,7 +1655,12 @@
       ],
       "situation": "ofis",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ofis-leise.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ofis-besprechungsraum",
@@ -1704,7 +1774,12 @@
       ],
       "situation": "kir",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/kir-weiss.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-kir-bunt",
@@ -1729,7 +1804,12 @@
       ],
       "situation": "kir",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/kir-bunt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-kir-programm",
@@ -1784,7 +1864,12 @@
       ],
       "situation": "kir",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-trocknen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-kir-waeschekorb",
@@ -1983,7 +2068,12 @@
       ],
       "situation": "sanitar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/sanitar-nachfuellen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-sanitar-kalk",
@@ -2036,7 +2126,12 @@
       ],
       "situation": "sanitar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/sanitar-entkalken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-sanitar-wc-reiniger",
@@ -2089,7 +2184,12 @@
       ],
       "situation": "sanitar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-verstopft.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-sanitar-tuch",
@@ -2142,7 +2242,12 @@
       ],
       "situation": "sanitar",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/sanitar-rot.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-sanitar-kabine",
@@ -2195,7 +2300,12 @@
       ],
       "situation": "sanitar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/sanitar-ausser-betrieb.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-sanitar-geruch",
@@ -2538,7 +2648,12 @@
       ],
       "situation": "kasalxona",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/yara-parvarish-steril.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-kasalxona-reihenfolge",
@@ -2591,7 +2706,12 @@
       ],
       "situation": "kasalxona",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/kasalxona-von-sauber-nach-schmutzig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-kasalxona-von-oben-nach-unten",
@@ -2784,7 +2904,12 @@
       ],
       "situation": "mashinalar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/mashinalar-leeren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mashinalar-akku",
@@ -2837,7 +2962,12 @@
       ],
       "situation": "mashinalar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/stapler-aufladen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mashinalar-pad",
@@ -2977,7 +3107,12 @@
       ],
       "situation": "mashinalar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-polieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mashinalar-parkett",
@@ -3315,7 +3450,12 @@
       ],
       "situation": "ish-tartibi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-tartibi-abhaken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ish-tartibi-erledigt",
@@ -3339,7 +3479,12 @@
       ],
       "situation": "ish-tartibi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-tartibi-erledigt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ish-tartibi-vergessen",
@@ -3363,7 +3508,12 @@
       ],
       "situation": "ish-tartibi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-tartibi-vergessen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ish-tartibi-reinigungsfirma",
@@ -3469,7 +3619,12 @@
       ],
       "situation": "ish-tartibi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-tartibi-taeglich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-deraza-glasscheibe",
@@ -3812,7 +3967,12 @@
       ],
       "situation": "deraza",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/deraza-streifenfrei.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-deraza-abziehen",
@@ -3836,7 +3996,12 @@
       ],
       "situation": "deraza",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/deraza-abziehen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-deraza-aussenseite",
@@ -4099,7 +4264,12 @@
       ],
       "situation": "mehmonxona",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/mehmonxona-bitte-nicht-stoeren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mehmonxona-abreise",
@@ -4274,7 +4444,12 @@
       ],
       "situation": "mehmonxona",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xona-tozalash-beziehen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mehmonxona-kleiderbuegel",
@@ -4329,7 +4504,12 @@
       ],
       "situation": "mehmonxona",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/mehmonxona-belegt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-chiqindi-muelltrennung",
@@ -4672,7 +4852,12 @@
       ],
       "situation": "chiqindi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/chiqindi-trennen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-chiqindi-entsorgen",
@@ -4696,7 +4881,12 @@
       ],
       "situation": "chiqindi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/chiqindi-entsorgen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-chiqindi-karton",
@@ -4749,7 +4939,12 @@
       ],
       "situation": "chiqindi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/chiqindi-voll.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-qurilish-bauendreinigung",
@@ -5121,7 +5316,12 @@
       ],
       "situation": "qurilish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/qurilish-entfernen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-qurilish-bauleiter",
@@ -5319,7 +5519,12 @@
       ],
       "situation": "bino",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-nass.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-vositalar-spruehflasche",
@@ -5664,7 +5869,12 @@
       ],
       "situation": "kir",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-einweichen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-kir-weichspueler",
@@ -5719,7 +5929,12 @@
       ],
       "situation": "kir",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-schmutzig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-kir-mangel",
@@ -6121,7 +6336,12 @@
       ],
       "situation": "mashinalar",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-ausschalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mashinalar-netzstecker",
@@ -6290,7 +6510,12 @@
       ],
       "situation": "ish-tartibi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-tartibi-nacharbeiten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ish-tartibi-woechentlich",
@@ -6314,7 +6539,12 @@
       ],
       "situation": "ish-tartibi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-tartibi-woechentlich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-deraza-fensterleder",
@@ -6604,7 +6834,12 @@
       ],
       "situation": "mehmonxona",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/mehmonxona-frei.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-chiqindi-gelbe-sack",
@@ -6832,7 +7067,12 @@
       ],
       "situation": "qurilish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/kuzov-abkleben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-qurilish-gehoerschutz",
@@ -7059,7 +7299,12 @@
       ],
       "situation": "mijoz-shikoyat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/mijoz-shikoyat-uebersehen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mijoz-shikoyat-rueckstand",
@@ -7223,7 +7468,12 @@
       ],
       "situation": "mijoz-shikoyat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/mijoz-shikoyat-sichtbar.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mijoz-shikoyat-bemaengeln",
@@ -7247,7 +7497,12 @@
       ],
       "situation": "mijoz-shikoyat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/mijoz-shikoyat-bemaengeln.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mijoz-shikoyat-koennen-sie-mir-die-stelle-zeigen",
@@ -7295,7 +7550,12 @@
       ],
       "situation": "mijoz-shikoyat",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/mijoz-shikoyat-vorsicht-frisch-gewischt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mijoz-shikoyat-sauberkeit",
@@ -7377,7 +7637,12 @@
       ],
       "situation": "mijoz-shikoyat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-unzufrieden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-mijoz-shikoyat-fotodokumentation",
@@ -7720,7 +7985,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-dokumentieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ish-hisoboti-was-ist-noch-offen",
@@ -7826,7 +8096,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-abzeichnen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ish-hisoboti-wasserschaden",
@@ -7908,7 +8183,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-fehlen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ish-hisoboti-vorfall",
@@ -7961,7 +8241,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-hisoboti-verschlossen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-cleaning-ish-hisoboti-der-fluchtweg-ist-zugestellt",
@@ -7985,7 +8270,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-hisoboti-der-fluchtweg-ist-zugestellt.webp",
+        "source": "ai",
+        "checked": false
+      }
     }
   ]
 }

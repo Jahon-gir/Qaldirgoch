@@ -376,7 +376,12 @@
       ],
       "situation": "sex",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-sortieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-novvoy-brot",
@@ -606,7 +611,12 @@
       ],
       "situation": "novvoy",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/food/novvoy-scharf.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-qadoq-folie",
@@ -688,7 +698,12 @@
       ],
       "situation": "qadoq",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-wiegen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-qadoq-verpacken",
@@ -712,7 +727,12 @@
       ],
       "situation": "qadoq",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-verpacken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-qadoq-kaese",
@@ -823,7 +843,12 @@
       ],
       "situation": "qadoq",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/sifat-fehlerhaft.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-xavfsizlik-notschalter",
@@ -963,7 +988,12 @@
       ],
       "situation": "xavfsizlik",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-rutschig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-xavfsizlik-laerm",
@@ -1016,7 +1046,12 @@
       ],
       "situation": "xavfsizlik",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/avariya-verletzt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-xavfsizlik-schichtleiter",
@@ -1810,7 +1845,12 @@
       ],
       "situation": "xavfsizlik",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-melden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-xavfsizlik-schmuck",
@@ -2008,7 +2048,12 @@
       ],
       "situation": "gigiyena",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-abtrocknen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-gigiyena-fremdkoerper",
@@ -2654,7 +2699,12 @@
       ],
       "situation": "sut",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/sovuq-yuk-kuehl.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-sut-probe",
@@ -3114,7 +3164,12 @@
       ],
       "situation": "liniya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-einschalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-liniya-anzeige",
@@ -3649,7 +3704,12 @@
       ],
       "situation": "muzlatish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/sovuq-yuk-gefroren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-muzlatish-auftauen",
@@ -3674,7 +3734,12 @@
       ],
       "situation": "muzlatish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/sovuq-yuk-auftauen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-muzlatish-kuehlkette",
@@ -4039,7 +4104,12 @@
       ],
       "situation": "labor",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-pruefen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-labor-stichprobe",
@@ -4154,7 +4224,12 @@
       ],
       "situation": "labor",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-messen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-labor-protokoll",
@@ -4234,7 +4309,12 @@
       ],
       "situation": "labor",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/sifat-freigeben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-labor-abweichung",
@@ -4469,7 +4549,12 @@
       ],
       "situation": "tozalash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-desinfizieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-tozalash-spuelen",
@@ -4494,7 +4579,12 @@
       ],
       "situation": "tozalash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-spuelen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-tozalash-schaum",
@@ -4639,7 +4729,12 @@
       ],
       "situation": "tozalash",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/xavfli-yuk-aetzend.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-tozalash-abhaken",
@@ -4664,7 +4759,12 @@
       ],
       "situation": "tozalash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-tartibi-abhaken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-tozalash-checkliste",
@@ -4779,7 +4879,12 @@
       ],
       "situation": "tozalash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/bino-gruendlich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-tozalash-heiss",
@@ -4804,7 +4909,12 @@
       ],
       "situation": "tozalash",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-heiss.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-qabul-wareneingang",
@@ -4949,7 +5059,12 @@
       ],
       "situation": "qabul",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-kontrollieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-qabul-menge",
@@ -5004,7 +5119,12 @@
       ],
       "situation": "qabul",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/hisobot-beschaedigt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-qabul-zurueckschicken",
@@ -5029,7 +5149,12 @@
       ],
       "situation": "qabul",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yetkazish-zurueckschicken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-qabul-sack",
@@ -5204,7 +5329,12 @@
       ],
       "situation": "qabul",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-abladen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-qabul-rampe",
@@ -5345,7 +5475,12 @@
       ],
       "situation": "sex",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-langsam.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-sex-schichtuebergabe",
@@ -5876,7 +6011,12 @@
       ],
       "situation": "gigiyena",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-sauber.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-gigiyena-papierhandtuch",
@@ -6254,7 +6394,12 @@
       ],
       "situation": "liniya",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-ausschalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-liniya-sensor",
@@ -6339,7 +6484,12 @@
       ],
       "situation": "liniya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/sanitar-nachfuellen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-liniya-werkzeug",
@@ -6509,7 +6659,12 @@
       ],
       "situation": "muzlatish",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-stapeln.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-labor-messgeraet",
@@ -6624,7 +6779,12 @@
       ],
       "situation": "labor",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-dokumentieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-labor-verdorben",
@@ -6649,7 +6809,12 @@
       ],
       "situation": "labor",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-verdorben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-tozalash-buerste",
@@ -6844,7 +7009,12 @@
       ],
       "situation": "qabul",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-vollstaendig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-qabul-plombe",
@@ -7489,7 +7659,12 @@
       ],
       "situation": "sifat-nazorat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-aussortieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-smena-topshirish-schichtbuch",
@@ -7904,7 +8079,12 @@
       ],
       "situation": "smena-topshirish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-nachbestellen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-food-smena-topshirish-uebergeben",

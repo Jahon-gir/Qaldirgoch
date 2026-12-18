@@ -2888,6 +2888,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-schleifen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2922,6 +2927,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-bohren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2948,6 +2958,11 @@
       "situation": "payvand",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/payvand-vorsicht-funken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3261,6 +3276,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-reparieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3534,6 +3554,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/metallbau-trennen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3847,6 +3872,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/nosozlik-wechseln.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4003,6 +4033,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-heiss.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4845,6 +4880,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-genau.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5125,6 +5165,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/kuzov-lackieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5364,6 +5409,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/dastgoh-einspannen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5431,6 +5481,11 @@
       "situation": "dastgoh",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/dastgoh-keine-handschuhe-an-der-drehmaschine.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5588,6 +5643,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/kuzov-abkleben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6067,6 +6127,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/metallbau-montieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6340,6 +6405,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-laden.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6413,6 +6483,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-spannungsfrei.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6446,6 +6521,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-freischalten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6551,6 +6631,11 @@
       "situation": "elektromobil",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-nicht-beruehren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6584,6 +6669,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-orange.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7214,6 +7304,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/sifat-in-ordnung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7289,6 +7384,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-kennzeichnen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7323,6 +7423,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/sifat-freigeben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7904,6 +8009,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/chizma-symmetrisch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8219,6 +8329,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/cnc-nicht-in-die-laufende-maschine-greifen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8417,6 +8532,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/cnc-starten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8451,6 +8571,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/cnc-stoppen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8862,6 +8987,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/olchov-kalibrieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8939,6 +9069,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/olchov-ablesen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9142,6 +9277,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/olchov-nachmessen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9422,6 +9562,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-bestellen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9538,6 +9683,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ehtiyot-vorraetig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9941,6 +10091,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/payvand-heften.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10294,6 +10449,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/metallbau-schweissen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10407,6 +10567,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/nosozlik-quietschen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10520,6 +10685,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-undicht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10677,6 +10847,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/dastgoh-entgraten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10711,6 +10886,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/dastgoh-lange-haare-zusammenbinden.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10786,6 +10966,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-polieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10902,6 +11087,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-trocknen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11095,6 +11285,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-gegen-wiedereinschalten-sichern.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11252,6 +11447,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/sifat-fehlerhaft.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11454,6 +11654,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/chizma-verdeckt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11571,6 +11776,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/cnc-einrichten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12061,6 +12271,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-nachbestellen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12095,6 +12310,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ehtiyot-ausgeben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12298,6 +12518,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-dokumentieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12543,6 +12768,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-unterbrechen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12578,6 +12808,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-die-maschine-ist-ausser-betrieb.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12823,6 +13058,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-nachvollziehbar.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12893,6 +13133,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-die-teile-sind-gesperrt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13326,6 +13571,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/mijoz-maslahat-verkehrssicher.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13359,6 +13609,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/mijoz-maslahat-verschlissen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -14197,6 +14452,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/xavfsizlik-yoriqnoma-nicht-unter-schwebende-lasten-treten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -14400,6 +14660,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/xavfsizlik-yoriqnoma-verpflichtend.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -14435,6 +14700,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/xavfsizlik-yoriqnoma-vorschriftsmaessig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -14470,6 +14740,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/metal/xavfsizlik-yoriqnoma-was-mache-ich-im-notfall.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     }
   ]

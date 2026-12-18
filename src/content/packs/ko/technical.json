@@ -481,7 +481,12 @@
       ],
       "situation": "elektr",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-vorsicht-strom.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-elektr-kabel",
@@ -621,7 +626,12 @@
       ],
       "situation": "elektr",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-ausschalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-elektr-handschuh",
@@ -877,7 +887,12 @@
       ],
       "situation": "qurilish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-tragen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-santexnika-rohr",
@@ -1075,7 +1090,12 @@
       ],
       "situation": "santexnika",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-stellen-sie-das-wasser-ab.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-santexnika-warm",
@@ -1099,7 +1119,12 @@
       ],
       "situation": "santexnika",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-warm.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-boyoq-plitka-farbe",
@@ -1334,7 +1359,12 @@
       ],
       "situation": "boyoq-plitka",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-streichen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-olchov-meter",
@@ -1422,7 +1452,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-messen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-olchov-gerade",
@@ -1448,7 +1483,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-gerade.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-olchov-schief",
@@ -1474,7 +1514,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-schief.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-olchov-wasserwaage",
@@ -1918,7 +1963,12 @@
       ],
       "situation": "qurilish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-mischen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-santexnika-dusche",
@@ -2029,7 +2079,12 @@
       ],
       "situation": "santexnika",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-undicht.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-boyoq-plitka-tapete",
@@ -2206,7 +2261,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-lang.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-olchov-kurz",
@@ -2232,7 +2292,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-kurz.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-olchov-breit",
@@ -2258,7 +2323,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-breit.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-asboblar-hobel",
@@ -2402,7 +2472,12 @@
       ],
       "situation": "elektr",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-anschliessen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-qurilish-bagger",
@@ -2964,7 +3039,12 @@
       ],
       "situation": "yogoch",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-schleifen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-yogoch-leim",
@@ -3079,7 +3159,12 @@
       ],
       "situation": "yogoch",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-bohren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-yogoch-loch",
@@ -3368,7 +3453,12 @@
       ],
       "situation": "isitish",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-es-riecht-nach-gas.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-isitish-schornstein",
@@ -3508,7 +3598,12 @@
       ],
       "situation": "isitish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-kalt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-isitish-einstellen",
@@ -3532,7 +3627,12 @@
       ],
       "situation": "isitish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-einstellen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-isitish-ersatzteil",
@@ -3585,7 +3685,12 @@
       ],
       "situation": "isitish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-reparieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-isitish-kunde",
@@ -3870,7 +3975,12 @@
       ],
       "situation": "tom",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-abdichten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-tom-absturzsicherung",
@@ -3981,7 +4091,12 @@
       ],
       "situation": "tom",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-rutschig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-tom-sturm",
@@ -4034,7 +4149,12 @@
       ],
       "situation": "tom",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-vorsicht-absturzgefahr.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-mijoz-uyi-kundin",
@@ -4415,7 +4535,12 @@
       ],
       "situation": "mijoz-uyi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-aufraeumen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-mijoz-uyi-stundenzettel",
@@ -4472,7 +4597,12 @@
       ],
       "situation": "mijoz-uyi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-hoeflich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-chizma-bauplan",
@@ -4653,7 +4783,12 @@
       ],
       "situation": "chizma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-markieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-chizma-rechnen",
@@ -4679,7 +4814,12 @@
       ],
       "situation": "chizma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-rechnen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-chizma-quadratmeter",
@@ -4948,7 +5088,12 @@
       ],
       "situation": "elektr-montaj",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-verlegen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-elektr-montaj-draht",
@@ -5291,7 +5436,12 @@
       ],
       "situation": "elektr-montaj",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-sichern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-elektr-montaj-warnschild",
@@ -5344,7 +5494,12 @@
       ],
       "situation": "elektr-montaj",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-nicht-einschalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-asboblar-bohrer",
@@ -5494,7 +5649,12 @@
       ],
       "situation": "asboblar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/asboblar-stumpf.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-elektr-einschalten",
@@ -5518,7 +5678,12 @@
       ],
       "situation": "elektr",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-einschalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-elektr-verlaengerungskabel",
@@ -5629,7 +5794,12 @@
       ],
       "situation": "elektr",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-spannungsfrei.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-qurilish-moertel",
@@ -5740,7 +5910,12 @@
       ],
       "situation": "qurilish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-abladen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-qurilish-bauleiter",
@@ -5822,7 +5997,12 @@
       ],
       "situation": "santexnika",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-verstopft.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-santexnika-tropfen",
@@ -5846,7 +6026,12 @@
       ],
       "situation": "santexnika",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-tropfen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-santexnika-wasserschaden",
@@ -5929,7 +6114,12 @@
       ],
       "situation": "boyoq-plitka",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-trocknen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-boyoq-plitka-anstrich",
@@ -6014,7 +6204,12 @@
       ],
       "situation": "boyoq-plitka",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-glatt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-boyoq-plitka-fleck",
@@ -6101,7 +6296,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-hoch.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-olchov-waagerecht",
@@ -6127,7 +6327,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-waagerecht.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-olchov-senkrecht",
@@ -6153,7 +6358,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-senkrecht.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-olchov-genau",
@@ -6179,7 +6389,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-genau.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-yogoch-tuer",
@@ -6382,7 +6597,12 @@
       ],
       "situation": "isitish",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-heiss.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-isitish-entlueften",
@@ -6406,7 +6626,12 @@
       ],
       "situation": "isitish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-entlueften.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-isitish-abgas",
@@ -6604,7 +6829,12 @@
       ],
       "situation": "tom",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-befestigen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-mijoz-uyi-wir-kommen-wegen-der-heizung",
@@ -6687,7 +6917,12 @@
       ],
       "situation": "mijoz-uyi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-schmutzig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-mijoz-uyi-kostenvoranschlag",
@@ -6923,7 +7158,12 @@
       ],
       "situation": "elektr-montaj",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-abisolieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-elektr-montaj-schlitz",
@@ -7005,7 +7245,12 @@
       ],
       "situation": "elektr-montaj",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-pruefen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-elektr-montaj-isolierung",
@@ -7494,7 +7739,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-abzeichnen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-ish-hisoboti-festhalten",
@@ -7520,7 +7770,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-festhalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-ish-hisoboti-nacharbeit",
@@ -7577,7 +7832,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-termingerecht.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-ish-hisoboti-gefahrenstelle",
@@ -7939,7 +8199,12 @@
       ],
       "situation": "mijoz-maslahat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-einweisen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-mijoz-maslahat-bedienen",
@@ -7965,7 +8230,12 @@
       ],
       "situation": "mijoz-maslahat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-bedienen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-mijoz-maslahat-sicherheitshinweis",
@@ -8115,7 +8385,12 @@
       ],
       "situation": "mijoz-maslahat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-zufrieden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-mijoz-maslahat-erklaeren",
@@ -8141,7 +8416,12 @@
       ],
       "situation": "mijoz-maslahat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-erklaeren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-mijoz-maslahat-rueckfrage",
@@ -8198,7 +8478,12 @@
       ],
       "situation": "mijoz-maslahat",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-bitte-nicht-selbst-oeffnen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-technical-mijoz-maslahat-haben-sie-noch-fragen",

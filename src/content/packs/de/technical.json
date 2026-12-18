@@ -2916,6 +2916,11 @@
       "situation": "elektr",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-vorsicht-strom.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3109,6 +3114,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-ausschalten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3462,6 +3472,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-tragen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3727,6 +3742,11 @@
       "situation": "santexnika",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-stellen-sie-das-wasser-ab.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3760,6 +3780,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-warm.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4081,6 +4106,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-streichen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4200,6 +4230,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-messen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4235,6 +4270,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-gerade.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4270,6 +4310,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-schief.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4877,6 +4922,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-mischen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5030,6 +5080,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-undicht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5271,6 +5326,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-lang.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5306,6 +5366,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-kurz.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5341,6 +5406,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-breit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5538,6 +5608,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-anschliessen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6307,6 +6382,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-schleifen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6464,6 +6544,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-bohren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6853,6 +6938,11 @@
       "situation": "isitish",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-es-riecht-nach-gas.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7046,6 +7136,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-kalt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7079,6 +7174,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-einstellen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7152,6 +7252,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-reparieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7545,6 +7650,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-abdichten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7698,6 +7808,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-rutschig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7771,6 +7886,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-vorsicht-absturzgefahr.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8287,6 +8407,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-aufraeumen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8364,6 +8489,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-uyi-hoeflich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8609,6 +8739,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-markieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8644,6 +8779,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/chizma-rechnen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9010,6 +9150,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-verlegen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9483,6 +9628,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-sichern.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9556,6 +9706,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-nicht-einschalten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9759,6 +9914,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/asboblar-stumpf.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9792,6 +9952,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-einschalten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9945,6 +10110,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-spannungsfrei.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10098,6 +10268,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-abladen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10211,6 +10386,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-verstopft.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10244,6 +10424,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-tropfen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10358,6 +10543,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-trocknen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10474,6 +10664,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-glatt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10592,6 +10787,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-hoch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10627,6 +10827,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-waagerecht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10662,6 +10867,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-senkrecht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10697,6 +10907,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-genau.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10975,6 +11190,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-heiss.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11008,6 +11228,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-entlueften.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11281,6 +11506,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-befestigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11393,6 +11623,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-schmutzig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11713,6 +11948,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-abisolieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11826,6 +12066,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-pruefen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12489,6 +12734,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-abzeichnen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12524,6 +12774,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-festhalten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12601,6 +12856,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/ish-hisoboti-termingerecht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13091,6 +13351,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-einweisen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13126,6 +13391,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-bedienen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13329,6 +13599,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-zufrieden.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13364,6 +13639,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-erklaeren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13441,6 +13721,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/mijoz-maslahat-bitte-nicht-selbst-oeffnen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-17); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {

@@ -204,7 +204,12 @@
       ],
       "situation": "dala",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-ernten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-dala-erdbeere",
@@ -589,7 +594,12 @@
       ],
       "situation": "ferma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-fuettern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ferma-melken",
@@ -614,7 +624,12 @@
       ],
       "situation": "ferma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-melken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-bog-baum",
@@ -699,7 +714,12 @@
       ],
       "situation": "bog",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-pfluecken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-bog-reif",
@@ -724,7 +744,12 @@
       ],
       "situation": "bog",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-reif.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-bog-schere",
@@ -809,7 +834,12 @@
       ],
       "situation": "bog",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-giessen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-bog-reihe",
@@ -1066,7 +1096,12 @@
       ],
       "situation": "texnika",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/stapler-rueckwaerts.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-dala-ernte",
@@ -1211,7 +1246,12 @@
       ],
       "situation": "dala",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-knien.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-dala-steige",
@@ -1446,7 +1486,12 @@
       ],
       "situation": "ferma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ferma-ausmisten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ferma-mistgabel",
@@ -1974,7 +2019,12 @@
       ],
       "situation": "saralash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-aussortieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-saralash-faul",
@@ -1999,7 +2049,12 @@
       ],
       "situation": "saralash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/saralash-faul.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-saralash-druckstelle",
@@ -2114,7 +2169,12 @@
       ],
       "situation": "saralash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/chiqindi-voll.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-saralash-leer",
@@ -2139,7 +2199,12 @@
       ],
       "situation": "saralash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/ombor-leer.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-saralash-packhalle",
@@ -2494,7 +2559,12 @@
       ],
       "situation": "ob-havo",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-nass.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ob-havo-trocken",
@@ -2519,7 +2589,12 @@
       ],
       "situation": "ob-havo",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-trocken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ob-havo-heiss",
@@ -2544,7 +2619,12 @@
       ],
       "situation": "ob-havo",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ob-havo-heiss.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ob-havo-kalt",
@@ -2569,7 +2649,12 @@
       ],
       "situation": "ob-havo",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-kalt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ob-havo-fruehling",
@@ -2799,7 +2884,12 @@
       ],
       "situation": "hayvon-sogligi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/general/kasallik-krank.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-hayvon-sogligi-hinken",
@@ -2824,7 +2914,12 @@
       ],
       "situation": "hayvon-sogligi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-hinken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-hayvon-sogligi-fressen",
@@ -2849,7 +2944,12 @@
       ],
       "situation": "hayvon-sogligi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-fressen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-hayvon-sogligi-das-tier-frisst-nicht",
@@ -2929,7 +3029,12 @@
       ],
       "situation": "hayvon-sogligi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-kalben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-hayvon-sogligi-ferkel",
@@ -3074,7 +3179,12 @@
       ],
       "situation": "hayvon-sogligi",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-treten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-hayvon-sogligi-desinfektionswanne",
@@ -3502,7 +3612,12 @@
       ],
       "situation": "mavsumiy-ish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-frueh.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-mavsumiy-ish-abholen",
@@ -3526,7 +3641,12 @@
       ],
       "situation": "mavsumiy-ish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsumiy-ish-abholen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-mavsumiy-ish-arbeitstag",
@@ -3784,7 +3904,12 @@
       ],
       "situation": "issiqxona",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-betreten-verboten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-issiqxona-ausgeizen",
@@ -3808,7 +3933,12 @@
       ],
       "situation": "issiqxona",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-ausgeizen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-issiqxona-anbinden",
@@ -3832,7 +3962,12 @@
       ],
       "situation": "issiqxona",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-anbinden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-issiqxona-schnur",
@@ -3973,7 +4108,12 @@
       ],
       "situation": "issiqxona",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-schwuel.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-issiqxona-gaertnerei",
@@ -4201,7 +4341,12 @@
       ],
       "situation": "sut-ferma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-kuehlen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sut-ferma-sauber",
@@ -4225,7 +4370,12 @@
       ],
       "situation": "sut-ferma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-sauber.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sut-ferma-herde",
@@ -4366,7 +4516,12 @@
       ],
       "situation": "sut-ferma",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/tom-rutschig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sut-ferma-euterentzuendung",
@@ -4448,7 +4603,12 @@
       ],
       "situation": "ekish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-saeen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ekish-pflanzen",
@@ -4473,7 +4633,12 @@
       ],
       "situation": "ekish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-pflanzen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ekish-gebeizt",
@@ -4497,7 +4662,12 @@
       ],
       "situation": "ekish",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-gebeizt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ekish-saatgut",
@@ -4641,7 +4811,12 @@
       ],
       "situation": "ekish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-tief.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ekish-spaten",
@@ -4756,7 +4931,12 @@
       ],
       "situation": "ekish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-jaeten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ekish-saemaschine",
@@ -4839,7 +5019,12 @@
       ],
       "situation": "ekish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-keimen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sugorish-bewaesserung",
@@ -5014,7 +5199,12 @@
       ],
       "situation": "sugorish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-aufdrehen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sugorish-zudrehen",
@@ -5039,7 +5229,12 @@
       ],
       "situation": "sugorish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-zudrehen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sugorish-undicht",
@@ -5064,7 +5259,12 @@
       ],
       "situation": "sugorish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-undicht.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sugorish-druck",
@@ -5207,7 +5407,12 @@
       ],
       "situation": "sugorish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-sparen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sugorish-duerre",
@@ -5262,7 +5467,12 @@
       ],
       "situation": "sugorish",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-kein-trinkwasser.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-dala-zucchini",
@@ -5377,7 +5587,12 @@
       ],
       "situation": "dala",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/dala-sich-buecken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-dala-ruecken",
@@ -5642,7 +5857,12 @@
       ],
       "situation": "bog",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/bog-schneiden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-bog-zweig",
@@ -5813,7 +6033,12 @@
       ],
       "situation": "texnika",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/haydovchi-tanken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-texnika-reifen",
@@ -5927,7 +6152,12 @@
       ],
       "situation": "saralash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-sortieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-saralash-groesse",
@@ -6072,7 +6302,12 @@
       ],
       "situation": "ob-havo",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-warm.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-ob-havo-wetterbericht",
@@ -6277,7 +6512,12 @@
       ],
       "situation": "hayvon-sogligi",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-beobachten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-mavsumiy-ish-erntehelfer",
@@ -6475,7 +6715,12 @@
       ],
       "situation": "issiqxona",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-umtopfen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-issiqxona-folie",
@@ -6557,7 +6802,12 @@
       ],
       "situation": "issiqxona",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/issiqxona-spritzen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sut-ferma-milchmenge",
@@ -6612,7 +6862,12 @@
       ],
       "situation": "sut-ferma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sut-ferma-vormelken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sut-ferma-futtertisch",
@@ -6842,7 +7097,12 @@
       ],
       "situation": "ekish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/ekish-flach.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-sugorish-wasserzaehler",
@@ -6987,7 +7247,12 @@
       ],
       "situation": "sugorish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/sugorish-abends.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-mavsum-yoriqnoma-arbeitsschutzunterweisung",
@@ -7192,7 +7457,12 @@
       ],
       "situation": "mavsum-yoriqnoma",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-das-feld-ist-frisch-gespritzt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-mavsum-yoriqnoma-mir-ist-schwindelig",
@@ -7217,7 +7487,12 @@
       ],
       "situation": "mavsum-yoriqnoma",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-mir-ist-schwindelig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-mavsum-yoriqnoma-einarbeitung",
@@ -7512,7 +7787,12 @@
       ],
       "situation": "mavsum-yoriqnoma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-sich-eintragen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-mavsum-yoriqnoma-zuegig",
@@ -7537,7 +7817,12 @@
       ],
       "situation": "mavsum-yoriqnoma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-zuegig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-mavsum-yoriqnoma-unbeschaedigt",
@@ -7562,7 +7847,12 @@
       ],
       "situation": "mavsum-yoriqnoma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/mavsum-yoriqnoma-unbeschaedigt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-hayvon-hisoboti-bestandsbuch",
@@ -7707,7 +7997,12 @@
       ],
       "situation": "hayvon-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-fieber-messen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-hayvon-hisoboti-lahmheit",
@@ -7972,7 +8267,12 @@
       ],
       "situation": "hayvon-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/topshirish-auffaellig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-hayvon-hisoboti-absondern",
@@ -7997,7 +8297,12 @@
       ],
       "situation": "hayvon-hisoboti",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-hisoboti-absondern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-agriculture-hayvon-hisoboti-meldepflicht",

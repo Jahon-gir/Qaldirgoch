@@ -2786,6 +2786,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/ombor-schwer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -2819,6 +2824,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/ombor-einraeumen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3132,6 +3142,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/qurilish-abladen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3207,6 +3222,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yetkazish-liefern.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3651,6 +3671,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yuklash-heben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3685,6 +3710,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yuklash-zerbrechlich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -3920,6 +3950,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/ombor-zaehlen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4073,6 +4108,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/haydovchi-tanken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4107,6 +4147,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yetkazish-klingeln.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4182,6 +4227,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yetkazish-zurueckschicken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4324,6 +4374,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-stapeln.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4358,6 +4413,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yuklash-beladen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4751,6 +4811,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/avtobus-einsteigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4784,6 +4849,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/avtobus-aussteigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -4969,6 +5039,11 @@
       "situation": "avtobus",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/avtobus-bitte-zurueckbleiben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5514,6 +5589,11 @@
       "situation": "avtobus",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/avtobus-bitte-festhalten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -5953,6 +6033,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yuklash-kippen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6151,6 +6236,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/sovuq-yuk-gefroren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6185,6 +6275,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/sovuq-yuk-auftauen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6260,6 +6355,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/sovuq-yuk-frisch.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6294,6 +6394,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/sovuq-yuk-verderben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6518,6 +6623,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-pruefen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6634,6 +6744,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/xavfli-yuk-brennbar.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6668,6 +6783,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/xavfli-yuk-giftig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6702,6 +6822,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/xavfli-yuk-aetzend.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6736,6 +6861,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/xavfli-yuk-explosiv.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6770,6 +6900,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/xavfli-yuk-auslaufen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -6960,6 +7095,11 @@
       "situation": "xavfli-yuk",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/xavfli-yuk-abstand-halten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7035,6 +7175,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-melden.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7229,6 +7374,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/stapler-anheben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7262,6 +7412,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/stapler-absenken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7295,6 +7450,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/stapler-rueckwaerts.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7448,6 +7608,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/stapler-aufladen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7521,6 +7686,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-langsam.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7554,6 +7724,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/stapler-achtung-stapler.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7667,6 +7842,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-kommissionieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7940,6 +8120,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-fehlen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7973,6 +8158,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-vollstaendig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8006,6 +8196,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-verpacken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8632,6 +8827,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-undicht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9058,6 +9258,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/avariya-verletzt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9251,6 +9456,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/avariya-platt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9324,6 +9534,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/avariya-ist-jemand-verletzt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9557,6 +9772,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/ombor-leer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9670,6 +9890,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/haydovchi-einparken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9866,6 +10091,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yetkazish-abgeben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10098,6 +10328,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/yuklash-festziehen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10737,6 +10972,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/sovuq-yuk-kuehl.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11175,6 +11415,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-scannen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11648,6 +11893,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/avariya-abschleppen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11926,6 +12176,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/hisobot-vermerken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12042,6 +12297,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/hisobot-fotografieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12076,6 +12336,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/hisobot-beschaedigt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12233,6 +12498,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/hisobot-ausfuellen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12267,6 +12537,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/care/hisobot-yozish-sachlich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12383,6 +12658,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/hisobot-eingedrueckt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13059,6 +13339,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/mijoz-muzokara-verschieben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13093,6 +13378,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/care/qarindoshlar-vereinbaren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13127,6 +13417,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-sich-entschuldigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13161,6 +13456,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/mijoz-muzokara-erreichbar.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13195,6 +13495,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/mijoz-muzokara-veraergert.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-16); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {

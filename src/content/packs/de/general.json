@@ -7432,6 +7432,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/xavfsizlik-vorsicht.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7463,6 +7468,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/xavfsizlik-achtung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7494,6 +7504,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/xavfsizlik-gefahr.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7715,6 +7730,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/xavfsizlik-rauchen-verboten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -7936,6 +7956,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-vaqti-puenktlich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8212,6 +8237,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kasallik-krank.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8540,6 +8570,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/shartnoma-unterschreiben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8685,6 +8720,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/shartnoma-brutto.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -8708,6 +8748,11 @@
       "situation": "shartnoma",
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/shartnoma-netto.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9233,6 +9278,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/transport-umsteigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -9773,6 +9823,11 @@
       "situation": "xavfsizlik",
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/xavfsizlik-hilfe.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10413,6 +10468,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/berufsschule-lernen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -10558,6 +10618,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/transport-abfahren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11076,6 +11141,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kasallik-gesund.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -11984,6 +12054,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/tanishuv-duzen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12160,6 +12235,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/telefon-anrufen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12191,6 +12271,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/telefon-zurueckrufen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12336,6 +12421,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/telefon-besetzt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12560,6 +12650,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/telefon-erreichen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -12857,6 +12952,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-qidirish-sich-bewerben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13192,6 +13292,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-kaputt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13292,6 +13397,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-melden.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13323,6 +13433,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-bescheid-sagen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13430,6 +13545,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-verlieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13492,6 +13612,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-reparieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13630,6 +13755,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-dringend.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-13); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13737,6 +13867,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/xavfsizlik-zutritt-verboten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -13920,6 +14055,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-vaqti-stempeln.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -14859,6 +14999,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/transport-ausfallen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -15218,6 +15363,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/tanishuv-siezen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -15418,6 +15568,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/telefon-eine-nachricht-hinterlassen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -15708,6 +15863,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-zustaendig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -15777,6 +15937,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-das-ist-gefaehrlich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-14); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -16074,6 +16239,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/majlis-zustimmen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -16105,6 +16275,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/majlis-widersprechen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -16136,6 +16311,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/majlis-einverstanden.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -16167,6 +16347,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/majlis-abstimmen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -16388,6 +16573,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/majlis-ausreden-lassen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-18); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -16695,6 +16885,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/yozma-xabar-mit-freundlichen-gruessen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -16840,6 +17035,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/yozma-xabar-weiterleiten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -16871,6 +17071,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/yozma-xabar-beantworten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -17085,6 +17290,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/yozma-xabar-bestaetigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -17147,6 +17357,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/yozma-xabar-vertraulich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -17178,6 +17393,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/yozma-xabar-oeffnen-sie-keine-unbekannten-anhaenge.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -17361,6 +17581,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kelishmovchilik-ueberzeugen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -17575,6 +17800,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kelishmovchilik-sich-einigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -17827,6 +18057,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kelishmovchilik-beleidigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -17858,6 +18093,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kelishmovchilik-fair.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -17958,6 +18198,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-suhbati-sich-vorstellen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -18210,6 +18455,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-suhbati-zuverlaessig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -18241,6 +18491,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-suhbati-belastbar.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -18500,6 +18755,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-suhbati-befristet.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -18562,6 +18822,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-suhbati-ich-moechte-den-vertrag-erst-in-ruhe-lesen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -18707,6 +18972,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-joyi-qoidalari-einhalten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -19263,6 +19533,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-joyi-qoidalari-erlaubt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -19325,6 +19600,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-joyi-qoidalari-wo-steht-das-genau.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -19546,6 +19826,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/malaka-oshirish-sich-anmelden.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -19950,6 +20235,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/malaka-oshirish-bestehen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -20050,6 +20340,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/malaka-oshirish-kaufen-sie-nie-ein-zertifikat-ohne-pruefung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -20492,6 +20787,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-huquqlari-kostenlos.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -20782,6 +21082,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ish-huquqlari-mein-reisepass-bleibt-bei-mir.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -21110,6 +21415,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/uy-ijara-moebliert.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -21476,6 +21786,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/uy-ijara-zahlen-sie-nie-geld-vor-der-besichtigung.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -21507,6 +21822,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/uy-ijara-kann-ich-bitte-eine-quittung-fuer-die-kaution-bekommen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -22063,6 +22383,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/bank-hujjat-abheben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -22170,6 +22495,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/bank-hujjat-sperren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -22201,6 +22531,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/bank-hujjat-geben-sie-ihre-pin-nie-weiter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-19); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -22422,6 +22757,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/shifokor-untersuchen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -22636,6 +22976,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/shifokor-verschreiben.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -22926,6 +23271,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/shifokor-bei-starken-brustschmerzen-sofort-den-notruf-waehlen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -22957,6 +23307,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/shifokor-nehmen-sie-keine-medikamente-von-anderen-leuten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -24100,6 +24455,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/jamoat-transporti-entwerten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -24428,6 +24788,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/jamoat-transporti-vorsicht-an-der-bahnsteigkante.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -25167,6 +25532,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/pochta-xarid-klicken-sie-nicht-auf-links-in-fremden-sms.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -25868,6 +26238,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/aloqa-shartnoma-unterschreiben-sie-keinen-vertrag-an-der-haustuer.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -26455,6 +26830,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/bosh-vaqt-ermaessigt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -26600,6 +26980,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/bosh-vaqt-schwimmen-sie-nur-an-bewachten-stellen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -27377,6 +27762,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/qoshnilar-lassen-sie-keine-fremden-ins-haus.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-20); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -27446,6 +27836,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/bayramlar-feiern.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -27805,6 +28200,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/bayramlar-wichteln.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -28088,6 +28488,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/bayramlar-nach-der-feier-nicht-betrunken-auto-fahren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -28264,6 +28669,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ob-havo-bewoelkt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -28516,6 +28926,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ob-havo-frieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -28737,6 +29152,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/ob-havo-bei-gewitter-nicht-unter-baeume-stellen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -28844,6 +29264,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/mehmondorchilik-einladen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -29020,6 +29445,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/mehmondorchilik-absagen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -29151,6 +29581,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/mehmondorchilik-probieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -29327,6 +29762,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/mehmondorchilik-sich-bedanken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -29496,6 +29936,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/mehmondorchilik-grillen-sie-nie-in-geschlossenen-raeumen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -29817,6 +30262,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/xizmatlar-kuerzen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -30221,6 +30671,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/xizmatlar-unterschreiben-sie-nichts-bevor-sie-den-preis-kennen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -30808,6 +31263,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/byudjet-kuendigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -30953,6 +31413,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/byudjet-leihen-sie-sich-kein-geld-bei-fremden.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -31578,6 +32043,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/supermarket-vegan.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -31685,6 +32155,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/supermarket-pruefen-sie-bei-einer-allergie-immer-die-zutaten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -31906,6 +32381,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/internet-xavfsizlik-geben-sie-codes-nie-am-telefon-weiter.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -32424,6 +32904,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/internet-xavfsizlik-anzeige-erstatten.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -32790,6 +33275,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/avtomobil-sich-anschnallen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -33163,6 +33653,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/avtomobil-nach-einem-unfall-nie-einfach-wegfahren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-21); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -33384,6 +33879,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/sport-salomatlik-ausschlafen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -33567,6 +34067,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/sport-salomatlik-joggen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -33895,6 +34400,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/sport-salomatlik-heben-sie-schwere-lasten-aus-den-knien.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -33964,6 +34474,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/dorixona-rezeptfrei.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -33995,6 +34510,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/dorixona-verschreibungspflichtig.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -34544,6 +35064,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/dorixona-aufbewahren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -34575,6 +35100,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/dorixona-kann-ich-das-zusammen-mit-meinen-anderen-tabletten-nehmen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -34606,6 +35136,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/dorixona-abgelaufene-medikamente-nicht-mehr-einnehmen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -35048,6 +35583,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/aeroport-lassen-sie-ihr-gepaeck-nie-unbeaufsichtigt.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -35231,6 +35771,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/aeroport-landen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -35331,6 +35876,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/aeroport-nehmen-sie-keine-fremden-koffer-mit.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -36032,6 +36582,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/uy-jihozlash-mehrfachsteckdosen-nie-hintereinander-stecken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -36063,6 +36618,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/uy-jihozlash-schwere-schraenke-an-der-wand-befestigen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -36505,6 +37065,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/til-kursi-buchstabieren.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -36650,6 +37215,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/til-kursi-muendlich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -36681,6 +37251,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/til-kursi-schriftlich.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -36788,6 +37363,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/til-kursi-zahlen-sie-nie-geld-fuer-ein-garantiertes-bestehen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -36971,6 +37551,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kompyuter-speichern.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -37002,6 +37587,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kompyuter-loeschen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -37185,6 +37775,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kompyuter-ausdrucken.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -37216,6 +37811,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kompyuter-einloggen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -37399,6 +37999,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kompyuter-hochladen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -37430,6 +38035,11 @@
       },
       "safety": false,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kompyuter-herunterladen.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     },
     {
@@ -37492,6 +38102,11 @@
       },
       "safety": true,
       "status": "review",
+      "image": {
+        "src": "content/de/img/general/kompyuter-stecken-sie-keinen-fremden-usb-stick-ein.webp",
+        "source": "ai",
+        "checked": false
+      },
       "source": "Claude yozdi (2026-11-22); nemis tili tekshiruvchisi koʻrishi kerak"
     }
   ]

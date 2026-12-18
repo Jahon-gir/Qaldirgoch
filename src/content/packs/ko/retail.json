@@ -284,7 +284,12 @@
       ],
       "situation": "kassa",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-bar.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-kassa-wechselgeld",
@@ -395,7 +400,12 @@
       ],
       "situation": "javon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/bufet-auffuellen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-javon-haltbarkeitsdatum",
@@ -593,7 +603,12 @@
       ],
       "situation": "javon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-ausverkauft.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-mijoz-suchen-sie-etwas",
@@ -863,7 +878,12 @@
       ],
       "situation": "qabul",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-montaj-pruefen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-qabul-menge",
@@ -916,7 +936,12 @@
       ],
       "situation": "qabul",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/hisobot-beschaedigt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-qabul-kuehlregal",
@@ -1201,7 +1226,12 @@
       ],
       "situation": "kassa",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-scannen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-kassa-quittung",
@@ -1428,7 +1458,12 @@
       ],
       "situation": "javon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-hinten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-mijoz-gern-geschehen",
@@ -1529,7 +1564,12 @@
       ],
       "situation": "mijoz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-billig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-mijoz-teuer",
@@ -1553,7 +1593,12 @@
       ],
       "situation": "mijoz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-teuer.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-mijoz-geoeffnet",
@@ -1577,7 +1622,12 @@
       ],
       "situation": "mijoz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-geoeffnet.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-mijoz-geschlossen",
@@ -1601,7 +1651,12 @@
       ],
       "situation": "mijoz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-geschlossen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-qabul-kuehlkette",
@@ -1683,7 +1738,12 @@
       ],
       "situation": "qabul",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-zurueckgeben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-qabul-lager",
@@ -2034,7 +2094,12 @@
       ],
       "situation": "kiyim",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-anprobieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-kiyim-welche-groesse-haben-sie",
@@ -2084,7 +2149,12 @@
       ],
       "situation": "kiyim",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-klein.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-kiyim-gross",
@@ -2109,7 +2179,12 @@
       ],
       "situation": "kiyim",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-gross.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-kiyim-sicherungsetikett",
@@ -2219,7 +2294,12 @@
       ],
       "situation": "kiyim",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/kir-falten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-bolimlar-backware",
@@ -2604,7 +2684,12 @@
       ],
       "situation": "bolimlar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/bolimlar-bio.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-bolimlar-wo-finde-ich-reis",
@@ -2741,7 +2826,12 @@
       ],
       "situation": "tolov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-kontaktlos.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-tolov-geldschein",
@@ -2881,7 +2971,12 @@
       ],
       "situation": "tolov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-stornieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-tolov-kassenabschluss",
@@ -2934,7 +3029,12 @@
       ],
       "situation": "tolov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/tolov-abrechnen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-tolov-falschgeld",
@@ -3204,7 +3304,12 @@
       ],
       "situation": "xavfsizlik",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/agriculture/hayvon-sogligi-beobachten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-xavfsizlik-verdaechtig",
@@ -3228,7 +3333,12 @@
       ],
       "situation": "xavfsizlik",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-verdaechtig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-xavfsizlik-tasche",
@@ -3339,7 +3449,12 @@
       ],
       "situation": "xavfsizlik",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-bleiben-sie-ruhig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-xavfsizlik-ich-hole-den-marktleiter",
@@ -3706,7 +3821,12 @@
       ],
       "situation": "non",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-frisch.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-non-von-gestern",
@@ -3730,7 +3850,12 @@
       ],
       "situation": "non",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-von-gestern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-non-schneiden",
@@ -3754,7 +3879,12 @@
       ],
       "situation": "non",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-schneiden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-non-brotschneidemaschine",
@@ -3884,7 +4014,12 @@
       ],
       "situation": "non",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-glutenfrei.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-inventarizatsiya-inventur",
@@ -3939,7 +4074,12 @@
       ],
       "situation": "inventarizatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/ombor-zaehlen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-inventarizatsiya-bestand",
@@ -4114,7 +4254,12 @@
       ],
       "situation": "inventarizatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/terish-fehlen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-inventarizatsiya-differenz",
@@ -4169,7 +4314,12 @@
       ],
       "situation": "inventarizatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/topshirish-eintragen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-inventarizatsiya-schwund",
@@ -4224,7 +4374,12 @@
       ],
       "situation": "inventarizatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-nachbestellen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-inventarizatsiya-trittleiter",
@@ -4309,7 +4464,12 @@
       ],
       "situation": "inventarizatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/inventarizatsiya-doppelt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-reklamatsiya-beschwerde",
@@ -4394,7 +4554,12 @@
       ],
       "situation": "reklamatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-defekt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-reklamatsiya-kaufbeleg",
@@ -4534,7 +4699,12 @@
       ],
       "situation": "reklamatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-unbenutzt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-reklamatsiya-frist",
@@ -4589,7 +4759,12 @@
       ],
       "situation": "reklamatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-ersetzen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-reklamatsiya-gutschrift",
@@ -4644,7 +4819,12 @@
       ],
       "situation": "reklamatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-unfreundlich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-reklamatsiya-sich-entschuldigen",
@@ -4669,7 +4849,12 @@
       ],
       "situation": "reklamatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/shikoyat-sich-entschuldigen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-reklamatsiya-einen-moment-ich-frage-nach",
@@ -4779,7 +4964,12 @@
       ],
       "situation": "ochish-yopish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/ochish-yopish-aufschliessen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-ochish-yopish-abschliessen",
@@ -4804,7 +4994,12 @@
       ],
       "situation": "ochish-yopish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ofis-abschliessen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-ochish-yopish-schluessel",
@@ -4919,7 +5114,12 @@
       ],
       "situation": "ochish-yopish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-einschalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-ochish-yopish-ausschalten",
@@ -4944,7 +5144,12 @@
       ],
       "situation": "ochish-yopish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-ausschalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-ochish-yopish-ladenschluss",
@@ -5284,7 +5489,12 @@
       ],
       "situation": "kassa",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kassa-wiegen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-javon-vorne",
@@ -5308,7 +5518,12 @@
       ],
       "situation": "javon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-vorne.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-javon-einraeumen",
@@ -5332,7 +5547,12 @@
       ],
       "situation": "javon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/ombor-einraeumen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-javon-flasche",
@@ -5385,7 +5605,12 @@
       ],
       "situation": "javon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/javon-oben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-javon-leer",
@@ -5409,7 +5634,12 @@
       ],
       "situation": "javon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/ombor-leer.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-mijoz-kann-ich-ihnen-helfen",
@@ -5650,7 +5880,12 @@
       ],
       "situation": "qabul",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/qabul-auspacken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-qabul-kuehlraum",
@@ -5764,7 +5999,12 @@
       ],
       "situation": "kiyim",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-eng.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-kiyim-socke",
@@ -5819,7 +6059,12 @@
       ],
       "situation": "kiyim",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/kiyim-passen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-bolimlar-ei",
@@ -6162,7 +6407,12 @@
       ],
       "situation": "xavfsizlik",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-fassen-sie-das-nicht-an.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-xavfsizlik-sicherheitsdienst",
@@ -6215,7 +6465,12 @@
       ],
       "situation": "xavfsizlik",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/xavfsizlik-bringen-sie-sich-nicht-in-gefahr.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-xavfsizlik-pfuetze",
@@ -6297,7 +6552,12 @@
       ],
       "situation": "non",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-warm.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-non-backofen",
@@ -6379,7 +6639,12 @@
       ],
       "situation": "non",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/non-einpacken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-inventarizatsiya-abhaken",
@@ -6404,7 +6669,12 @@
       ],
       "situation": "inventarizatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/cleaning/ish-tartibi-abhaken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-inventarizatsiya-mindestmenge",
@@ -6459,7 +6729,12 @@
       ],
       "situation": "inventarizatsiya",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/gigiyena-abgelaufen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-inventarizatsiya-ergebnis",
@@ -6654,7 +6929,12 @@
       ],
       "situation": "reklamatsiya",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/reklamatsiya-umtauschen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-ochish-yopish-kontrollieren",
@@ -6679,7 +6959,12 @@
       ],
       "situation": "ochish-yopish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-kontrollieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-ochish-yopish-hintertuer",
@@ -6939,7 +7224,12 @@
       ],
       "situation": "mijoz-maslahat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/retail/mijoz-maslahat-vergleichen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-mijoz-maslahat-qualitaet",
@@ -7024,7 +7314,12 @@
       ],
       "situation": "mijoz-maslahat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ehtiyot-vorraetig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-mijoz-maslahat-bestellung",
@@ -7474,7 +7769,12 @@
       ],
       "situation": "shikoyat-hal",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/logistics/mijoz-muzokara-veraergert.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-shikoyat-hal-darf-ich-mir-das-geraet-kurz-ansehen",
@@ -7839,7 +8139,12 @@
       ],
       "situation": "shikoyat-hal",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/hisobot-yozish-sachlich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-retail-shikoyat-hal-wir-finden-eine-loesung",

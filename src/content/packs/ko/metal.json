@@ -334,7 +334,12 @@
       ],
       "situation": "payvand",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-schleifen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-payvand-bohren",
@@ -359,7 +364,12 @@
       ],
       "situation": "payvand",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/yogoch-bohren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-payvand-vorsicht-funken",
@@ -384,7 +394,12 @@
       ],
       "situation": "payvand",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/payvand-vorsicht-funken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ustaxona-auto",
@@ -611,7 +626,12 @@
       ],
       "situation": "ustaxona",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/general/muammo-reparieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-metallbau-blech",
@@ -809,7 +829,12 @@
       ],
       "situation": "metallbau",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/metallbau-trennen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-metallbau-gehoerschutz",
@@ -1036,7 +1061,12 @@
       ],
       "situation": "nosozlik",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/nosozlik-wechseln.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-nosozlik-probefahrt",
@@ -1150,7 +1180,12 @@
       ],
       "situation": "payvand",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/isitish-heiss.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-payvand-rauch",
@@ -1763,7 +1798,12 @@
       ],
       "situation": "dastgoh",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/olchov-genau.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-kuzov-karosserie",
@@ -1968,7 +2008,12 @@
       ],
       "situation": "kuzov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/kuzov-lackieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-kuzov-atemschutzmaske",
@@ -2143,7 +2188,12 @@
       ],
       "situation": "dastgoh",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/dastgoh-einspannen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-dastgoh-schutzbrille",
@@ -2198,7 +2248,12 @@
       ],
       "situation": "dastgoh",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/dastgoh-keine-handschuhe-an-der-drehmaschine.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-kuzov-schleifpapier",
@@ -2313,7 +2368,12 @@
       ],
       "situation": "kuzov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/kuzov-abkleben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-kuzov-lackierkabine",
@@ -2662,7 +2722,12 @@
       ],
       "situation": "metallbau",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/metallbau-montieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-nosozlik-diagnosegeraet",
@@ -2860,7 +2925,12 @@
       ],
       "situation": "elektromobil",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-laden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-elektromobil-ladekabel",
@@ -2913,7 +2983,12 @@
       ],
       "situation": "elektromobil",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/elektr-spannungsfrei.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-elektromobil-freischalten",
@@ -2937,7 +3012,12 @@
       ],
       "situation": "elektromobil",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-freischalten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-elektromobil-isolierhandschuh",
@@ -3019,7 +3099,12 @@
       ],
       "situation": "elektromobil",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-nicht-beruehren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-elektromobil-orange",
@@ -3043,7 +3128,12 @@
       ],
       "situation": "elektromobil",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-orange.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-elektromobil-reichweite",
@@ -3509,7 +3599,12 @@
       ],
       "situation": "sifat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/sifat-in-ordnung.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-sifat-messung",
@@ -3564,7 +3659,12 @@
       ],
       "situation": "sifat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/allergen-kennzeichnen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-sifat-freigeben",
@@ -3589,7 +3689,12 @@
       ],
       "situation": "sifat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/sifat-freigeben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-chizma-massstab",
@@ -4018,7 +4123,12 @@
       ],
       "situation": "chizma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/chizma-symmetrisch.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-chizma-welches-mass-gilt",
@@ -4249,7 +4359,12 @@
       ],
       "situation": "cnc",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/cnc-nicht-in-die-laufende-maschine-greifen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-cnc-kuehlschmierstoff",
@@ -4394,7 +4509,12 @@
       ],
       "situation": "cnc",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/cnc-starten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-cnc-stoppen",
@@ -4419,7 +4539,12 @@
       ],
       "situation": "cnc",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/cnc-stoppen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-cnc-werkzeugwechsel",
@@ -4722,7 +4847,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/olchov-kalibrieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-olchov-messgeraet",
@@ -4779,7 +4909,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/olchov-ablesen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-olchov-wert",
@@ -4929,7 +5064,12 @@
       ],
       "situation": "olchov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/olchov-nachmessen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ehtiyot-teilelager",
@@ -5134,7 +5274,12 @@
       ],
       "situation": "ehtiyot",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/xizmat-bestellen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ehtiyot-bremsbelag",
@@ -5219,7 +5364,12 @@
       ],
       "situation": "ehtiyot",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ehtiyot-vorraetig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ehtiyot-lieferzeit",
@@ -5514,7 +5664,12 @@
       ],
       "situation": "payvand",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/payvand-heften.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ustaxona-kofferraum",
@@ -5770,7 +5925,12 @@
       ],
       "situation": "metallbau",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/metallbau-schweissen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-metallbau-traeger",
@@ -5852,7 +6012,12 @@
       ],
       "situation": "nosozlik",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/nosozlik-quietschen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-nosozlik-leerlauf",
@@ -5934,7 +6099,12 @@
       ],
       "situation": "nosozlik",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/santexnika-undicht.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-dastgoh-spannfutter",
@@ -6049,7 +6219,12 @@
       ],
       "situation": "dastgoh",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/dastgoh-entgraten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-dastgoh-lange-haare-zusammenbinden",
@@ -6074,7 +6249,12 @@
       ],
       "situation": "dastgoh",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/dastgoh-lange-haare-zusammenbinden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-kuzov-grundierung",
@@ -6129,7 +6309,12 @@
       ],
       "situation": "kuzov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/idish-polieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-kuzov-spritzpistole",
@@ -6214,7 +6399,12 @@
       ],
       "situation": "kuzov",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/technical/boyoq-plitka-trocknen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-elektromobil-ladestecker",
@@ -6354,7 +6544,12 @@
       ],
       "situation": "elektromobil",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/elektromobil-gegen-wiedereinschalten-sichern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-sifat-grat",
@@ -6469,7 +6664,12 @@
       ],
       "situation": "sifat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/sifat-fehlerhaft.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-sifat-reklamation",
@@ -6618,7 +6818,12 @@
       ],
       "situation": "chizma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/chizma-verdeckt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-chizma-werkstoff",
@@ -6704,7 +6909,12 @@
       ],
       "situation": "cnc",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/cnc-einrichten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-cnc-werkzeugbruch",
@@ -7064,7 +7274,12 @@
       ],
       "situation": "ehtiyot",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/hospitality/jamoa-rejasi-nachbestellen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ehtiyot-ausgeben",
@@ -7089,7 +7304,12 @@
       ],
       "situation": "ehtiyot",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ehtiyot-ausgeben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ish-hisoboti-arbeitsbericht",
@@ -7239,7 +7459,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-dokumentieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ish-hisoboti-schichtfuehrer",
@@ -7420,7 +7645,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-unterbrechen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ish-hisoboti-die-maschine-ist-ausser-betrieb",
@@ -7446,7 +7676,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-die-maschine-ist-ausser-betrieb.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ish-hisoboti-wartung",
@@ -7627,7 +7862,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-nachvollziehbar.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-ish-hisoboti-was-ist-noch-offen",
@@ -7679,7 +7919,12 @@
       ],
       "situation": "ish-hisoboti",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/ish-hisoboti-die-teile-sind-gesperrt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-mijoz-maslahat-garantie",
@@ -7994,7 +8239,12 @@
       ],
       "situation": "mijoz-maslahat",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/mijoz-maslahat-verkehrssicher.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-mijoz-maslahat-verschlissen",
@@ -8018,7 +8268,12 @@
       ],
       "situation": "mijoz-maslahat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/mijoz-maslahat-verschlissen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-mijoz-maslahat-rueckrufaktion",
@@ -8633,7 +8888,12 @@
       ],
       "situation": "xavfsizlik-yoriqnoma",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/xavfsizlik-yoriqnoma-nicht-unter-schwebende-lasten-treten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-xavfsizlik-yoriqnoma-arbeitssicherheit",
@@ -8783,7 +9043,12 @@
       ],
       "situation": "xavfsizlik-yoriqnoma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/xavfsizlik-yoriqnoma-verpflichtend.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-xavfsizlik-yoriqnoma-vorschriftsmaessig",
@@ -8809,7 +9074,12 @@
       ],
       "situation": "xavfsizlik-yoriqnoma",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/xavfsizlik-yoriqnoma-vorschriftsmaessig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-metal-xavfsizlik-yoriqnoma-was-mache-ich-im-notfall",
@@ -8835,7 +9105,12 @@
       ],
       "situation": "xavfsizlik-yoriqnoma",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/metal/xavfsizlik-yoriqnoma-was-mache-ich-im-notfall.webp",
+        "source": "ai",
+        "checked": false
+      }
     }
   ]
 }
