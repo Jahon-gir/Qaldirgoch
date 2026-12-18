@@ -274,7 +274,12 @@
       ],
       "situation": "parvarish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/parvarish-waschen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-parvarish-handtuch",
@@ -739,7 +744,12 @@
       ],
       "situation": "ovqat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/ovqat-trinken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-ovqat-becher",
@@ -934,7 +944,12 @@
       ],
       "situation": "harakat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-aufstehen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-harakat-setzen-sie-sich-bitte",
@@ -1014,7 +1029,12 @@
       ],
       "situation": "harakat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-langsam.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-harakat-halten-sie-sich-fest",
@@ -1039,7 +1059,12 @@
       ],
       "situation": "harakat",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-halten-sie-sich-fest.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-harakat-sturz",
@@ -1389,7 +1414,12 @@
       ],
       "situation": "kiyinish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/kiyinish-anziehen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-kiyinish-ausziehen",
@@ -1414,7 +1444,12 @@
       ],
       "situation": "kiyinish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/kiyinish-ausziehen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-kiyinish-hemd",
@@ -1709,7 +1744,12 @@
       ],
       "situation": "parvarish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/parvarish-duschen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-olchash-wunde",
@@ -1974,7 +2014,12 @@
       ],
       "situation": "harakat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-gehen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-harakat-treppe",
@@ -2059,7 +2104,12 @@
       ],
       "situation": "harakat",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-vorsicht-stufe.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-tana-auge",
@@ -2624,7 +2674,12 @@
       ],
       "situation": "harakat",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-langsam-aufstehen-bitte.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-tana-nase",
@@ -2886,7 +2941,12 @@
       ],
       "situation": "gigiyena",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-desinfizieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-gigiyena-mundschutz",
@@ -3026,7 +3086,12 @@
       ],
       "situation": "gigiyena",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-ansteckend.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-gigiyena-bettwaesche",
@@ -3079,7 +3144,12 @@
       ],
       "situation": "gigiyena",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-wechseln.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-gigiyena-muellsack",
@@ -3161,7 +3231,12 @@
       ],
       "situation": "gigiyena",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-sauber.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-gigiyena-schmutzig",
@@ -3185,7 +3260,12 @@
       ],
       "situation": "gigiyena",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/gigiyena-schmutzig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-gigiyena-haendedesinfektion",
@@ -3392,7 +3472,12 @@
       ],
       "situation": "muloqot",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/muloqot-muede.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-muloqot-traurig",
@@ -3416,7 +3501,12 @@
       ],
       "situation": "muloqot",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/muloqot-traurig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-muloqot-verwirrt",
@@ -3440,7 +3530,12 @@
       ],
       "situation": "muloqot",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/muloqot-verwirrt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-muloqot-beruhigen",
@@ -3464,7 +3559,12 @@
       ],
       "situation": "muloqot",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/muloqot-beruhigen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-muloqot-pflegekraft",
@@ -3719,7 +3819,12 @@
       ],
       "situation": "dori",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-einnehmen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-dori-schlucken",
@@ -3744,7 +3849,12 @@
       ],
       "situation": "dori",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-schlucken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-dori-vor-dem-essen",
@@ -3769,7 +3879,12 @@
       ],
       "situation": "dori",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-vor-dem-essen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-dori-nach-dem-essen",
@@ -3794,7 +3909,12 @@
       ],
       "situation": "dori",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-nach-dem-essen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-dori-nuechtern",
@@ -3819,7 +3939,12 @@
       ],
       "situation": "dori",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-nuechtern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-dori-nebenwirkung",
@@ -3994,7 +4119,12 @@
       ],
       "situation": "dori",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-kontrollieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-dori-packung",
@@ -4139,7 +4269,12 @@
       ],
       "situation": "topshirish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/topshirish-berichten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-topshirish-eintragen",
@@ -4164,7 +4299,12 @@
       ],
       "situation": "topshirish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/topshirish-eintragen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-topshirish-bericht",
@@ -4249,7 +4389,12 @@
       ],
       "situation": "topshirish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/topshirish-auffaellig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-topshirish-unruhig",
@@ -4274,7 +4419,12 @@
       ],
       "situation": "topshirish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/topshirish-unruhig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-topshirish-stabil",
@@ -4299,7 +4449,12 @@
       ],
       "situation": "topshirish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/topshirish-stabil.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-topshirish-besonderheit",
@@ -4469,7 +4624,12 @@
       ],
       "situation": "favqulodda",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/favqulodda-bewusstlos.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-favqulodda-atmung",
@@ -4554,7 +4714,12 @@
       ],
       "situation": "favqulodda",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/favqulodda-stabile-seitenlage.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-favqulodda-hilfe-holen",
@@ -4579,7 +4744,12 @@
       ],
       "situation": "favqulodda",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/favqulodda-hilfe-holen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-favqulodda-bluten",
@@ -4604,7 +4774,12 @@
       ],
       "situation": "favqulodda",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/favqulodda-bluten.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-favqulodda-blutung",
@@ -4689,7 +4864,12 @@
       ],
       "situation": "favqulodda",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/favqulodda-bleiben-sie-liegen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-favqulodda-defibrillator",
@@ -4774,7 +4954,12 @@
       ],
       "situation": "favqulodda",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/favqulodda-rufen-sie-den-notarzt.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-favqulodda-ich-bin-bei-ihnen",
@@ -4824,7 +5009,12 @@
       ],
       "situation": "favqulodda",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/favqulodda-blass.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-favqulodda-koennen-sie-mich-hoeren",
@@ -4849,7 +5039,12 @@
       ],
       "situation": "favqulodda",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/favqulodda-koennen-sie-mich-hoeren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-demenz-demenz",
@@ -4904,7 +5099,12 @@
       ],
       "situation": "demenz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/demenz-vergesslich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-demenz-sich-erinnern",
@@ -4929,7 +5129,12 @@
       ],
       "situation": "demenz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/demenz-sich-erinnern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-demenz-erinnerung",
@@ -5119,7 +5324,12 @@
       ],
       "situation": "demenz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/demenz-aengstlich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-demenz-wiederholen",
@@ -5144,7 +5354,12 @@
       ],
       "situation": "demenz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/demenz-wiederholen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-demenz-beschaeftigung",
@@ -5199,7 +5414,12 @@
       ],
       "situation": "demenz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/demenz-singen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-demenz-weglaufen",
@@ -5224,7 +5444,12 @@
       ],
       "situation": "demenz",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/demenz-weglaufen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-demenz-orientierung",
@@ -5279,7 +5504,12 @@
       ],
       "situation": "parvarish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/parvarish-rasieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-parvarish-zahnprothese",
@@ -5419,7 +5649,12 @@
       ],
       "situation": "olchash",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/olchash-messen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-olchash-gewicht",
@@ -5624,7 +5859,12 @@
       ],
       "situation": "ovqat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/ovqat-pueriert.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-ovqat-sich-verschlucken",
@@ -5649,7 +5889,12 @@
       ],
       "situation": "ovqat",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/ovqat-sich-verschlucken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-ovqat-schmeckt-es-ihnen",
@@ -5729,7 +5974,12 @@
       ],
       "situation": "harakat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-umlagern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-harakat-haltegriff",
@@ -5814,7 +6064,12 @@
       ],
       "situation": "harakat",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/harakat-sich-hinlegen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-tana-hals",
@@ -6374,7 +6629,12 @@
       ],
       "situation": "muloqot",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/muloqot-einsam.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-muloqot-zuhoeren",
@@ -6399,7 +6659,12 @@
       ],
       "situation": "muloqot",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/muloqot-zuhoeren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-dori-zerkleinern",
@@ -6424,7 +6689,12 @@
       ],
       "situation": "dori",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-zerkleinern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-dori-tablettenbox",
@@ -6509,7 +6779,12 @@
       ],
       "situation": "dori",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/dori-verabreichen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-dori-einnahme",
@@ -6679,7 +6954,12 @@
       ],
       "situation": "topshirish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/topshirish-weitergeben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-favqulodda-herzinfarkt",
@@ -6734,7 +7014,12 @@
       ],
       "situation": "favqulodda",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/favqulodda-er-atmet-nicht.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-favqulodda-notrufknopf",
@@ -6939,7 +7224,12 @@
       ],
       "situation": "demenz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/demenz-suchen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-demenz-ablenken",
@@ -6964,7 +7254,12 @@
       ],
       "situation": "demenz",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/demenz-ablenken.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-hisobot-yozish-pflegebericht",
@@ -7079,7 +7374,12 @@
       ],
       "situation": "hisobot-yozish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/hisobot-yozish-sachlich.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-hisobot-yozish-mobilitaet",
@@ -7164,7 +7464,12 @@
       ],
       "situation": "hisobot-yozish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/hisobot-yozish-ablehnen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-hisobot-yozish-roetung",
@@ -7339,7 +7644,12 @@
       ],
       "situation": "hisobot-yozish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/hisobot-yozish-beschreiben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-hisobot-yozish-handzeichen",
@@ -7484,7 +7794,12 @@
       ],
       "situation": "hisobot-yozish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/hisobot-yozish-nachtragen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-hisobot-yozish-ich-habe-es-dokumentiert",
@@ -7744,7 +8059,12 @@
       ],
       "situation": "shifokor-telefon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/shifokor-telefon-sich-verschlechtern.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-shifokor-telefon-sauerstoffsaettigung",
@@ -7799,7 +8119,12 @@
       ],
       "situation": "shifokor-telefon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/shifokor-telefon-erhoeht.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-shifokor-telefon-diagnose",
@@ -8024,7 +8349,12 @@
       ],
       "situation": "shifokor-telefon",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/shifokor-telefon-ich-wiederhole-zur-sicherheit.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-shifokor-telefon-schlaefrig",
@@ -8049,7 +8379,12 @@
       ],
       "situation": "shifokor-telefon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/shifokor-telefon-schlaefrig.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-shifokor-telefon-atemnot",
@@ -8104,7 +8439,12 @@
       ],
       "situation": "shifokor-telefon",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/shifokor-telefon-notieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-qarindoshlar-schweigepflicht",
@@ -8399,7 +8739,12 @@
       ],
       "situation": "qarindoshlar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/qarindoshlar-sich-beschweren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-qarindoshlar-heimleitung",
@@ -8454,7 +8799,12 @@
       ],
       "situation": "qarindoshlar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/qarindoshlar-vereinbaren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-qarindoshlar-gespraech",
@@ -8569,7 +8919,12 @@
       ],
       "situation": "qarindoshlar",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/qarindoshlar-respektieren.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-qarindoshlar-dazu-darf-ich-leider-nichts-sagen",
@@ -8879,7 +9234,12 @@
       ],
       "situation": "yara-parvarish",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/yara-parvarish-steril.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-yara-parvarish-pinzette",
@@ -9114,7 +9474,12 @@
       ],
       "situation": "yara-parvarish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/yara-parvarish-naessen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-yara-parvarish-sich-entzuenden",
@@ -9139,7 +9504,12 @@
       ],
       "situation": "yara-parvarish",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/yara-parvarish-sich-entzuenden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-yara-parvarish-wundspuelloesung",
@@ -9694,7 +10064,12 @@
       ],
       "situation": "qabul-chiqish",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/qabul-chiqish-einschaetzen.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-qabul-chiqish-weiterversorgung",
@@ -9834,7 +10209,12 @@
       ],
       "situation": "qabul-chiqish",
       "safety": true,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/qabul-chiqish-haben-sie-allergien.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-palliativ-palliativpflege",
@@ -10009,7 +10389,12 @@
       ],
       "situation": "palliativ",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/palliativ-bequem.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-palliativ-seelsorger",
@@ -10094,7 +10479,12 @@
       ],
       "situation": "palliativ",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/palliativ-sterben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-palliativ-naehe",
@@ -10324,7 +10714,12 @@
       ],
       "situation": "palliativ",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/palliativ-verstorben.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-palliativ-sich-verabschieden",
@@ -10349,7 +10744,12 @@
       ],
       "situation": "palliativ",
       "safety": false,
-      "status": "review"
+      "status": "review",
+      "image": {
+        "src": "content/de/img/care/palliativ-sich-verabschieden.webp",
+        "source": "ai",
+        "checked": false
+      }
     },
     {
       "id": "ko-care-palliativ-mein-herzliches-beileid",
