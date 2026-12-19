@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest'
 import { lessonWordIds } from './words'
 
 vi.unmock('../content/german/packs')
-const { ALL_RESULT_IDS, ALL_WORD_IDS, COURSES } = await import('./registry')
+const { ALL_RESULT_IDS, ALL_WORD_IDS, COURSES } = await import('./allCourses')
 const ids = await import('./ids')
 
 describe('ids.gen.json (ishga tushishdagi id nusxasi)', () => {

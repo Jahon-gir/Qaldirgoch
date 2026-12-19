@@ -9,7 +9,8 @@ import { sanitizeWords } from '../german/srs'
 import { normalizeVocabFront, PROFILE_SCHEMA_VERSION, type Profile } from '../profile/questions'
 import { normalizeProfile } from '../profile/sync'
 import { DE_COURSE } from './de'
-import { ALL_RESULT_IDS, ALL_WORD_IDS, COURSES, courseIdOfLesson, courseIdOfWord, courseOf, resultIdsOf, unionResultIds, unionWordIds, wordIdsOf } from './registry'
+import { ALL_RESULT_IDS, ALL_WORD_IDS, COURSES } from './allCourses'
+import { courseIdOfLesson, courseIdOfWord, courseOf, loadCourse, resultIdsOf, unionResultIds, unionWordIds, wordIdsOf } from './registry'
 import type { Course } from './types'
 import { buildVocab, slugErrors, wordId } from './words'
 import { makeCourse } from './course'
@@ -88,9 +89,10 @@ describe("nemis kursi: id'lar oʻzgarmagan", () => {
 })
 
 describe('reyestr', () => {
-  it('reyestrda de va ko', () => {
+  it('reyestrda de va ko; koreys kursi alohida yuklanadi', async () => {
     expect(COURSES.map((c) => c.id)).toEqual(['de', 'ko'])
     expect(courseOf('de')).toBe(DE_COURSE)
+    expect((await loadCourse('ko')).id).toBe('ko')
     expect(courseOf('ko').id).toBe('ko')
   })
   it('kurs prefiksi boʻyicha aniqlanadi', () => {

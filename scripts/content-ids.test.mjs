@@ -10,7 +10,7 @@ vi.unmock('../src/content/german/packs')
 
 describe.skipIf(!process.env.UPDATE_CONTENT_IDS)('ids.gen.json', () => {
   it('yangilash', async () => {
-    const { ALL_RESULT_IDS, COURSES } = await import('../src/lang/registry')
+    const { ALL_RESULT_IDS, COURSES } = await import('../src/lang/allCourses')
     const { lessonWordIds } = await import('../src/lang/words')
     // Ixcham shakl (0.29.1): modul → { dars qoʻshimchasi → "slug slug …" }; natija id'lari = shu darslar + `extra`
     const modules = {}

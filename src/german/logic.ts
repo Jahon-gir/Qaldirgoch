@@ -1,5 +1,5 @@
-import { LESSONS, MODULES, type ChoiceExercise, type DialogExercise, type Direction, type Exercise, type Lesson, type MatchExercise, type Module, type SyllableExercise } from '../content/german'
-import { COURSES } from '../lang/registry'
+import { LESSONS, LEVELS, MODULES, type ChoiceExercise, type DialogExercise, type Direction, type Exercise, type Lesson, type MatchExercise, type Module, type SyllableExercise } from '../content/german'
+import { KO_LEVELS } from '../content/korean/levels'
 import type { Results } from './results'
 
 /* Yoʻnalish (direction.ts) va natijalar (results.ts) yengil modullarda — ilova ishga tushganda butun kurs kerak boʻlmasin (0.28.0). */
@@ -9,7 +9,8 @@ export * from './results'
 /* ---------- Kontent tanlash ---------- */
 
 /** Daraja tartibi (kurs ichidagi oʻrni: A1 < A2 < B1, ko-H < ko-T1 < ko-T2); notanish daraja id'si — oxirida. */
-const LEVEL_ORDER: Record<string, number> = Object.fromEntries(COURSES.flatMap((c) => c.levels.map((lv, i) => [lv.id, i])))
+// Darajalar tartibi: yengil roʻyxatlardan (koreys paketlarini yuklamaslik uchun registry ishlatilmaydi)
+const LEVEL_ORDER: Record<string, number> = Object.fromEntries([[...LEVELS] as string[], KO_LEVELS.map((lv) => lv.id) as string[]].flatMap((ids) => ids.map((id, i) => [id, i])))
 const levelOrder = (level: string) => LEVEL_ORDER[level] ?? Number.MAX_SAFE_INTEGER
 
 /** Umumiy modullar hammaga, kasbiy modullar faqat oʻz yoʻnalishiga. Daraja va tartib boʻyicha. */

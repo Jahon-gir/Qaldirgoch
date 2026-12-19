@@ -39,7 +39,12 @@ const ProgramGuideRoute = lazyPage(() => import('./pages/countries/routes').then
 const ProgramRoute = lazyPage(() => import('./pages/countries/routes').then((m) => ({ default: m.ProgramRoute })))
 const StepRoute = lazyPage(() => import('./pages/countries/routes').then((m) => ({ default: m.StepRoute })))
 /* Kurs qatlami ham alohida: nemis paketlari (~2,3 MB) faqat til sahifasi ochilganda yuklanadi, bosh ekranni kutdirmaydi (0.28.0). */
-const CourseScope = lazyPage(() => import('./lang/CourseContext').then((m) => ({ default: m.CourseScope })))
+const DeScope = lazyPage(() => import('./lang/CourseContext').then((m) => ({ default: () => <m.CourseScope id="de" /> })))
+/* Koreys kursi oʻz boʻlagida: paketlari faqat koreys sahifasi ochilganda yuklanadi (0.34.1). */
+const KoScope = lazyPage(() => import('./lang/CourseContext').then(async (m) => {
+  await m.loadCourse('ko')
+  return { default: () => <m.CourseScope id="ko" /> }
+}))
 
 /** Onboarding tugamagan boʻlsa — avval u. */
 function RequireOnboarding({ bare = false }: { bare?: boolean }) {
@@ -80,9 +85,14 @@ function useBooting() {
  * Ishga tushishni kutdirmaydi (0.28.0); testlarda kerak emas (sahifalar oldindan yuklanadi).
  */
 function usePrefetchCourse() {
+  const { activeCourse } = useProfile()
   useEffect(() => {
     if (import.meta.env.MODE === 'test') return
-    const run = () => void CourseScope.preload().catch(() => {})
+    // Sekin internet (2G/3G) yoki trafik tejash rejimida oldindan yuklamaymiz: kurs faqat "Til" ochilganda olinadi
+    const conn = (navigator as Navigator & { connection?: { effectiveType?: string; saveData?: boolean } }).connection
+    if (conn && (conn.saveData || /(^|-)(2g|3g)$/.test(conn.effectiveType ?? ''))) return
+    // Faqat foydalanuvchi oxirgi ochgan kurs oldindan yuklanadi (ikkalasi emas): sekin internetda kanal band boʻlib qolmasin
+    const run = () => void (activeCourse === 'ko' ? KoScope : DeScope).preload().catch(() => {})
     // Eski brauzerlarda (Safari) requestIdleCallback yoʻq — oddiy kechiktirish
     const w = window as Partial<Window> & Window
     if (w.requestIdleCallback && w.cancelIdleCallback) {
@@ -91,7 +101,7 @@ function usePrefetchCourse() {
     }
     const id = window.setTimeout(run, 1000)
     return () => window.clearTimeout(id)
-  }, [])
+  }, [activeCourse])
 }
 
 /** Marshrutlar (testda MemoryRouter ichida ham ishlatiladi). */
@@ -112,13 +122,13 @@ export function AppRoutes() {
         <Route path="yol/*" element={<Navigate to="/yol" replace />} />
         {/* /til — har safar til tanlash; kurs ekranlari: /til/de (nemischa ichki manzillar avvalgidek), /til/ko/... */}
         <Route path="til" element={<LanguagePicker />} />
-        <Route element={<CourseScope id="de" />}>
+        <Route element={<DeScope />}>
           <Route path="til/de" element={<Language />} />
           <Route path="til/modul/:moduleId" element={<ModulePage />} />
           <Route path="til/kasblar" element={<Professions />} />
           <Route path="til/kasblar/:soha" element={<ProfessionModules />} />
         </Route>
-        <Route element={<CourseScope id="ko" />}>
+        <Route element={<KoScope />}>
           <Route path="til/ko" element={<Language />} />
           <Route path="til/ko/modul/:moduleId" element={<ModulePage />} />
           <Route path="til/ko/kasblar" element={<Professions />} />
@@ -137,14 +147,14 @@ export function AppRoutes() {
       {/* Dars, takrorlash va lugʻat ekranlari pastki menyusiz */}
       <Route element={<RequireOnboarding bare />}>
         <Route path="ai" element={<Assistant />} />
-        <Route element={<CourseScope id="de" />}>
+        <Route element={<DeScope />}>
           <Route path="til/dars/:lessonId" element={<LessonPage />} />
           <Route path="til/takrorlash" element={<ReviewPage />} />
           <Route path="til/lugat" element={<VocabPage />} />
           <Route path="til/lugat/:lessonId" element={<VocabLessonPage />} />
           <Route path="til/test/:scope" element={<FinalTestPage />} />
         </Route>
-        <Route element={<CourseScope id="ko" />}>
+        <Route element={<KoScope />}>
           <Route path="til/ko/dars/:lessonId" element={<LessonPage />} />
           <Route path="til/ko/takrorlash" element={<ReviewPage />} />
           <Route path="til/ko/lugat" element={<VocabPage />} />

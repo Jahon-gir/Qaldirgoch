@@ -8,7 +8,7 @@ import { levelProgress, nextUnfinished, type Results } from '../german/logic'
 import { useDirection } from '../german/useDirection'
 import { LANGUAGE_CATALOG, type CatalogItem } from '../lang/catalog'
 import { coursePaths } from '../lang/paths'
-import { courseOf } from '../lang/registry'
+import { loadCourse, loadedCourse } from '../lang/registry'
 import { levelName } from '../lang/text'
 import type { Course } from '../lang/types'
 import { useProfile } from '../profile/ProfileProvider'
@@ -49,6 +49,16 @@ function Tile({ item, last, onLocked }: { item: CatalogItem; last: boolean; onLo
   const { setActiveCourse } = useProfile()
   const [shake, setShake] = useState(0)
   const name = t(item.name)
+  // Koreys kursi alohida yuklanadi: progress boʻlsagina (natija id "ko-…" yoki "test:ko-…") olinadi, aks holda "Yangi"
+  const id = item.course
+  const hasProgress = !!id && id !== 'de' && Object.keys(results).some((k) => k.startsWith(`${id}-`) || k.startsWith(`test:${id}-`))
+  const [, setReady] = useState(0)
+  useEffect(() => {
+    if (!id || !hasProgress || loadedCourse(id)) return
+    let alive = true
+    void loadCourse(id).then(() => { if (alive) setReady((n) => n + 1) }).catch(() => {})
+    return () => { alive = false }
+  }, [id, hasProgress])
 
   if (!item.course) {
     return (
@@ -75,15 +85,15 @@ function Tile({ item, last, onLocked }: { item: CatalogItem; last: boolean; onLo
     )
   }
 
-  const course = courseOf(item.course)
-  const st = courseStatus(course, direction, results)
-  const status = course.id === 'ko' && !st.started ? t('langs.new') : t('langs.levelPercent', { level: levelName(course, st.level, lang), n: st.percent })
+  const course = loadedCourse(item.course)
+  const st = course ? courseStatus(course, direction, results) : { started: false, level: '', percent: 0 }
+  const status = !course || (course.id === 'ko' && !st.started) ? t('langs.new') : t('langs.levelPercent', { level: levelName(course, st.level, lang), n: st.percent })
   return (
     <button
       type="button"
       onClick={() => {
-        setActiveCourse(course.id)
-        nav(coursePaths(course.id).home)
+        setActiveCourse(item.course!)
+        nav(coursePaths(item.course!).home)
       }}
       aria-label={`${name}, ${status}${last ? `, ${t('langs.last')}` : ''}`}
       data-testid={`lang-${item.id}`}
