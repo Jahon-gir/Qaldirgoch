@@ -1,7 +1,7 @@
-import { describe, expect, it } from 'vitest'
+import { beforeAll, describe, expect, it } from 'vitest'
 import { buildTest, isScopeUnlocked, levelScope, scopeInfo, testSize } from '../german/finalTest'
 import { KO_LESSONS } from '../content/korean'
-import { courseIdOfWord } from './registry'
+import { courseIdOfWord, loadCourse } from './registry'
 import { KO_COURSE } from './ko'
 
 const NOW = '2026-11-01T00:00:00.000Z'
@@ -9,6 +9,8 @@ const results = (...ids: string[]) => Object.fromEntries(ids.map((id) => [id, { 
 const ids = (m: string) => KO_LESSONS.filter((l) => l.moduleId === m).map((l) => l.id)
 
 describe('yakuniy test: koreys kursi (Hangul 2-modul)', () => {
+  // Ilovada koreys marshruti kursni oldin yuklaydi (App.tsx KoScope)
+  beforeAll(async () => { await loadCourse('ko') })
   it('scope: modul va daraja; daraja ikkala Hangul modulini oʻz ichiga oladi', () => {
     const m2 = scopeInfo('ko-h-m2', 'general', KO_COURSE)!
     expect(m2).toMatchObject({ type: 'module', level: 'ko-H', moduleIds: ['ko-h-m2'], course: 'ko' })

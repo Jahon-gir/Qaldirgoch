@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest'
 vi.unmock('../german/packs')
 import { KO_LEVELS } from '../korean'
 import { LEVELS } from '../german/types'
-import { ALL_WORD_IDS } from '../../lang/registry'
+import { ALL_WORD_IDS } from '../../lang/allCourses'
 import { LESSON_ICON_NAMES } from '../../components/german/iconNames'
 import { PACK_RULES } from './rules'
 import { validatePacks } from './validate'
