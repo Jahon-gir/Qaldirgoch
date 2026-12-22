@@ -5,6 +5,8 @@ import { useI18n } from '../../i18n/I18nProvider'
 import { lessonsOf } from '../../german/logic'
 import { useDirection } from '../../german/useDirection'
 import { useCourse, useCoursePaths } from '../../lang/CourseContext'
+import { isFieldLoaded } from '../../content/fields'
+import { staticModuleCount } from '../../lang/ids'
 import { useBack } from '../../lib/useHistoryAnchor'
 import type { Direction } from '../../content/german/types'
 
@@ -29,7 +31,8 @@ export default function Professions() {
   const { direction, setDirection } = useDirection()
   const list = (course.directions ?? []).filter((d) => d !== 'general')
   const sorted = [...list.filter((d) => d === direction), ...list.filter((d) => d !== direction)]
-  const countOf = (d: Direction) => course.modules.filter((m) => m.direction === d && lessonsOf(m.id, course.lessons).length > 0).length
+  // Yuklanmagan soha uchun — statik roʻyxatdan (paketlar faqat kerak boʻlganda yuklanadi, 0.35.0)
+  const countOf = (d: Direction) => isFieldLoaded(course.id, d) ? course.modules.filter((m) => m.direction === d && lessonsOf(m.id, course.lessons).length > 0).length : staticModuleCount(course.id, d)
   return (
     <div className="space-y-3">
       <header className="flex min-h-[56px] items-center gap-2">
