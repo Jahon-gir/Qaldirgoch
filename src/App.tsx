@@ -53,13 +53,26 @@ function RequireOnboarding({ bare = false }: { bare?: boolean }) {
   return bare ? <Outlet /> : <AppShell />
 }
 
-/** Splash faqat sahifa birinchi ochilganda (sovuq start): kamida 2,6 soniya, soʻng 0,7 soniyada silliq soʻnadi; testlarda yoʻq. */
+/*
+ * Splash sovuq startda: TOʻLIQ animatsiya (kamida 2,6 s) faqat ilova birinchi marta ochilganda koʻrsatiladi.
+ * Keyingi ochilishlarda ilova tayyor boʻlishi bilan (kamida 0,3 s, miltillamasin) soʻnadi — har safar 3 s kutish boʻlmasin (0.35.2).
+ */
+const SPLASH_SEEN_KEY = 'qaldirgoch.splashSeen'
+function splashMinMs(): number {
+  try {
+    if (localStorage.getItem(SPLASH_SEEN_KEY)) return 300
+    localStorage.setItem(SPLASH_SEEN_KEY, '1')
+  } catch {
+    /* xususiy rejim */
+  }
+  return 2600
+}
 function useSplash(booting: boolean) {
   const [phase, setPhase] = useState<'in' | 'out' | 'gone'>(splashState.done ? 'gone' : 'in')
   const [minPassed, setMinPassed] = useState(splashState.done)
   useEffect(() => {
     if (splashState.done) return
-    const id = window.setTimeout(() => setMinPassed(true), 2600)
+    const id = window.setTimeout(() => setMinPassed(true), splashMinMs())
     return () => window.clearTimeout(id)
   }, [])
   useEffect(() => {
@@ -77,8 +90,13 @@ function useSplash(booting: boolean) {
 function useBooting() {
   const { status } = useAuth()
   const { sync, onboarded } = useProfile()
-  return status === 'loading' || (status === 'signedIn' && sync === 'checking' && !onboarded)
+  // Profil shu telefonda bor boʻlsa — Supabase sessiya tekshiruvini (supabase-js yuklash + token yangilash, sekin internetda
+  // bir necha soniya) kutmaymiz: ilova darrov ochiladi, akkaunt orqa fonda ulanadi (0.35.2). OAuth qaytishida kutiladi.
+  if (status === 'loading') return !onboarded || OAUTH_RETURN
+  return status === 'signedIn' && sync === 'checking' && !onboarded
 }
+/** Google'dan qaytilgan sahifa (PKCE ?code= yoki xato) — sessiya oʻrnatilguncha kutiladi. */
+const OAUTH_RETURN = typeof window !== 'undefined' && /[?&#](code|error|error_description)=/.test(window.location.href)
 
 /**
  * Ilova chizilgach (splash vaqtidan foydalanib), boʻsh paytda kurs (nemis paketlari) oldindan yuklanadi: "Til" bosilganda kutilmaydi.
