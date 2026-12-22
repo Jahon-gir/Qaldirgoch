@@ -45,6 +45,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'prompt',
+      includeManifestIcons: false,
       includeAssets: ['logo.webp', 'migra-apple-touch-icon.png'],
       manifest: {
         name: 'Migra',
@@ -66,8 +67,16 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,woff2,webp}'],
         // Soʻz rasmlari (~2500 ta, ~25 MB) oldindan yuklanmaydi: dars ochilganda olinadi va keshda qoladi.
-        globIgnores: ['**/content/*/img/**'],
+        // Soha paketlari (assets/packs, ~5 MB) ham oldindan yuklanmaydi (0.35.1): oʻrnatishda faqat ilova qobigʻi (~1,5 MB).
+        // Kurs ochilganda kerakli sohalar olinadi va keshda qoladi — keyin oflayn ishlaydi.
+        globIgnores: ['**/content/*/img/**', '**/assets/packs/**', 'migra-icon-512.png', 'migra-icon-maskable-512.png'],
+        // 512 px ikonkalar (~530 KB) faqat oʻrnatishda kerak — telefon ularni oʻzi oladi, oflayn keshga shart emas
         runtimeCaching: [
+          {
+            urlPattern: ({ url }) => /\/assets\/packs\//.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'soha-paketlari', expiration: { maxEntries: 60 } }
+          },
           {
             urlPattern: ({ url }) => /\/content\/[^/]+\/img\//.test(url.pathname),
             handler: 'CacheFirst',
@@ -78,5 +87,13 @@ export default defineConfig({
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024
       }
     })
-  ]
+  ],
+  build: {
+    rollupOptions: {
+      output: {
+        // Soha paketlari alohida papkada: service worker ularni oldindan yuklamaydi (globIgnores)
+        chunkFileNames: (c) => (c.facadeModuleId && /[\\/]content[\\/]packs[\\/]/.test(c.facadeModuleId) ? 'assets/packs/[name]-[hash].js' : 'assets/[name]-[hash].js')
+      }
+    }
+  }
 })

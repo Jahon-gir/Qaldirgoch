@@ -1,7 +1,7 @@
 {
   "name": "qaldirgoch",
   "private": true,
-  "version": "0.35.0",
+  "version": "0.35.1",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -16,7 +16,7 @@
     "ai:knowledge": "esbuild scripts/build-ai-knowledge.ts --bundle --platform=node --format=esm --outfile=node_modules/.tmp/build-ai-knowledge.mjs --log-level=warning && node node_modules/.tmp/build-ai-knowledge.mjs"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.2",
     "@supabase/supabase-js": "^2.118.0",
     "@tabler/icons-react": "^3.50.0",
     "react": "^19.3.1",
