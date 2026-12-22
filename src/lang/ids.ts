@@ -27,3 +27,9 @@ export const ALL_WORD_IDS: ReadonlySet<string> = new Set([...LESSON_WORDS.values
 
 /** Dars (istalgan kurs) tugaganda takrorlash qutisiga tushadigan soʻzlar id'lari; notanish dars — boʻsh. */
 export const wordIdsOfAnyLesson = (lessonId: string): string[] => [...(LESSON_WORDS.get(lessonId) ?? [])]
+
+/** Sohadagi modullar soni (darsi borlari) — soha paketi yuklanmagan boʻlsa ham (Kasblar roʻyxati uchun). */
+export function staticModuleCount(courseId: string, field: string): number {
+  const pre = `${courseId === 'de' ? '' : `${courseId}-`}${field}-`
+  return Object.keys(M.modules).filter((id) => id.startsWith(pre)).length
+}

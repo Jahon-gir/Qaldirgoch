@@ -1,4 +1,6 @@
 import { Navigate, useParams } from 'react-router-dom'
+import { isFieldLoaded, requestField } from '../../content/fields'
+import { PageFallback } from '../lazyPage'
 import { IconArrowLeft } from '@tabler/icons-react'
 import { Card } from '../../components/ui/Card'
 import { ModuleList } from '../../components/german/ModuleList'
@@ -20,6 +22,8 @@ export default function ProfessionModules() {
   const back = useBack(paths.professions)
   const { results } = useLessons()
   if (!isDirection(soha) || soha === 'general' || !course.directions?.includes(soha)) return <Navigate to={paths.professions} replace />
+  // Soha paketi hali yuklanmagan — qoʻshib sahifani qayta yuklaymiz (content/fields.ts)
+  if (!isFieldLoaded(course.id, soha) && requestField(course.id, soha)) return <PageFallback />
   const modules = visibleModules(soha, course.modules).filter((m) => m.direction === soha)
   const levels = [...new Set(modules.map((m) => m.level))]
   return (

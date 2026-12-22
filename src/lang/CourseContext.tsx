@@ -1,4 +1,6 @@
-import { createContext, useContext, useMemo } from 'react'
+import { createContext, useContext, useEffect, useMemo } from 'react'
+import { isFieldLoaded, requestField } from '../content/fields'
+import { useDirection } from '../german/useDirection'
 import { Outlet } from 'react-router-dom'
 import { DE_COURSE } from './de'
 import { coursePaths } from './paths'
@@ -17,6 +19,11 @@ export const useCoursePaths = () => {
 
 /** Marshrut qatlami: ichidagi sahifalar shu kurs bilan ishlaydi (nemis sahifa komponentlari qayta ishlatiladi). Kurs oldin loadCourse bilan yuklangan boʻladi (App.tsx). */
 export function CourseScope({ id }: { id: CourseId }) {
+  // Yoʻnalish yuklanmagan sohaga oʻzgarsa — paketini olish uchun sahifa qayta yuklanadi (content/fields.ts)
+  const { direction } = useDirection()
+  useEffect(() => {
+    if (!isFieldLoaded(id, direction)) requestField(id, direction)
+  }, [id, direction])
   return (
     <CourseContext.Provider value={courseOf(id)}>
       <Outlet />
