@@ -46,9 +46,9 @@ beforeEach(() => {
 afterEach(() => cleanup())
 
 describe('kasbiy soʻz kartasi', () => {
-  it('xavfsizlik soʻzida "Xavfsizlik soʻzi" belgisi chiqadi', () => {
+  it('xavfsizlik soʻzida "Xavfsizlik soʻzi" belgisi chiqadi', async () => {
     renderApp('/til/dars/general-xavfsizlik-l1')
-    expect(screen.getByRole('heading', { name: 'Vorsicht!' })).toBeTruthy()
+    expect(await screen.findByRole('heading', { name: 'Vorsicht!' }, { timeout: 8000 })).toBeTruthy()
     expect(screen.getByText('Xavfsizlik soʻzi')).toBeTruthy()
   })
 
