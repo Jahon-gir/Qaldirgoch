@@ -17,7 +17,7 @@
 @keyframes uy-sh { 25% { transform: translateX(-9px); } 75% { transform: translateX(9px); } }
 .uy-hero { flex: 1; animation: uy-in 0.4s cubic-bezier(0.2, 1.3, 0.5, 1); }
 @keyframes uy-in { from { transform: translateX(60px) rotate(3deg); opacity: 0; } }
-.uy-hero h1 { font-size: clamp(24px, 8vw, 34px); line-height: 1.08; font-weight: 600; text-align: center; padding: 0 10px; overflow-wrap: anywhere; }
+.uy-hero h1 { font-size: min(clamp(24px, 8vw, 34px), max(16px, calc(145vw / var(--len, 1)))); line-height: 1.08; font-weight: 600; text-align: center; padding: 0 10px; overflow-wrap: anywhere; }
 .uy-g4 { flex: 1; min-height: 0; display: grid; grid-template: 1fr 1fr / 1fr 1fr; gap: 12px; }
 .uy-shelf { flex: 1; min-height: 0; display: grid; grid-template: 1fr 1fr / repeat(3, 1fr); gap: 10px; padding: 10px; border-radius: 20px; background: #7d4320; }
 .uy-shelf .uy-tile { border-radius: 14px; }

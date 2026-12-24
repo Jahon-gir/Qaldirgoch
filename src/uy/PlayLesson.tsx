@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { IconVolume, IconX } from '@tabler/icons-react'
 import { ConfirmExit } from '../components/german/ConfirmExit'
@@ -18,6 +18,9 @@ import './uy.css'
 type Mark = (ok: boolean, key: string, de: string, tr: L3) => void
 /** photo — mavzu boʻladigan ish joyi rasmi. */
 type StepProps = { photo: string; field: string; voice: (key: string, text: string) => void; mark: Mark; next: () => void }
+
+/** Uzun qoʻshma soʻz (Gewährleistungsanspruch) boʻlinmay bir qatorga sigʻsin: eng uzun boʻlak harflari soni. */
+const fit = (term: string) => ({ '--len': Math.max(...term.split(/[\s-]/).map((x) => x.length)) }) as CSSProperties
 
 /** Kechiktirilgan amal: ekran yopilsa bekor boʻladi. */
 function useLater() {
@@ -46,7 +49,7 @@ function Meet({ w, voice, next }: { w: Word } & StepProps) {
         <button type="button" onClick={() => voice(w.key, w.term)} aria-label={t('german.listenWord', { de: w.term })} className="flex min-h-0 w-full flex-1 flex-col items-center justify-center">
           {w.image ? <img src={w.image.src} alt="" draggable={false} /> : <IconVolume size={72} aria-hidden />}
         </button>
-        <h1 lang="de">{w.term}</h1>
+        <h1 lang="de" style={fit(w.term)}>{w.term}</h1>
         <p className="text-lg">{w.tr[lang]}</p>
         <p className="text-base opacity-80">
           {w.pron[lang]}
@@ -196,7 +199,7 @@ function Article({ words, voice, mark, next }: { words: Word[] } & StepProps) {
       <div className="uy-tm">{!res && <i key={w.id} onAnimationEnd={() => answer(false)} />}</div>
       <div key={w.id} className={`uy-tile uy-hero ${res ?? ''}`}>
         {w.image && <img src={w.image.src} alt="" draggable={false} />}
-        <h1 lang="de" aria-live="polite">{res ? w.term : noun}</h1>
+        <h1 lang="de" aria-live="polite" style={fit(w.term)}>{res ? w.term : noun}</h1>
         <p className="pb-4 text-lg">{w.tr[lang]}</p>
       </div>
       <div className="uy-art">
