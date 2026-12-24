@@ -35,6 +35,11 @@ const PHOTOS: Record<string, Record<string, string | readonly string[]>> = {
     payvand: 'payvand', ustaxona: 'moy', metallbau: 'panjara', nosozlik: 'mijoz', dastgoh: 'tokarlik', kuzov: 'kuzov', elektromobil: 'elektromobil',
     sifat: 'sifat', chizma: 'chizma', cnc: 'cnc', olchov: 'olchov', ehtiyot: 'ehtiyot', 'ish-hisoboti': 'smena', 'mijoz-maslahat': 'kalit',
     'xavfsizlik-yoriqnoma': ['press', 'yordam', 'press']
+  },
+  agriculture: {
+    dala: 'qulupnay', ferma: ['hashak', 'qoy', 'hashak'], bog: 'uzum', texnika: 'niqob', saralash: 'kartoshka', 'ob-havo': ['yomgir', 'soya', 'yomgir'],
+    'hayvon-sogligi': 'veterinar', 'mavsumiy-ish': 'kutib', issiqxona: 'issiqxona', 'sut-ferma': 'sogish', ekish: 'kochat', sugorish: 'sugorish',
+    'mavsum-yoriqnoma': 'yoriqnoma', 'hayvon-hisoboti': 'telefon'
   }
 }
 /** Suhbatdosh yuzi (faqat rasmdagi odamning oʻzi boʻlgan rol); qolganlar — bosh harf. */
@@ -44,7 +49,8 @@ const FACES: Record<string, Record<string, string>> = {
   hospitality: { Oshpaz: 'yuz', 'Bosh oshpaz': 'yuz' },
   retail: { 'Doʻkon mudiri': 'yuz-mudir', Hamkasb: 'yuz-hamkasb' },
   logistics: { 'Ombor boshligʻi': 'yuz-boshliq', Dispetcher: 'yuz-dispetcher' },
-  metal: { Usta: 'yuz-usta' }
+  metal: { Usta: 'yuz-usta' },
+  agriculture: { Fermer: 'yuz-fermer', Brigadir: 'yuz-fermer', 'Bogʻbon': 'yuz-fermer', Usta: 'yuz-fermer' }
 }
 
 const base = (field: string, name: string) => `content/de/scene/${field}/${name}.webp`

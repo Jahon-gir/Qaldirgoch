@@ -18,6 +18,7 @@ describe('oʻyinli dars: reja', () => {
     expect(lessons.filter((l) => l.id.startsWith('retail-'))).toHaveLength(42)
     expect(lessons.filter((l) => l.id.startsWith('logistics-'))).toHaveLength(42)
     expect(lessons.filter((l) => l.id.startsWith('metal-'))).toHaveLength(45)
+    expect(lessons.filter((l) => l.id.startsWith('agriculture-'))).toHaveLength(42)
   })
   it('har darsda barcha soʻzlar tanishtiriladi, boʻshliq va suhbat mashqlari saqlanadi', () => {
     for (const { l, ex, steps } of plans) {
@@ -68,7 +69,7 @@ describe('oʻyinli dars: reja', () => {
     expect(files.size).toBeGreaterThan(600)
     expect(missing).toEqual([])
   })
-  it.each([['care', 18, 'Hamshira'], ['technical', 14, 'Usta'], ['hospitality', 14, 'Oshpaz'], ['retail', 14, 'Doʻkon mudiri'], ['logistics', 14, 'Ombor boshligʻi'], ['metal', 15, 'Usta']] as const)('%s: har mavzu va darsga ish joyi rasmi (katta va kichik fayl), tartib A1 → B1', (field, count, face) => {
+  it.each([['care', 18, 'Hamshira'], ['technical', 14, 'Usta'], ['hospitality', 14, 'Oshpaz'], ['retail', 14, 'Doʻkon mudiri'], ['logistics', 14, 'Ombor boshligʻi'], ['metal', 15, 'Usta'], ['agriculture', 14, 'Fermer']] as const)('%s: har mavzu va darsga ish joyi rasmi (katta va kichik fayl), tartib A1 → B1', (field, count, face) => {
     const scenes = new Set(Object.keys(import.meta.glob('../../public/content/de/scene/*/*.webp')).map((f) => f.replace('../../public/', '')))
     const mods = fieldModules(field, C.modules)
     expect(mods).toHaveLength(count)
