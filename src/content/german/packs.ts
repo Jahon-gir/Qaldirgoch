@@ -15,3 +15,10 @@ const FILES = Object.entries(ALL).filter(([path]) => WANT === 'all' || WANT.has(
 markLoaded('de', WANT)
 export const DE_PACKS: ContentPack[] = (await Promise.all(FILES.map((load) => load()))).sort((a, b) => a.order - b.order)
 export const DE_PACK_COURSE = packsToCourse(DE_PACKS, { icons: LESSON_ICON_NAMES })
+
+/** Bitta soha paketini keyin yuklash (0.35.3): kurs qismi sifatida qaytadi. */
+export async function loadDePack(field: string) {
+  const load = ALL[`../packs/de/${field}.json`]
+  if (!load) throw new Error(`paket yoʻq: ${field}`)
+  return packsToCourse([await load()], { icons: LESSON_ICON_NAMES })
+}

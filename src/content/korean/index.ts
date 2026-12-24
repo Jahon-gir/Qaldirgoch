@@ -1,4 +1,5 @@
 import type { Exercise, Lesson, Module } from '../german/types'
+import type { PackCourse } from '../pack/toCourse'
 import { l3 } from './helpers'
 import { KO_PACK_COURSE } from './packs'
 import { KO_H_M1_L1 } from './ko-h-m1-l1'
@@ -77,3 +78,5 @@ export const KO_LESSONS: Lesson[] = [...KO_BASE_LESSONS, ...KO_PACK_COURSE.lesso
 const EXERCISES: Record<string, Exercise[]> = { ...BASE_EXERCISES, ...KO_PACK_COURSE.exercises }
 
 export const koExercisesOf = (lessonId: string): Exercise[] => EXERCISES[lessonId] ?? []
+/** Keyin yuklangan soha mashqlari. */
+export const addKoExercises = (part: PackCourse) => void Object.assign(EXERCISES, part.exercises)

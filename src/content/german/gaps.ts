@@ -4,8 +4,8 @@
  * Tarjima darsdan olinadi (ikkinchi nusxa yozilmaydi): gap toʻliq holda darsdagi soʻz, misol, variant yoki juft matnidan qidiriladi.
  */
 import { exercisesOf, LESSONS } from './index'
-import type { ContentStatus, L3 } from './types'
-import { VOCAB, WORD_IDS, wordId } from './words'
+import type { ContentStatus, GermanExercise, L3, Lesson } from './types'
+import { VOCAB, WORD_IDS, wordId, type VocabWord } from './words'
 
 export type GapItem = {
   id: string
@@ -68,17 +68,19 @@ export const GAPS: GapItem[] = [
  * aynan shu gap, javob va chalgʻituvchilar; yangi gap oʻylab topilmaydi. Id "p:<mashq id>" (asosiy g1… bilan toʻqnashmaydi).
  * Javob — darsdagi ot (artiklsiz); wordId — shu darsdagi "<artikl> <javob>" soʻzi (xato boʻlsa takrorlashga tushadi).
  */
-export const PACK_GAPS: GapItem[] = LESSONS.filter((l) => !l.id.startsWith('a1-')).flatMap((l) =>
-  exercisesOf(l.id).flatMap((ex): GapItem[] => {
+export const packGaps = (lessons: readonly Lesson[], exOf: (id: string) => readonly GermanExercise[], vocab: readonly VocabWord[]): GapItem[] => lessons.flatMap((l) =>
+  exOf(l.id).flatMap((ex): GapItem[] => {
     if (ex.type !== 'choice') return []
     const right = ex.options.filter((o) => o.correct)
     const wrong = ex.options.filter((o) => !o.correct)
     if (right.length !== 1 || wrong.length !== 2 || ex.sentence.split('___').length !== 2) return []
     const answer = right[0].text
-    const word = VOCAB.find((v) => v.lessonId === l.id && /^(der|die|das) /.test(v.term) && v.term.slice(4) === answer)
+    const word = vocab.find((v) => v.lessonId === l.id && /^(der|die|das) /.test(v.term) && v.term.slice(4) === answer)
     return [{ id: `p:${ex.id}`, moduleId: l.moduleId, lessonId: l.id, sentence: ex.sentence, answer, distractors: [wrong[0].text, wrong[1].text], tr: ex.translation, wordId: word?.id }]
   })
 )
+
+export const PACK_GAPS: GapItem[] = packGaps(LESSONS.filter((l) => !l.id.startsWith('a1-')), exercisesOf, VOCAB)
 
 /** Yakuniy testlardagi barcha gaplar: asosiy (qoʻlda) + kasbiy paketlardan. */
 export const ALL_GAPS: GapItem[] = [...GAPS, ...PACK_GAPS]

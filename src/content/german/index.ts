@@ -6,6 +6,7 @@ import { A1_M1_L5 } from './a1-m1-l5'
 import { A1_M1_L6 } from './a1-m1-l6'
 import { l3, REVIEW } from './helpers'
 import { DE_PACK_COURSE } from './packs'
+import type { PackCourse } from '../pack/toCourse'
 import { LEVELS, type GermanExercise, type Lesson, type Module } from './types'
 
 export * from './types'
@@ -47,6 +48,8 @@ export const LESSONS: Lesson[] = [...BASE_LESSONS, ...DE_PACK_COURSE.lessons]
 const EXERCISES: Record<string, GermanExercise[]> = { ...BASE_EXERCISES, ...(DE_PACK_COURSE.exercises as Record<string, GermanExercise[]>) }
 
 export const exercisesOf = (lessonId: string): GermanExercise[] => EXERCISES[lessonId] ?? []
+/** Keyin yuklangan soha mashqlari (modul va darslarni lang/course.extendCourse qoʻshadi). */
+export const addExercises = (part: PackCourse) => void Object.assign(EXERCISES, part.exercises)
 export const lessonById = (id: string) => LESSONS.find((l) => l.id === id)
 export const moduleById = (id: string) => MODULES.find((m) => m.id === id)
 export const LESSON_IDS: ReadonlySet<string> = new Set(LESSONS.map((l) => l.id))
