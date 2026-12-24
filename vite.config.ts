@@ -78,6 +78,12 @@ export default defineConfig({
             options: { cacheName: 'soha-paketlari', expiration: { maxEntries: 60 } }
           },
           {
+            // Yozilgan ovozlar (0.36.0): dars ochilganda olinadi, keyin oflayn ham ishlaydi
+            urlPattern: ({ url }) => /\/content\/[^/]+\/audio\//.test(url.pathname),
+            handler: 'CacheFirst',
+            options: { cacheName: 'ovozlar-1', expiration: { maxEntries: 1500 } }
+          },
+          {
             urlPattern: ({ url }) => /\/content\/[^/]+\/img\//.test(url.pathname),
             handler: 'CacheFirst',
             options: { cacheName: 'soz-rasmlari-2', expiration: { maxEntries: 3000 } }

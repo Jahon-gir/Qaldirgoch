@@ -1,0 +1,58 @@
+/* "Uy quramiz" (0.36.0): qurilish sohasi sahnasi va oʻyinli dars. Faqat shu boʻlakda yuklanadi. */
+.uy-scene { background: #8ccbf2; overflow: hidden; }
+.uy-scene svg { display: block; width: 100%; height: 100%; }
+.uy-pt { transform-box: fill-box; transform-origin: 50% 100%; }
+.uy-pt.off { display: none; }
+.uy-pt.new { animation: uy-drop 0.75s cubic-bezier(0.3, 1.5, 0.5, 1) both; }
+@keyframes uy-drop { 0% { transform: translateY(-150px) scale(0.9); opacity: 0; } 40% { opacity: 1; } 72% { transform: scale(1.05, 0.92); } 100% { transform: none; } }
+.uy-cl { animation: uy-cl 46s linear infinite; }
+@keyframes uy-cl { from { transform: translateX(-120px); } to { transform: translateX(420px); } }
+.uy-hk { animation: uy-hk 5s ease-in-out infinite alternate; }
+@keyframes uy-hk { from { transform: translateX(-14px); } to { transform: translateX(26px); } }
+
+.uy-big { display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; min-height: 58px; padding: 10px 16px; border-radius: 18px; background: #c94a1b; color: #fff; font-weight: 600; font-size: 19px; box-shadow: 0 5px 0 #8f3110; }
+.uy-big:active { transform: translateY(4px); box-shadow: 0 1px 0 #8f3110; }
+.uy-big.light { background: #fff; color: #9a3a12; box-shadow: 0 5px 0 rgb(0 0 0 / 0.22); }
+.uy-big:focus-visible, .uy-les button:focus-visible { outline: 3px solid #ffc93c; outline-offset: 2px; }
+
+.uy-les { position: fixed; inset: 0; margin: auto; max-width: 28rem; display: flex; flex-direction: column; color: #fff; transition: background-color 0.35s; padding: max(0.5rem, env(safe-area-inset-top)) 16px max(1rem, env(safe-area-inset-bottom)); overflow: hidden; }
+.uy-bar { flex: 1; height: 12px; border-radius: 8px; background: rgb(255 255 255 / 0.3); overflow: hidden; }
+.uy-bar i { display: block; height: 100%; border-radius: 8px; background: #ffc93c; transition: width 0.4s; }
+.uy-body { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding-top: 4px; }
+.uy-body h2 { font-size: 23px; line-height: 1.15; font-weight: 600; text-align: center; }
+.uy-tile { position: relative; min-height: 0; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; background: #f1ede7; color: #0b2a4a; border-radius: 20px; transition: transform 0.15s; }
+.uy-tile:active { transform: scale(0.96); }
+.uy-tile img { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
+.uy-tile span { padding: 2px 8px 8px; font-size: 16px; line-height: 1.2; font-weight: 600; text-align: center; overflow-wrap: anywhere; }
+.uy-tile.ok, .uy-opt.ok { box-shadow: 0 0 0 5px #4cc27a; }
+.uy-tile.no, .uy-opt.no { box-shadow: 0 0 0 5px #ffb596; animation: uy-sh 0.35s; }
+@keyframes uy-sh { 25% { transform: translateX(-9px); } 75% { transform: translateX(9px); } }
+.uy-hero { flex: 1; animation: uy-in 0.4s cubic-bezier(0.2, 1.3, 0.5, 1); }
+@keyframes uy-in { from { transform: translateX(60px) rotate(3deg); opacity: 0; } }
+.uy-hero h1 { font-size: clamp(24px, 8vw, 34px); line-height: 1.08; font-weight: 600; text-align: center; padding: 0 10px; overflow-wrap: anywhere; }
+.uy-g4 { flex: 1; min-height: 0; display: grid; grid-template: 1fr 1fr / 1fr 1fr; gap: 12px; }
+.uy-shelf { flex: 1; min-height: 0; display: grid; grid-template: 1fr 1fr / repeat(3, 1fr); gap: 10px; padding: 10px; border-radius: 20px; background: #7d4320; }
+.uy-shelf .uy-tile { border-radius: 14px; }
+.uy-ear { align-self: center; flex: none; width: 78px; height: 78px; border-radius: 50%; background: #fff; color: #0e3f73; display: grid; place-items: center; animation: uy-pu 0.5s ease 2; }
+@keyframes uy-pu { 50% { transform: scale(1.12); } }
+.uy-boss { flex: none; display: grid; grid-template-columns: 112px 1fr; align-items: end; gap: 6px; }
+.uy-say { margin-bottom: 26px; padding: 12px 15px; border-radius: 20px 20px 20px 4px; background: #fff; color: #0b2a4a; font-size: 18px; font-weight: 600; line-height: 1.25; text-align: left; }
+.uy-say small, .uy-ms small { display: block; margin-top: 3px; font-size: 16px; font-weight: 400; opacity: 0.85; }
+.uy-tm { flex: none; height: 8px; border-radius: 6px; background: rgb(255 255 255 / 0.25); overflow: hidden; }
+.uy-tm i { display: block; height: 100%; background: #fff; transform-origin: 0 50%; animation: uy-tm 8s linear forwards; }
+@keyframes uy-tm { to { transform: scaleX(0); } }
+.uy-art { flex: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.uy-art button { min-height: 76px; border-radius: 20px; font-size: 26px; font-weight: 600; }
+.uy-art button:active { transform: translateY(3px); }
+.uy-chat { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+.uy-chat > :first-child { margin-top: auto; }
+.uy-ms { max-width: 86%; padding: 11px 14px; border-radius: 20px 20px 20px 5px; background: #fff; color: #0b2a4a; font-size: 17px; font-weight: 600; line-height: 1.3; text-align: left; animation: uy-up 0.3s; }
+.uy-ms.me { align-self: flex-end; border-radius: 20px 20px 5px 20px; background: #ffc93c; color: #3b2a00; }
+@keyframes uy-up { from { transform: translateY(20px); opacity: 0; } }
+.uy-opt { min-height: 54px; padding: 10px 14px; border-radius: 16px; background: #fff; color: #0b2a4a; font-size: 17px; font-weight: 600; text-align: left; line-height: 1.3; }
+.uy-opt.text-center { text-align: center; }
+.uy-tip { flex: none; min-height: 24px; font-size: 16px; font-weight: 600; text-align: center; }
+.uy-fly { position: fixed; z-index: 60; pointer-events: none; border-radius: 16px; transition: all 0.5s cubic-bezier(0.5, -0.2, 0.4, 1); }
+.uy-cf { position: absolute; top: -20px; width: 10px; height: 16px; animation: uy-cf 2.6s linear both; }
+@keyframes uy-cf { to { transform: translateY(110dvh) rotate(720deg); } }
+@media (prefers-reduced-motion: reduce) { .uy-les *, .uy-scene * { animation: none !important; transition: none !important; } .uy-tm { visibility: hidden; } }
