@@ -2,20 +2,16 @@ import { describe, expect, it, vi } from 'vitest'
 
 vi.unmock('../content/german/packs')
 import { DE_COURSE as C } from '../lang/de'
-import { houseSvg, STAGE_COUNT, STAGES } from './house'
 import { faceOf, photoOf } from './scenes'
-import { articleOf, builtCount, dialogKey, fieldModules, isLearner, isUyLesson, nextOf, nextUyLesson, planLesson, uyModuleId } from './plan'
+import { articleOf, dialogKey, fieldModules, isLearner, isUyLesson, nextOf, planLesson } from './plan'
 
-const mods = C.modules.filter((m) => m.direction === 'technical' && m.id !== 'a1-m3')
 const lessons = C.lessons.filter((l) => isUyLesson(l.id, 'de'))
 const plans = lessons.map((l) => ({ l, ex: C.exercisesOf(l.id), steps: planLesson(l.id, l.moduleId, C.exercisesOf(l.id), C) }))
 const files = new Set(Object.keys(import.meta.glob('../../public/content/de/audio/*/*.mp3')).map((f) => f.split('/audio/')[1]))
 const audio = (k: string) => files.has(`${k}.mp3`)
 
-describe('Uy quramiz: reja', () => {
-  it('uyning har qismi — bitta mavzu, hammasi bor', () => {
-    expect(STAGE_COUNT).toBe(14)
-    expect([...STAGES].map(uyModuleId).sort()).toEqual(mods.map((m) => m.id).sort())
+describe('oʻyinli dars: reja', () => {
+  it('ikkala sohaning hamma darsi yangi koʻrinishda', () => {
     expect(lessons.filter((l) => l.id.startsWith('technical-'))).toHaveLength(42)
     expect(lessons.filter((l) => l.id.startsWith('care-'))).toHaveLength(54)
   })
@@ -68,29 +64,19 @@ describe('Uy quramiz: reja', () => {
     expect(files.size).toBeGreaterThan(600)
     expect(missing).toEqual([])
   })
-  it('uy tugagan mavzular soni boʻyicha oʻsadi, keyingi dars toʻgʻri', () => {
-    const none = () => false
-    expect(builtCount(none, C.lessons)).toBe(0)
-    expect(nextUyLesson(none, C.lessons)?.id).toBe('technical-asboblar-l1')
-    const first = (id: string) => id.startsWith('technical-asboblar-')
-    expect(builtCount(first, C.lessons)).toBe(1)
-    expect(nextUyLesson(first, C.lessons)?.id).toBe('technical-olchov-l1')
-    expect(nextUyLesson(() => true, C.lessons)).toBeNull()
-  })
-  it('realistik soha: har mavzuga ish joyi rasmi (katta va kichik fayl), tartib A1 → B1', () => {
+  it.each([['care', 18, 'Hamshira'], ['technical', 14, 'Usta']] as const)('%s: har mavzu va darsga ish joyi rasmi (katta va kichik fayl), tartib A1 → B1', (field, count, face) => {
     const scenes = new Set(Object.keys(import.meta.glob('../../public/content/de/scene/*/*.webp')).map((f) => f.replace('../../public/', '')))
-    const care = fieldModules('care', C.modules)
-    expect(care).toHaveLength(18)
-    for (const m of [...care, ...C.lessons.filter((l) => l.id.startsWith('care-'))]) for (const small of [false, true]) expect(scenes.has(photoOf(m.id, small)!), m.id).toBe(true)
-    expect(scenes.has(faceOf('care', 'Hamshira')!)).toBe(true)
-    expect(care.map((m) => m.level)).toEqual([...care.map((m) => m.level)].sort())
-    expect(photoOf('care-ovqat-l3')).toContain('kechki')
-    expect(photoOf('technical-asboblar')).toBeNull()
-    expect(nextOf(care.map((m) => m.id), () => false, C.lessons)?.id).toBe('care-parvarish-l1')
+    const mods = fieldModules(field, C.modules)
+    expect(mods).toHaveLength(count)
+    for (const m of [...mods, ...lessons.filter((l) => l.id.startsWith(`${field}-`))]) for (const small of [false, true]) expect(scenes.has(photoOf(m.id, small)!), m.id).toBe(true)
+    expect(scenes.has(faceOf(field, face)!)).toBe(true)
+    expect(mods.map((m) => m.level)).toEqual([...mods.map((m) => m.level)].sort())
+    const first = nextOf(mods.map((m) => m.id), () => false, C.lessons)
+    expect(first?.id).toBe(`${mods[0].id}-l1`)
+    expect(nextOf(mods.map((m) => m.id), () => true, C.lessons)).toBeNull()
   })
-  it('sahna: qismlar soni boʻyicha', () => {
-    const visible = (n: number) => (houseSvg(n).match(/uy-pt "|uy-pt  "/g) ?? []).length
-    expect(visible(14)).toBeGreaterThan(visible(3))
-    expect(houseSvg(2, 2)).toContain('new')
+  it('bitta mavzuning darslari alohida rasmga ega boʻla oladi', () => {
+    expect(photoOf('care-ovqat-l3')).toContain('kechki')
+    expect(photoOf('metal-payvand')).toBeNull()
   })
 })

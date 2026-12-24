@@ -1,21 +1,18 @@
 import type { ChoiceExercise, DialogExercise, DialogLine, Direction, Exercise, WordExercise } from '../content/german'
 import { seededShuffle } from '../german/logic'
 import type { Course } from '../lang/types'
-import { STAGES } from './house'
 import { isPhotoField } from './scenes'
 
 /**
  * Oʻyinli dars rejasi (0.36.0): mavjud dars mashqlaridan (soʻz, misol gap, boʻshliq, dialog) yasaladi —
  * yangi nemischa gap yoki soʻz OʻYLAB TOPILMAYDI. Dars id'si, natija va takrorlash (SRS) eski dars bilan bir xil.
  */
-export const UY_FIELD = 'technical'
-/** Yangi koʻrinishdagi sohalar: qurilish (uy sahnasi) va realistik rasmli sohalar. */
+/** Yangi koʻrinishdagi (ish joyi rasmli) sohalar. */
 export const playField = (id: string): Direction | null => {
   const f = id.slice(0, id.indexOf('-'))
-  return f === UY_FIELD || isPhotoField(f) ? (f as Direction) : null
+  return isPhotoField(f) ? (f as Direction) : null
 }
 export const isUyLesson = (lessonId: string, courseId: string) => courseId === 'de' && playField(lessonId) !== null
-export const uyModuleId = (stage: string) => `${UY_FIELD}-${stage}`
 
 export type Word = WordExercise & { key: string }
 export type Step =
@@ -92,12 +89,6 @@ export function planLesson(lessonId: string, moduleId: string, exercises: readon
   return steps
 }
 
-/** Tugagan mavzular: barcha darslari natijada bor. */
-export const stageDone = (stage: string, has: (lessonId: string) => boolean, lessons: Course['lessons']) => {
-  const ls = lessons.filter((l) => l.moduleId === uyModuleId(stage))
-  return ls.length > 0 && ls.every((l) => has(l.id))
-}
-export const builtCount = (has: (lessonId: string) => boolean, lessons: Course['lessons']) => STAGES.filter((s) => stageDone(s, has, lessons)).length
 /** Keyingi dars: birinchi tugallanmagan mavzuning birinchi tugallanmagan darsi. */
 export function nextOf(moduleIds: readonly string[], has: (lessonId: string) => boolean, lessons: Course['lessons']) {
   for (const id of moduleIds) {
@@ -106,7 +97,6 @@ export function nextOf(moduleIds: readonly string[], has: (lessonId: string) => 
   }
   return null
 }
-export const nextUyLesson = (has: (lessonId: string) => boolean, lessons: Course['lessons']) => nextOf(STAGES.map(uyModuleId), has, lessons)
 
 /** Realistik soha mavzulari: daraja (A1 → B1), keyin paketdagi tartib. */
 const LEVELS = ['A1', 'A2', 'B1', 'B2']
