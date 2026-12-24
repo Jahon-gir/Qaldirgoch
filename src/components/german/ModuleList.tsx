@@ -7,6 +7,7 @@ import { useLessons } from '../../german/LessonsProvider'
 import { lessonsOf, moduleNumber, moduleProgress } from '../../german/logic'
 import { scopeInfo } from '../../german/finalTest'
 import { useCourse, useCoursePaths } from '../../lang/CourseContext'
+import { photoOf } from '../../uy/scenes'
 import type { Direction, Module } from '../../content/german/types'
 
 /** Modullar roʻyxati (Til ekrani — umumiy modullar, kasb sahifasi — shu kasb modullari). Raqam — guruh ichidagi oʻrni. */
@@ -21,9 +22,14 @@ export function ModuleList({ modules, direction }: { modules: readonly Module[];
         const count = lessonsOf(m.id, course.lessons).length
         const p = moduleProgress(m.id, results, course.lessons)
         const n = moduleNumber(m.id, direction, course.modules)
+        const photo = course.id === 'de' && count > 0 ? photoOf(m.id, true) : null
         const body = (
           <>
-            <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base font-semibold ${count ? 'bg-accent-soft text-accent-strong' : 'border-2 border-line text-ink-3'}`}>{n}</span>
+            {photo ? (
+              <img src={photo} alt="" width={64} height={64} loading="lazy" decoding="async" className="h-16 w-16 shrink-0 rounded-xl object-cover" />
+            ) : (
+              <span className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-base font-semibold ${count ? 'bg-accent-soft text-accent-strong' : 'border-2 border-line text-ink-3'}`}>{n}</span>
+            )}
             <span className="flex-1">
               <span className={`block text-base font-semibold ${count ? '' : 'text-ink-2'}`}>{m.title[lang]}</span>
               {count === 0 ? (

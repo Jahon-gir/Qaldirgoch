@@ -346,7 +346,7 @@ function Finish({ lesson, photo, field, summary, seconds, voice }: { lesson: Les
   const paths = useCoursePaths()
   const { results } = useLessons()
   const { progress } = useWords()
-  const leave = useBackToModule(paths.profession(field as Direction))
+  const leave = useBackToModule(field === 'general' ? paths.module(lesson.moduleId) : paths.profession(field as Direction))
   const has = (id: string) => id === lesson.id || id in results
   const next = nextOf(fieldModules(field, course.modules).map((m) => m.id), has, course.lessons)
   const left = course.lessons.filter((l) => l.moduleId === lesson.moduleId && !has(l.id)).length
@@ -419,8 +419,10 @@ export default function PlayLesson({ lesson }: { lesson: Lesson }) {
   const voice = useVoice()
   const field = playField(lesson.id)!
   const photo = photoOf(lesson.id)!
-  const leave = useBackToModule(paths.profession(field as Direction))
-  useHistoryAnchor(paths.profession(field as Direction), FROM_MODULE)
+  // Umumiy mavzularning alohida soha sahifasi yoʻq — mavzu sahifasiga qaytadi
+  const parent = field === 'general' ? paths.module(lesson.moduleId) : paths.profession(field as Direction)
+  const leave = useBackToModule(parent)
+  useHistoryAnchor(parent, FROM_MODULE)
   const exercises = course.exercisesOf(lesson.id)
   const steps = useMemo(() => planLesson(lesson.id, lesson.moduleId, exercises, course), [lesson.id])
   const [i, setI] = useState(0)

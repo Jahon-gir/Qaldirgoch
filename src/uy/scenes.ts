@@ -50,6 +50,20 @@ const PHOTOS: Record<string, Record<string, string | readonly string[]>> = {
     bino: ['zina', 'gilam', 'zina'], vositalar: 'vosita', ofis: 'ofis', kir: 'kir', sanitar: 'rakovina', kasalxona: 'kasalxona',
     mashinalar: 'mashina', 'ish-tartibi': 'kalit', deraza: ['deraza', 'narvon', 'deraza'], mehmonxona: 'xona', chiqindi: 'chiqindi',
     qurilish: 'changyutish', 'mijoz-shikoyat': 'shikoyat', 'ish-hisoboti': 'bayonnoma'
+  },
+  // Umumiy mavzular: 2-darsda koʻpincha hamkasb bilan suhbat — shuning uchun tanaffus xonasi rasmi
+  general: {
+    xavfsizlik: ['kaska', 'yigilish', 'kaska'], 'ish-vaqti': 'jadval', korsatma: 'korsatma', kasallik: ['kasal', 'jadval', 'kasal'], shartnoma: 'shartnoma',
+    berufsschule: 'maktab', transport: ['bekat', 'jadval', 'bekat'], idoralar: ['idora', 'kvartira', 'idora'], tanishuv: ['tanishuv', 'tanaffus', 'tanishuv'],
+    telefon: 'telefon', 'ish-qidirish': 'maslahatchi', muammo: ['kabel', 'korsatma', 'kabel'], majlis: 'majlis', 'yozma-xabar': 'xat',
+    kelishmovchilik: 'bahs', 'ish-suhbati': ['suhbat', 'telefon', 'suhbat'], 'ish-joyi-qoidalari': 'guvohnoma', 'malaka-oshirish': ['sertifikat', 'tanaffus', 'sertifikat'],
+    'ish-huquqlari': ['maosh', 'xarajat', 'maosh'], 'uy-ijara': ['kvartira', 'xabar', 'kvartira'], 'bank-hujjat': ['bank', 'xarajat', 'bank'],
+    shifokor: ['shifokor', 'tanaffus', 'shifokor'], 'oila-maktab': ['bogcha', 'tanaffus', 'bogcha'], 'jamoat-transporti': ['perron', 'tanaffus', 'perron'],
+    'pochta-xarid': ['pochta', 'xabar', 'pochta'], 'aloqa-shartnoma': ['aloqa', 'xarajat', 'aloqa'], 'bosh-vaqt': ['voleybol', 'tanaffus', 'voleybol'],
+    qoshnilar: ['qoshni', 'tanaffus', 'qoshni'], bayramlar: ['bayram', 'tanaffus', 'bayram'], 'ob-havo': 'qor', mehmondorchilik: ['gullar', 'tanaffus', 'gullar'],
+    xizmatlar: ['sartarosh', 'xarajat', 'sartarosh'], byudjet: 'xarajat', supermarket: ['dokon', 'xarajat', 'dokon'], 'internet-xavfsizlik': 'xabar',
+    avtomobil: ['yoqilgi', 'tanaffus', 'yoqilgi'], 'sport-salomatlik': 'kotarish', dorixona: ['dorixona', 'tanaffus', 'dorixona'], aeroport: 'aeroport',
+    'uy-jihozlash': ['shkaf', 'shkaf', 'telefon'], 'til-kursi': 'kurs', kompyuter: 'printer'
   }
 }
 /** Suhbatdosh yuzi (faqat rasmdagi odamning oʻzi boʻlgan rol); qolganlar — bosh harf. */
@@ -62,7 +76,8 @@ const FACES: Record<string, Record<string, string>> = {
   metal: { Usta: 'yuz-usta' },
   agriculture: { Fermer: 'yuz-fermer', Brigadir: 'yuz-fermer', 'Bogʻbon': 'yuz-fermer', Usta: 'yuz-fermer' },
   food: { 'Smena boshligʻi': 'yuz-boshliq' },
-  cleaning: { Brigadir: 'yuz-brigadir', 'Bino xizmatchisi': 'yuz-xizmatchi' }
+  cleaning: { Brigadir: 'yuz-brigadir', 'Bino xizmatchisi': 'yuz-xizmatchi' },
+  general: { Usta: 'yuz-usta', Brigadir: 'yuz-brigadir' }
 }
 
 const base = (field: string, name: string) => `content/de/scene/${field}/${name}.webp`
