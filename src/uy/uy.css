@@ -1,18 +1,6 @@
-/* "Uy quramiz" (0.36.0): qurilish sohasi sahnasi va oʻyinli dars. Faqat shu boʻlakda yuklanadi. */
-.uy-scene { background: #8ccbf2; overflow: hidden; }
-.uy-scene svg { display: block; width: 100%; height: 100%; }
-.uy-pt { transform-box: fill-box; transform-origin: 50% 100%; }
-.uy-pt.off { display: none; }
-.uy-pt.new { animation: uy-drop 0.75s cubic-bezier(0.3, 1.5, 0.5, 1) both; }
-@keyframes uy-drop { 0% { transform: translateY(-150px) scale(0.9); opacity: 0; } 40% { opacity: 1; } 72% { transform: scale(1.05, 0.92); } 100% { transform: none; } }
-.uy-cl { animation: uy-cl 46s linear infinite; }
-@keyframes uy-cl { from { transform: translateX(-120px); } to { transform: translateX(420px); } }
-.uy-hk { animation: uy-hk 5s ease-in-out infinite alternate; }
-@keyframes uy-hk { from { transform: translateX(-14px); } to { transform: translateX(26px); } }
-
+/* Oʻyinli dars va ish joyi rasmli soha sahifasi (0.38.0). Faqat shu boʻlakda yuklanadi. */
 .uy-big { display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; min-height: 58px; padding: 10px 16px; border-radius: 18px; background: #c94a1b; color: #fff; font-weight: 600; font-size: 19px; box-shadow: 0 5px 0 #8f3110; }
 .uy-big:active { transform: translateY(4px); box-shadow: 0 1px 0 #8f3110; }
-.uy-big.light { background: #fff; color: #9a3a12; box-shadow: 0 5px 0 rgb(0 0 0 / 0.22); }
 .uy-big:focus-visible, .uy-les button:focus-visible { outline: 3px solid #ffc93c; outline-offset: 2px; }
 
 .uy-les { position: fixed; inset: 0; margin: auto; max-width: 28rem; display: flex; flex-direction: column; color: #fff; transition: background-color 0.35s; padding: max(0.5rem, env(safe-area-inset-top)) 16px max(1rem, env(safe-area-inset-bottom)); overflow: hidden; }
@@ -35,7 +23,6 @@
 .uy-shelf .uy-tile { border-radius: 14px; }
 .uy-ear { align-self: center; flex: none; width: 78px; height: 78px; border-radius: 50%; background: #fff; color: #0e3f73; display: grid; place-items: center; animation: uy-pu 0.5s ease 2; }
 @keyframes uy-pu { 50% { transform: scale(1.12); } }
-.uy-boss { flex: none; display: grid; grid-template-columns: 112px 1fr; align-items: end; gap: 6px; }
 .uy-say { margin-bottom: 26px; padding: 12px 15px; border-radius: 20px 20px 20px 4px; background: #fff; color: #0b2a4a; font-size: 18px; font-weight: 600; line-height: 1.25; text-align: left; }
 .uy-say small, .uy-ms small { display: block; margin-top: 3px; font-size: 16px; font-weight: 400; opacity: 0.85; }
 .uy-tm { flex: none; height: 8px; border-radius: 6px; background: rgb(255 255 255 / 0.25); overflow: hidden; }
@@ -52,29 +39,26 @@
 .uy-opt { min-height: 54px; padding: 10px 14px; border-radius: 16px; background: #fff; color: #0b2a4a; font-size: 17px; font-weight: 600; text-align: left; line-height: 1.3; }
 .uy-opt.text-center { text-align: center; }
 .uy-tip { flex: none; min-height: 24px; font-size: 16px; font-weight: 600; text-align: center; }
-.uy-fly { position: fixed; z-index: 60; pointer-events: none; border-radius: 16px; transition: all 0.5s cubic-bezier(0.5, -0.2, 0.4, 1); }
-.uy-cf { position: absolute; top: -20px; width: 10px; height: 16px; animation: uy-cf 2.6s linear both; }
-@keyframes uy-cf { to { transform: translateY(110dvh) rotate(720deg); } }
-@media (prefers-reduced-motion: reduce) { .uy-les *, .uy-scene * { animation: none !important; transition: none !important; } .uy-tm { visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .uy-les * { animation: none !important; transition: none !important; } .uy-tm { visibility: hidden; } }
 
 /* Realistik sohalar (0.37.0): sokin koʻrinish — ilova ranglari, yorqin fonlar yoʻq (tungi rejimda ham) */
-.uy-les.calm { background: rgb(var(--c-bg)); color: rgb(var(--c-text)); }
-.calm .uy-bar { background: rgb(var(--c-surface-2)); }
-.calm .uy-bar i { background: #1f7a4d; }
-.calm .uy-tile { border: 1px solid rgb(var(--c-border)); border-radius: 16px; }
-.calm .uy-hero { animation: uy-soft 0.3s; }
+.uy-les { background: rgb(var(--c-bg)); color: rgb(var(--c-text)); }
+.uy-bar { background: rgb(var(--c-surface-2)); }
+.uy-bar i { background: #1f7a4d; }
+.uy-tile { border: 1px solid rgb(var(--c-border)); border-radius: 16px; }
+.uy-hero { animation: uy-soft 0.3s; }
 @keyframes uy-soft { from { opacity: 0; transform: translateY(8px); } }
-.calm .uy-tile.ok, .calm .uy-opt.ok { box-shadow: 0 0 0 4px #1f7a4d; }
-.calm .uy-tile.no, .calm .uy-opt.no { box-shadow: 0 0 0 3px #b8382c; }
-.calm .uy-big { background: #c94a1b; color: #fff; border-radius: 14px; box-shadow: none; }
-.calm .uy-big:active { transform: none; filter: brightness(0.92); }
-.calm .uy-ear { background: #0e3f73; color: #fff; }
-.calm .uy-shelf { padding: 0; background: none; }
-.calm .uy-say { display: block; width: 100%; margin: 0; border: 1px solid rgb(var(--c-border)); border-radius: 16px; }
-.calm .uy-tm { background: rgb(var(--c-surface-2)); }
-.calm .uy-tm i { background: #0e3f73; }
-.calm .uy-art button { border-radius: 14px; box-shadow: none !important; color: #fff; }
-.calm .uy-opt { border: 2px solid rgb(var(--c-border)); border-radius: 14px; background: rgb(var(--c-surface)); color: rgb(var(--c-text)); }
-.calm .uy-ms { border: 1px solid rgb(var(--c-border)); border-radius: 16px 16px 16px 4px; background: rgb(var(--c-surface)); color: rgb(var(--c-text)); }
-.calm .uy-ms.me { border-color: #0e3f73; border-radius: 16px 16px 4px 16px; background: #0e3f73; color: #fff; }
+.uy-tile.ok, .uy-opt.ok { box-shadow: 0 0 0 4px #1f7a4d; }
+.uy-tile.no, .uy-opt.no { box-shadow: 0 0 0 3px #b8382c; }
+.uy-big { background: #c94a1b; color: #fff; border-radius: 14px; box-shadow: none; }
+.uy-big:active { transform: none; filter: brightness(0.92); }
+.uy-ear { background: #0e3f73; color: #fff; }
+.uy-shelf { padding: 0; background: none; }
+.uy-say { display: block; width: 100%; margin: 0; border: 1px solid rgb(var(--c-border)); border-radius: 16px; }
+.uy-tm { background: rgb(var(--c-surface-2)); }
+.uy-tm i { background: #0e3f73; }
+.uy-art button { border-radius: 14px; box-shadow: none !important; color: #fff; }
+.uy-opt { border: 2px solid rgb(var(--c-border)); border-radius: 14px; background: rgb(var(--c-surface)); color: rgb(var(--c-text)); }
+.uy-ms { border: 1px solid rgb(var(--c-border)); border-radius: 16px 16px 16px 4px; background: rgb(var(--c-surface)); color: rgb(var(--c-text)); }
+.uy-ms.me { border-color: #0e3f73; border-radius: 16px 16px 4px 16px; background: #0e3f73; color: #fff; }
 .uy-place { flex: none; width: calc(100% + 32px); max-width: none; height: 27dvh; margin: 0 -16px; object-fit: cover; object-position: 50% 18%; }

@@ -10,18 +10,14 @@ import { useI18n } from '../i18n/I18nProvider'
 import { useCourse, useCoursePaths } from '../lang/CourseContext'
 import { FROM_MODULE, useBackToModule, useHistoryAnchor } from '../lib/useHistoryAnchor'
 import { useFeedback } from '../ui/useFeedback'
-import { houseSvg, STAGES } from './house'
-import { partName } from './HousePage'
-import { articleOf, audioKeyOf, builtCount, fieldModules, isLearner, nextOf, nextUyLesson, planLesson, playField, UY_FIELD, type Step, type Word } from './plan'
+import { articleOf, audioKeyOf, fieldModules, isLearner, nextOf, planLesson, playField, type Step, type Word } from './plan'
 import { faceOf, photoOf } from './scenes'
 import { preloadVoice, useVoice } from './voice'
 import './uy.css'
 
 type Mark = (ok: boolean, key: string, de: string, tr: L3) => void
-/** photo — realistik soha: mavzu boʻladigan ish joyi rasmi (sokin koʻrinish); null — qurilish. */
-type StepProps = { photo: string | null; field: string; voice: (key: string, text: string) => void; mark: Mark; next: () => void }
-
-const COLORS: Record<Step['k'], string> = { meet: '#b8431a', hear: '#0e3f73', order: '#1f6246', article: '#17324f', gap: '#5b3a8c', chat: '#1f628f' }
+/** photo — mavzu boʻladigan ish joyi rasmi. */
+type StepProps = { photo: string; field: string; voice: (key: string, text: string) => void; mark: Mark; next: () => void }
 
 /** Kechiktirilgan amal: ekran yopilsa bekor boʻladi. */
 function useLater() {
@@ -112,43 +108,17 @@ function Hear({ w, options, voice, mark, next }: { w: Word; options: Word[] } & 
   )
 }
 
-/** Usta (kaskada) yoki mijoz. */
-function Boss({ client = false }: { client?: boolean }) {
-  return (
-    <svg viewBox="0 0 128 132" aria-hidden className="block w-full">
-      <path d="M8 132q2-44 56-44t56 44z" fill={client ? '#7a4fb0' : '#1d5c9e'} />
-      {!client && <path d="M28 132V98l12-6v40zM100 132V98l-12-6v40z" fill="#EE6A3A" />}
-      <rect x="52" y="78" width="24" height="18" fill="#d9a27d" />
-      {client && <path d="M30 58q-6-50 34-50t34 50l4 34H26z" fill="#6b3b22" />}
-      <ellipse cx="64" cy="58" rx="29" ry="33" fill="#f0c3a0" />
-      {client ? <path d="M35 50q6-30 30-30t29 30q-14-4-22-16-12 14-37 16" fill="#6b3b22" /> : <path d="M35 60q2 38 29 38t29-38q-8 12-18 10-11-4-22 0-10 2-18-10" fill="#7a4a2b" />}
-      <path d="M52 76q12 8 24 0" stroke={client ? '#a2433a' : '#fff'} strokeWidth="4" fill="none" strokeLinecap="round" />
-      <circle cx="53" cy="56" r="3.6" fill="#1b2733" />
-      <circle cx="75" cy="56" r="3.6" fill="#1b2733" />
-      <path d="M46 47h13M69 47h13" stroke="#5e3820" strokeWidth="4" strokeLinecap="round" />
-      {!client && (
-        <>
-          <path d="M30 42q2-34 34-34t34 34z" fill="#FFC93C" />
-          <rect x="25" y="38" width="78" height="8" rx="4" fill="#e0a313" />
-          <rect x="58" y="3" width="12" height="28" rx="5" fill="#ffe08a" />
-        </>
-      )}
-    </svg>
-  )
-}
-
-function Order({ rounds, shelf, photo, voice, mark, next }: { rounds: Word[]; shelf: Word[] } & StepProps) {
+function Order({ rounds, shelf, voice, mark, next }: { rounds: Word[]; shelf: Word[] } & StepProps) {
   const { lang, t } = useI18n()
   const later = useLater()
   const [i, setI] = useState(0)
   const [state, setState] = useState<Record<string, 'ok' | 'no'>>({})
   const [given, setGiven] = useState<string[]>([])
   const [solved, setSolved] = useState(false)
-  const boss = useRef<HTMLDivElement>(null)
   const first = useRef(true)
   const w = rounds[i]
   useEffect(() => voice(`${w.key}-x`, w.example!.term), [w, voice])
-  const pick = (o: Word, el: HTMLButtonElement) => {
+  const pick = (o: Word) => {
     if (solved || state[o.id] || given.includes(o.id)) return
     const ok = o.id === w.id
     if (first.current || ok) mark(ok, `${w.id}:x`, w.example!.term, w.example!.tr)
@@ -159,7 +129,6 @@ function Order({ rounds, shelf, photo, voice, mark, next }: { rounds: Word[]; sh
     }
     setSolved(true)
     setState({ [o.id]: 'ok' })
-    fly(el, boss.current)
     later(() => setGiven((g) => [...g, o.id]), 80)
     later(() => {
       if (i + 1 >= rounds.length) return next()
@@ -171,45 +140,25 @@ function Order({ rounds, shelf, photo, voice, mark, next }: { rounds: Word[]; sh
   }
   return (
     <>
-      <div className={photo ? '' : 'uy-boss'}>
-        {!photo && (
-          <div ref={boss}>
-            <Boss />
-          </div>
-        )}
+      <div>
         <button type="button" className="uy-say" lang="de" onClick={() => voice(`${w.key}-x`, w.example!.term)}>
-          {photo && <IconVolume size={22} className="mr-2 inline-block align-[-4px]" aria-hidden />}
+          <IconVolume size={22} className="mr-2 inline-block align-[-4px]" aria-hidden />
           {w.example!.term}
           {solved && <small lang={lang}>{w.example!.tr[lang]}</small>}
         </button>
       </div>
       <p className="uy-tip" aria-live="polite">
-        {solved ? t('uy.right') : t(photo ? 'foto.about' : 'uy.about')}
+        {solved ? t('uy.right') : t('foto.about')}
       </p>
       <div className="uy-shelf">
         {shelf.map((o) => (
-          <button key={o.id} type="button" aria-label={o.tr[lang]} className={`uy-tile ${state[o.id] ?? ''}`} onClick={(e) => pick(o, e.currentTarget)}>
+          <button key={o.id} type="button" aria-label={o.tr[lang]} className={`uy-tile ${state[o.id] ?? ''}`} onClick={() => pick(o)}>
             {!given.includes(o.id) && <Pic w={o} />}
           </button>
         ))}
       </div>
     </>
   )
-}
-
-/** Rasm ustaning qoʻliga "uchadi" (faqat bezak). */
-function fly(from: HTMLElement, to: HTMLElement | null) {
-  const img = from.querySelector('img')
-  if (!img || !to || window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return
-  const a = img.getBoundingClientRect()
-  const b = to.getBoundingClientRect()
-  const c = img.cloneNode() as HTMLElement
-  c.className = 'uy-fly'
-  Object.assign(c.style, { left: `${a.left}px`, top: `${a.top}px`, width: `${a.width}px`, height: `${a.height}px` })
-  document.body.append(c)
-  void c.offsetWidth
-  Object.assign(c.style, { left: `${b.left + 52}px`, top: `${b.top + 54}px`, width: '62px', height: '62px' })
-  window.setTimeout(() => c.remove(), 1400)
 }
 
 const ART = [
@@ -339,19 +288,9 @@ function Chat({ step, photo, field, voice, mark, next }: { step: Extract<Step, {
   }, [n, wrong])
   const bad = ask ? step.wrong[n] : undefined
   const options: DialogLine[] = ask ? (bad ? seededShuffle([ask, bad], `${step.key}:${n}`) : [ask]) : []
-  const client = lines[0].speaker.uz !== 'Usta'
   return (
     <>
-      {photo ? (
-        <img src={photo} alt="" className="uy-place" />
-      ) : (
-      <div className="flex items-center justify-center gap-3">
-        <span className="h-14 w-14 overflow-hidden rounded-full bg-white/25">
-          <Boss client={client && /mijoz|egasi/i.test(lines[0].speaker.uz)} />
-        </span>
-        <h2 className="!text-xl">{lines[0].speaker[lang]}</h2>
-      </div>
-      )}
+      <img src={photo} alt="" className="uy-place" />
       <div className="uy-chat" ref={box}>
         {lines.slice(0, n).map((l, i) =>
           isLearner(l) ? (
@@ -361,10 +300,10 @@ function Chat({ step, photo, field, voice, mark, next }: { step: Extract<Step, {
             </div>
           ) : (
             <div key={i} className="flex items-end gap-2">
-              {photo && <Face field={field} line={l} />}
+              <Face field={field} line={l} />
               <button type="button" className="uy-ms" lang="de" onClick={() => voice(`${step.key}-${i + 1}`, l.text)}>
                 {l.text}
-                <small lang={lang}>{photo ? `${l.speaker[lang]}: ${l.tr[lang]}` : l.tr[lang]}</small>
+                <small lang={lang}>{`${l.speaker[lang]}: ${l.tr[lang]}`}</small>
               </button>
             </div>
           )
@@ -396,9 +335,7 @@ function Chat({ step, photo, field, voice, mark, next }: { step: Extract<Step, {
   )
 }
 
-const CONFETTI = ['#EE6A3A', '#FFC93C', '#0E3F73', '#ffffff', '#2f9a5b']
-
-function Finish({ lesson, photo, field, summary, built, isNew, seconds, voice }: { lesson: Lesson; photo: string | null; field: string; summary: ReturnType<typeof summarize>; built: number; isNew: boolean; seconds: number; voice: StepProps['voice'] }) {
+function Finish({ lesson, photo, field, summary, seconds, voice }: { lesson: Lesson; photo: string; field: string; summary: ReturnType<typeof summarize>; seconds: number; voice: StepProps['voice'] }) {
   const { lang, t } = useI18n()
   const nav = useNavigate()
   const loc = useLocation()
@@ -408,21 +345,15 @@ function Finish({ lesson, photo, field, summary, built, isNew, seconds, voice }:
   const { progress } = useWords()
   const leave = useBackToModule(paths.profession(field as Direction))
   const has = (id: string) => id === lesson.id || id in results
-  const next = photo ? nextOf(fieldModules(field, course.modules).map((m) => m.id), has, course.lessons) : nextUyLesson(has, course.lessons)
+  const next = nextOf(fieldModules(field, course.modules).map((m) => m.id), has, course.lessons)
   const left = course.lessons.filter((l) => l.moduleId === lesson.moduleId && !has(l.id)).length
-  const confetti = useMemo(() => (isNew ? Array.from({ length: 30 }, (_, i) => ({ left: `${(i * 37) % 100}%`, background: CONFETTI[i % 5], animationDelay: `${(i % 9) / 10}s` })) : []), [isNew])
   const percent = summary.total ? Math.round((summary.score / summary.total) * 100) : 100
   return (
-    <div className="uy-les !p-0" style={{ background: '#8ccbf2' }}>
-      <div className="uy-scene relative min-h-0 flex-1">
-        {photo ? <img src={photo} alt="" className="h-full w-full object-cover object-[50%_20%]" /> : <div className="h-full" dangerouslySetInnerHTML={{ __html: houseSvg(built, isNew ? built : 0, t('uy.sceneLabel', { n: built, total: STAGES.length })) }} />}
-        {confetti.map((s, i) => (
-          <i key={i} className="uy-cf" style={s} aria-hidden />
-        ))}
-      </div>
+    <div className="uy-les !p-0">
+      <img src={photo} alt="" className="min-h-0 w-full flex-1 object-cover object-[50%_20%]" />
       <div className="relative -mt-5 max-h-[62dvh] overflow-y-auto rounded-t-[26px] bg-surface px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-5 text-center text-ink">
-        <h1 className="text-2xl font-semibold leading-tight">{photo ? (left > 0 ? t('german.done') : t('foto.topicDone')) : isNew ? t(partName(built)) : t('german.done')}</h1>
-        <p className="mt-1 text-base text-ink-2">{photo ? course.moduleById(lesson.moduleId)?.title[lang] : isNew ? t('uy.partAdded') : left > 0 ? t('uy.left', { n: left }) : course.moduleById(lesson.moduleId)?.title[lang]}</p>
+        <h1 className="text-2xl font-semibold leading-tight">{left > 0 ? t('german.done') : t('foto.topicDone')}</h1>
+        <p className="mt-1 text-base text-ink-2">{course.moduleById(lesson.moduleId)?.title[lang]}</p>
         {progress.met && <p role="status" className="mx-auto mt-2 w-fit rounded-full bg-success-soft px-3 py-1 text-base font-semibold text-success-text">{t('german.goal.done')}</p>}
         <dl className="my-4 grid grid-cols-3">
           {[
@@ -466,7 +397,7 @@ function Finish({ lesson, photo, field, summary, built, isNew, seconds, voice }:
             </button>
           )}
           <button type="button" className="min-h-[48px] w-full text-base font-semibold text-trust-text" onClick={leave}>
-            {t(photo ? 'foto.home' : 'uy.home')}
+            {t('foto.home')}
           </button>
         </div>
       </div>
@@ -479,12 +410,12 @@ export default function PlayLesson({ lesson }: { lesson: Lesson }) {
   const { t } = useI18n()
   const course = useCourse()
   const paths = useCoursePaths()
-  const { results, record } = useLessons()
+  const { record } = useLessons()
   const { learn, addDone } = useWords()
   const fx = useFeedback()
   const voice = useVoice()
-  const field = playField(lesson.id) ?? UY_FIELD
-  const photo = photoOf(lesson.id)
+  const field = playField(lesson.id)!
+  const photo = photoOf(lesson.id)!
   const leave = useBackToModule(paths.profession(field as Direction))
   useHistoryAnchor(paths.profession(field as Direction), FROM_MODULE)
   const exercises = course.exercisesOf(lesson.id)
@@ -492,7 +423,7 @@ export default function PlayLesson({ lesson }: { lesson: Lesson }) {
   const [i, setI] = useState(0)
   const [combo, setCombo] = useState(0)
   const [exit, setExit] = useState(false)
-  const [end, setEnd] = useState<{ summary: ReturnType<typeof summarize>; built: number; isNew: boolean; seconds: number } | null>(null)
+  const [end, setEnd] = useState<{ summary: ReturnType<typeof summarize>; seconds: number } | null>(null)
   /** Har savol bir marta sanaladi: birinchi urinish hisobga oʻtadi. */
   const marks = useRef(new Map<string, Outcome>())
   const started = useRef(Date.now())
@@ -526,17 +457,15 @@ export default function PlayLesson({ lesson }: { lesson: Lesson }) {
     if (over.current) return
     over.current = true
     const summary = summarize(exercises, [...marks.current.values()])
-    const before = builtCount((id) => id in results, course.lessons)
-    const built = builtCount((id) => id === lesson.id || id in results, course.lessons)
     record(lesson.id, summary.score, summary.total)
     learn(course.wordIdsOfLesson(lesson.id))
     addDone()
-    setEnd({ summary, built, isNew: built > before, seconds: Math.round((Date.now() - started.current) / 1000) })
+    setEnd({ summary, seconds: Math.round((Date.now() - started.current) / 1000) })
   }
   if (end) return <Finish lesson={lesson} photo={photo} field={field} voice={voice} {...end} />
   const p: StepProps = { photo, field, voice, mark, next }
   return (
-    <div className={`uy-les ${photo ? 'calm' : ''}`} style={photo ? undefined : { backgroundColor: COLORS[step.k] }}>
+    <div className="uy-les">
       <header className="flex items-center gap-2 pb-1">
         <button type="button" onClick={() => setExit(true)} aria-label={t('german.exit')} className="-ml-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-full">
           <IconX size={26} aria-hidden />

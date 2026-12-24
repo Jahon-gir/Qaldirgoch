@@ -10,12 +10,9 @@ import { isDirection, visibleModules } from '../../german/logic'
 import { useCourse, useCoursePaths } from '../../lang/CourseContext'
 import { useBack } from '../../lib/useHistoryAnchor'
 import { levelName } from '../../lang/text'
-import { UY_FIELD } from '../../uy/plan'
 import { isPhotoField } from '../../uy/scenes'
 import { lazyPage } from '../lazyPage'
 
-/** Qurilish sohasi: "Uy quramiz" sahnasi (0.36.0). */
-const HousePage = lazyPage(() => import('../../uy/HousePage'))
 /** Realistik rasmli sohalar (0.37.0). */
 const PhotoFieldPage = lazyPage(() => import('../../uy/PhotoFieldPage'))
 
@@ -28,7 +25,6 @@ export default function ProfessionModules() {
   const back = useBack(paths.professions)
   const { results } = useLessons()
   if (!isDirection(soha) || soha === 'general' || !course.directions?.includes(soha)) return <Navigate to={paths.professions} replace />
-  if (soha === UY_FIELD && course.id === 'de') return <HousePage />
   if (isPhotoField(soha) && course.id === 'de') return <PhotoFieldPage field={soha} />
   const modules = visibleModules(soha, course.modules).filter((m) => m.direction === soha)
   const levels = [...new Set(modules.map((m) => m.level))]

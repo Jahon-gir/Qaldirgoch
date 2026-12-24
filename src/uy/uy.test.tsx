@@ -28,15 +28,7 @@ afterEach(() => { cleanup(); vi.useRealTimers() })
 const wait = (ms: number) => act(() => { vi.advanceTimersByTime(ms) })
 const btn = (name: string | RegExp) => screen.getByRole('button', { name })
 
-describe('Uy quramiz: ekran', () => {
-  it('soha sahifasi: uy sahnasi, 14 mavzu, boshlash tugmasi', async () => {
-    app('/til/kasblar/technical')
-    expect(await screen.findByRole('img', { name: /14 qismdan 0 tasi/ }, { timeout: 8000 })).toBeTruthy()
-    expect(screen.getByRole('link', { name: 'Boshlash: Asboblar' }).getAttribute('href')).toBe('/til/dars/technical-asboblar-l1')
-    fireEvent.click(btn(/Tom ishlari/))
-    expect(screen.getAllByRole('link', { name: /^Tom ishlari, / })).toHaveLength(3)
-  })
-
+describe('ish joyi rasmli soha: ekran', () => {
   it('Parvarish: ish joyi rasmi, darajalar, keyingi dars va mavzular', async () => {
     app('/til/kasblar/care')
     expect((await screen.findByRole('link', { name: /^Boshlash/ }, { timeout: 8000 })).getAttribute('href')).toBe('/til/dars/care-parvarish-l1')
@@ -44,7 +36,7 @@ describe('Uy quramiz: ekran', () => {
     expect(screen.getAllByRole('link').filter((a) => a.getAttribute('href')?.startsWith('/til/modul/care-'))).toHaveLength(18)
   })
 
-  it('dars oxirigacha oʻynaladi: natija, takrorlash qutisi saqlanadi; mavzu tugasa uyga qism qoʻshiladi', async () => {
+  it('dars oxirigacha oʻynaladi: natija, takrorlash qutisi saqlanadi; mavzu tugadi', async () => {
     const id = 'technical-asboblar-l3'
     const done = (x: string) => ({ lessonId: x, score: 1, total: 1, completedAt: '2026-12-01T00:00:00.000Z' })
     localStorage.setItem('qaldirgoch.lessons', JSON.stringify({ 'technical-asboblar-l1': done('technical-asboblar-l1'), 'technical-asboblar-l2': done('technical-asboblar-l2') }))
@@ -68,8 +60,7 @@ describe('Uy quramiz: ekran', () => {
         wait(2500)
       }
     }
-    expect(screen.getByRole('heading', { name: 'Asboblar furgoni' })).toBeTruthy()
-    expect(screen.getByRole('img', { name: /14 qismdan 1 tasi/ })).toBeTruthy()
+    expect(screen.getByRole('heading', { name: 'Mavzu tugadi' })).toBeTruthy()
     const r = JSON.parse(localStorage.getItem('qaldirgoch.lessons')!)[id]
     expect(r.total - r.score).toBe(1) // bitta xato bir marta sanaldi
     expect(Object.keys(JSON.parse(localStorage.getItem('qaldirgoch.words')!))).toEqual(expect.arrayContaining(DE_COURSE.wordIdsOfLesson(id)))
