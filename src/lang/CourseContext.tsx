@@ -1,7 +1,10 @@
-import { createContext, useContext, useEffect, useMemo } from 'react'
-import { isFieldLoaded, requestField } from '../content/fields'
+import { createContext, useContext, useEffect, useMemo, useState, useSyncExternalStore } from 'react'
+import { fieldOfPath, fieldsVersion, isFieldLoaded, loadField, onFieldsChange } from '../content/fields'
+import { Button } from '../components/ui/Button'
+import { useT } from '../i18n/I18nProvider'
+import { PageFallback } from '../pages/lazyPage'
 import { useDirection } from '../german/useDirection'
-import { Outlet } from 'react-router-dom'
+import { Outlet, useLocation } from 'react-router-dom'
 import { DE_COURSE } from './de'
 import { coursePaths } from './paths'
 import { courseOf } from './registry'
@@ -19,14 +22,37 @@ export const useCoursePaths = () => {
 
 /** Marshrut qatlami: ichidagi sahifalar shu kurs bilan ishlaydi (nemis sahifa komponentlari qayta ishlatiladi). Kurs oldin loadCourse bilan yuklangan boʻladi (App.tsx). */
 export function CourseScope({ id }: { id: CourseId }) {
-  // Yoʻnalish yuklanmagan sohaga oʻzgarsa — paketini olish uchun sahifa qayta yuklanadi (content/fields.ts)
   const { direction } = useDirection()
+  // Soha qoʻshilganda kurs yangi obyekt boʻladi — ekranlar qayta hisoblanadi (0.35.3)
+  const version = useSyncExternalStore(onFieldsChange, fieldsVersion)
+  const course = useMemo(() => (version ? { ...courseOf(id) } : courseOf(id)), [id, version])
+  // Yoʻnalish oʻzgarsa — paketi orqa fonda olinadi
   useEffect(() => {
-    if (!isFieldLoaded(id, direction)) requestField(id, direction)
+    void loadField(id, direction).catch(() => undefined)
   }, [id, direction])
+  // Ochilayotgan sahifa sohasi hali yoʻq — faqat shu paket kutiladi, ilova qayta yuklanmaydi
+  const need = fieldOfPath(useLocation().pathname, id)
   return (
-    <CourseContext.Provider value={courseOf(id)}>
-      <Outlet />
+    <CourseContext.Provider value={course}>
+      {need && !isFieldLoaded(id, need) ? <FieldGate key={need} id={id} field={need} /> : <Outlet />}
     </CourseContext.Provider>
+  )
+}
+
+/** Soha paketi olinayotganda kutish; internet boʻlmasa — qayta urinish tugmasi. */
+function FieldGate({ id, field }: { id: CourseId; field: string }) {
+  const t = useT()
+  const [failed, setFailed] = useState(false)
+  const load = () => {
+    setFailed(false)
+    loadField(id, field).catch(() => setFailed(true))
+  }
+  useEffect(load, [id, field])
+  if (!failed) return <PageFallback />
+  return (
+    <div role="alert" className="mx-auto flex min-h-[50vh] max-w-xs flex-col items-center justify-center gap-4 text-center">
+      <p className="text-base text-ink-2">{t('field.loadError')}</p>
+      <Button onClick={load}>{t('field.retry')}</Button>
+    </div>
   )
 }

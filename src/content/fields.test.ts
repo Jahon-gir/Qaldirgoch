@@ -4,7 +4,11 @@ vi.unmock('./german/packs')
 import { lessonsOf } from '../german/logic'
 import { COURSES } from '../lang/allCourses'
 import { staticModuleCount } from '../lang/ids'
-import { fieldOfId, isFieldLoaded, packFieldOf, wantedFields } from './fields'
+import { extendCourse, makeCourse } from '../lang/course'
+import { DE_COURSE } from '../lang/de'
+import { DE_PACKS } from './german/packs'
+import { packsToCourse } from './pack/toCourse'
+import { fieldOfId, fieldOfPath, isFieldLoaded, packFieldOf, wantedFields } from './fields'
 
 describe('soha paketlarini tanlab yuklash', () => {
   it('id dan soha', () => {
@@ -31,5 +35,25 @@ describe('soha paketlarini tanlab yuklash', () => {
         expect(staticModuleCount(c.id, d), `${c.id}/${d}`).toBe(live)
       }
     }
+  })
+  it('manzildan kerakli soha', () => {
+    expect(fieldOfPath('/til/kasblar/care', 'de')).toBe('care')
+    expect(fieldOfPath('/til/dars/technical-asboblar-l1', 'de')).toBe('technical')
+    expect(fieldOfPath('/til/ko/test/ko-field-food', 'ko')).toBe('food')
+    expect(fieldOfPath('/til/kasblar', 'de')).toBeUndefined()
+    expect(fieldOfPath('/til/dars/a1-m1-l1', 'de')).toBeUndefined()
+  })
+  it('soha kursga joyida qoʻshiladi: natija birdan yuklangan kurs bilan bir xil', () => {
+    const part = packsToCourse(DE_PACKS.filter((p) => p.field === 'technical'))
+    const c = makeCourse({ ...DE_COURSE, modules: [], lessons: [], vocab: [], gaps: [], exercisesOf: (id) => part.exercises[id] ?? [] })
+    expect(c.moduleById('technical-asboblar')).toBeUndefined()
+    extendCourse(c, part)
+    extendCourse(c, part) // ikkinchi marta — takror yoʻq
+    expect(c.modules).toHaveLength(14)
+    expect(c.lessonById('technical-asboblar-l1')?.moduleId).toBe('technical-asboblar')
+    expect(c.wordById('technical-asboblar-hammer')?.term).toBe('der Hammer')
+    const full = DE_COURSE.vocab.filter((w) => w.moduleId.startsWith('technical-')).map((w) => w.id).sort()
+    expect(c.vocab.map((w) => w.id).sort()).toEqual(full)
+    expect(c.wordIdsOfLesson('technical-asboblar-l1')).toEqual(DE_COURSE.wordIdsOfLesson('technical-asboblar-l1'))
   })
 })

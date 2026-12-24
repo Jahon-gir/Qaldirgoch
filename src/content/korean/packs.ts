@@ -15,3 +15,10 @@ const FILES = Object.entries(ALL).filter(([path]) => WANT === 'all' || WANT.has(
 markLoaded('ko', WANT)
 export const KO_PACKS: ContentPack[] = (await Promise.all(FILES.map((load) => load()))).sort((a, b) => a.order - b.order)
 export const KO_PACK_COURSE = packsToCourse(KO_PACKS, { icons: LESSON_ICON_NAMES, prefix: 'ko-' })
+
+/** Bitta soha paketini keyin yuklash (0.35.3): kurs qismi sifatida qaytadi. */
+export async function loadKoPack(field: string) {
+  const load = ALL[`../packs/ko/${field}.json`]
+  if (!load) throw new Error(`paket yoʻq: ${field}`)
+  return packsToCourse([await load()], { icons: LESSON_ICON_NAMES, prefix: 'ko-' })
+}

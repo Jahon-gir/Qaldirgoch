@@ -399,6 +399,8 @@ export const uz = {
   'account.signOutNote': 'Chiqsangiz, shu telefondagi profil nusxasi oʻchiriladi.',
 
   'sync.loading': 'Yuklanmoqda…',
+  'field.loadError': 'Darslar yuklanmadi. Internetni tekshiring.',
+  'field.retry': 'Qayta urinish',
   'sync.ask.title': 'Profilingizni akkauntga koʻchiramizmi?',
   'sync.ask.text': 'Shu telefonda mehmon sifatida toʻldirgan profilingiz bor. Akkauntga koʻchirsangiz, boshqa telefonda ham ochiladi.',
   'sync.ask.yes': 'Ha, koʻchirish',

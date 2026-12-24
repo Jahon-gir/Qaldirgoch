@@ -3,17 +3,14 @@ import type { Direction } from './german/types'
 
 /*
  * Qaysi soha paketlari yuklanadi (0.35.0). Hammasi emas: "umumiy" + foydalanuvchi yoʻnalishi + progressi bor sohalar
- * + u ochgan boshqa sohalar. Kurs boʻlagi (packs.ts) yuklanayotganda localStorage dan oʻqiladi — profil va progress keshi
- * shu yerda saqlanadi (ProfileProvider, LessonsProvider, WordsProvider).
- * Yuklanmagan soha kerak boʻlsa (yoʻnalish oʻzgardi, boshqa kasb ochildi) — u roʻyxatga qoʻshiladi va sahifa qayta yuklanadi:
- * kurs maʼlumotlari sinxron (top-level await) boʻlgani uchun bu eng ishonchli yoʻl; bu kamdan-kam boʻladi.
+ * Kurs boʻlagi (packs.ts) yuklanayotganda localStorage dan oʻqiladi — profil va progress keshi shu yerda saqlanadi
+ * (ProfileProvider, LessonsProvider, WordsProvider).
+ * Boshqa soha ochilsa — faqat uning paketi olinadi va kursga joyida qoʻshiladi (loadField, 0.35.3); sahifa qayta yuklanmaydi.
  */
 export type FieldCourse = 'de' | 'ko'
 type Wanted = ReadonlySet<string> | 'all'
 
 const KEYS = { profile: 'qaldirgoch.profile', lessons: 'qaldirgoch.lessons', words: 'qaldirgoch.words' }
-const extraKey = (c: FieldCourse) => `qaldirgoch.fields.${c}`
-const RELOAD_KEY = 'qaldirgoch.fields.reload'
 
 function read(key: string): unknown {
   try {
@@ -47,22 +44,13 @@ export function wantedFields(course: FieldCourse): Wanted {
     const o = read(key)
     if (o && typeof o === 'object') for (const id of Object.keys(o)) { const f = fieldOfId(id, course); if (f) set.add(f) }
   }
-  const extra = read(extraKey(course))
-  if (Array.isArray(extra)) for (const f of extra) if (isDirection(f)) set.add(f)
   return set
 }
 
-const LOADED: Partial<Record<FieldCourse, Wanted>> = {}
+const LOADED: Partial<Record<FieldCourse, Set<string> | 'all'>> = {}
 /** packs.ts chaqiradi: qaysi sohalar yuklangani. */
 export function markLoaded(course: FieldCourse, w: Wanted) {
-  LOADED[course] = w
-  // Soʻralgan soha yuklandi — qayta yuklash belgisini tozalaymiz
-  try {
-    const tag = sessionStorage.getItem(RELOAD_KEY)
-    if (tag?.startsWith(`${course}:`) && (w === 'all' || w.has(tag.slice(course.length + 1)))) sessionStorage.removeItem(RELOAD_KEY)
-  } catch {
-    /* sessionStorage yoʻq */
-  }
+  LOADED[course] = w === 'all' ? 'all' : new Set(w)
 }
 /** Soha yuklanganmi (kurs hali yuklanmagan boʻlsa — ha deb hisoblanadi: tekshiruv kurs ichida qilinadi). */
 export function isFieldLoaded(course: FieldCourse, field: string): boolean {
@@ -72,22 +60,45 @@ export function isFieldLoaded(course: FieldCourse, field: string): boolean {
 /** Faylning paket nomi: "../packs/de/care.json" → "care". */
 export const packFieldOf = (path: string) => path.split('/').pop()!.replace(/\.json$/, '')
 
-/**
- * Yuklanmagan sohani soʻrash: roʻyxatga qoʻshib sahifani qayta yuklaydi (true). Shu soha uchun hozirgina qayta yuklangan
- * boʻlsa (masalan localStorage ishlamaydi) — qayta yuklamaydi (false), cheksiz aylanish boʻlmasin.
- */
-export function requestField(course: FieldCourse, field: string): boolean {
-  if (isFieldLoaded(course, field) || !isDirection(field)) return false
-  const tag = `${course}:${field}`
-  try {
-    if (sessionStorage.getItem(RELOAD_KEY) === tag) return false
-    const extra = read(extraKey(course))
-    const list = Array.isArray(extra) ? extra.filter(isDirection) : []
-    localStorage.setItem(extraKey(course), JSON.stringify([...new Set([...list, field])]))
-    sessionStorage.setItem(RELOAD_KEY, tag)
-  } catch {
-    return false
-  }
-  window.location.reload()
-  return true
+/* ---------- Sohani joyida qoʻshish ---------- */
+
+const loaders: Partial<Record<FieldCourse, (field: string) => Promise<void>>> = {}
+/** Kurs (lang/de.ts, lang/ko.ts) oʻzi beradi: paketni olib, kursga qoʻshadi. */
+export const setFieldLoader = (course: FieldCourse, load: (field: string) => Promise<void>) => void (loaders[course] = load)
+
+let version = 0
+const listeners = new Set<() => void>()
+/** Soha qoʻshilganda oʻzgaradi — ekranlar yangi kurs bilan qayta chiziladi (CourseScope). */
+export const fieldsVersion = () => version
+export function onFieldsChange(fn: () => void) {
+  listeners.add(fn)
+  return () => void listeners.delete(fn)
+}
+
+const pending = new Map<string, Promise<void>>()
+/** Sohani yuklash (bir marta). Tarmoq xatosida rad etiladi — keyin qayta urinsa boʻladi. */
+export function loadField(course: FieldCourse, field: string): Promise<void> {
+  const load = loaders[course]
+  if (isFieldLoaded(course, field) || !isDirection(field) || !load) return Promise.resolve()
+  const key = `${course}:${field}`
+  const running = pending.get(key)
+  if (running) return running
+  const p = load(field)
+    .then(() => {
+      const w = LOADED[course]
+      if (w && w !== 'all') w.add(field)
+      version++
+      listeners.forEach((fn) => fn())
+    })
+    .finally(() => pending.delete(key))
+  pending.set(key, p)
+  return p
+}
+
+/** Manzildan kerakli soha: "/til/kasblar/care", "/til/dars/care-dori-l1", "/til/ko/test/ko-field-care". */
+export function fieldOfPath(pathname: string, course: FieldCourse): string | undefined {
+  const m = /\/(kasblar|modul|dars|lugat|test)\/([^/]+)/.exec(pathname)
+  if (!m) return undefined
+  if (m[1] === 'kasblar') return isDirection(m[2]) ? m[2] : undefined
+  return fieldOfId(decodeURIComponent(m[2]), course)
 }
