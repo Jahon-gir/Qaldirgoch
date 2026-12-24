@@ -69,7 +69,7 @@ export default defineConfig({
         // Soʻz rasmlari (~2500 ta, ~25 MB) oldindan yuklanmaydi: dars ochilganda olinadi va keshda qoladi.
         // Soha paketlari (assets/packs, ~5 MB) ham oldindan yuklanmaydi (0.35.1): oʻrnatishda faqat ilova qobigʻi (~1,5 MB).
         // Kurs ochilganda kerakli sohalar olinadi va keshda qoladi — keyin oflayn ishlaydi.
-        globIgnores: ['**/content/*/img/**', '**/assets/packs/**', 'migra-icon-512.png', 'migra-icon-maskable-512.png'],
+        globIgnores: ['**/content/*/img/**', '**/content/*/scene/**', '**/assets/packs/**', 'migra-icon-512.png', 'migra-icon-maskable-512.png'],
         // 512 px ikonkalar (~530 KB) faqat oʻrnatishda kerak — telefon ularni oʻzi oladi, oflayn keshga shart emas
         runtimeCaching: [
           {
@@ -81,10 +81,10 @@ export default defineConfig({
             // Yozilgan ovozlar (0.36.0): dars ochilganda olinadi, keyin oflayn ham ishlaydi
             urlPattern: ({ url }) => /\/content\/[^/]+\/audio\//.test(url.pathname),
             handler: 'CacheFirst',
-            options: { cacheName: 'ovozlar-1', expiration: { maxEntries: 1500 } }
+            options: { cacheName: 'ovozlar-1', expiration: { maxEntries: 8000 } }
           },
           {
-            urlPattern: ({ url }) => /\/content\/[^/]+\/img\//.test(url.pathname),
+            urlPattern: ({ url }) => /\/content\/[^/]+\/(img|scene)\//.test(url.pathname),
             handler: 'CacheFirst',
             options: { cacheName: 'soz-rasmlari-2', expiration: { maxEntries: 3000 } }
           }

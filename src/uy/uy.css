@@ -56,3 +56,25 @@
 .uy-cf { position: absolute; top: -20px; width: 10px; height: 16px; animation: uy-cf 2.6s linear both; }
 @keyframes uy-cf { to { transform: translateY(110dvh) rotate(720deg); } }
 @media (prefers-reduced-motion: reduce) { .uy-les *, .uy-scene * { animation: none !important; transition: none !important; } .uy-tm { visibility: hidden; } }
+
+/* Realistik sohalar (0.37.0): sokin koʻrinish — ilova ranglari, yorqin fonlar yoʻq (tungi rejimda ham) */
+.uy-les.calm { background: rgb(var(--c-bg)); color: rgb(var(--c-text)); }
+.calm .uy-bar { background: rgb(var(--c-surface-2)); }
+.calm .uy-bar i { background: #1f7a4d; }
+.calm .uy-tile { border: 1px solid rgb(var(--c-border)); border-radius: 16px; }
+.calm .uy-hero { animation: uy-soft 0.3s; }
+@keyframes uy-soft { from { opacity: 0; transform: translateY(8px); } }
+.calm .uy-tile.ok, .calm .uy-opt.ok { box-shadow: 0 0 0 4px #1f7a4d; }
+.calm .uy-tile.no, .calm .uy-opt.no { box-shadow: 0 0 0 3px #b8382c; }
+.calm .uy-big { background: #c94a1b; color: #fff; border-radius: 14px; box-shadow: none; }
+.calm .uy-big:active { transform: none; filter: brightness(0.92); }
+.calm .uy-ear { background: #0e3f73; color: #fff; }
+.calm .uy-shelf { padding: 0; background: none; }
+.calm .uy-say { display: block; width: 100%; margin: 0; border: 1px solid rgb(var(--c-border)); border-radius: 16px; }
+.calm .uy-tm { background: rgb(var(--c-surface-2)); }
+.calm .uy-tm i { background: #0e3f73; }
+.calm .uy-art button { border-radius: 14px; box-shadow: none !important; color: #fff; }
+.calm .uy-opt { border: 2px solid rgb(var(--c-border)); border-radius: 14px; background: rgb(var(--c-surface)); color: rgb(var(--c-text)); }
+.calm .uy-ms { border: 1px solid rgb(var(--c-border)); border-radius: 16px 16px 16px 4px; background: rgb(var(--c-surface)); color: rgb(var(--c-text)); }
+.calm .uy-ms.me { border-color: #0e3f73; border-radius: 16px 16px 4px 16px; background: #0e3f73; color: #fff; }
+.uy-place { flex: none; width: calc(100% + 32px); max-width: none; height: 27dvh; margin: 0 -16px; object-fit: cover; object-position: 50% 18%; }

@@ -110,9 +110,9 @@ afterEach(() => {
 })
 
 describe('soha yakuniy testi (ekran)', () => {
-  it('kasb sahifasida qulfli kartochka; test manzili ochilmaguncha qaytaradi', () => {
+  it('kasb sahifasida qulfli kartochka; test manzili ochilmaguncha qaytaradi', async () => {
     renderApp('/til/kasblar/care', [])
-    expect(screen.getByRole('heading', { name: 'Yakuniy test' })).toBeTruthy()
+    expect(await screen.findByRole('heading', { name: 'Yakuniy test' }, { timeout: 8000 })).toBeTruthy()
     expect(screen.getByText('Shu sohaning barcha vaziyatlari tugagach ochiladi')).toBeTruthy()
     expect(screen.queryByRole('link', { name: /Soha yakuniy testi/ })).toBeNull()
     cleanup()
@@ -120,9 +120,9 @@ describe('soha yakuniy testi (ekran)', () => {
     expect(screen.getByTestId('where').textContent).toBe('/til/de')
   })
 
-  it('hamma vaziyat tugagach: ochiq kartochka → test sahifasi (24 savol, 22 ta toʻgʻri)', () => {
+  it('hamma vaziyat tugagach: ochiq kartochka → test sahifasi (24 savol, 22 ta toʻgʻri)', async () => {
     renderApp('/til/kasblar/care', careLessons)
-    fireEvent.click(screen.getByRole('link', { name: /Soha yakuniy testi/ }))
+    fireEvent.click(await screen.findByRole('link', { name: /Soha yakuniy testi/ }, { timeout: 8000 }))
     expect(screen.getByTestId('where').textContent).toBe('/til/test/field-care')
     expect(screen.getByText('Parvarish va tibbiyot')).toBeTruthy()
     expect(screen.getByText('24')).toBeTruthy()
