@@ -40,7 +40,7 @@ describe('Uy quramiz: ekran', () => {
   it('Parvarish: ish joyi rasmi, darajalar, keyingi dars va mavzular', async () => {
     app('/til/kasblar/care')
     expect((await screen.findByRole('link', { name: /^Boshlash/ }, { timeout: 8000 })).getAttribute('href')).toBe('/til/dars/care-parvarish-l1')
-    expect(document.querySelector('img')!.getAttribute('src')).toBe('content/de/scene/care/xona.webp')
+    expect(document.querySelector('img')!.getAttribute('src')).toBe('content/de/scene/care/parda.webp')
     expect(screen.getAllByRole('link').filter((a) => a.getAttribute('href')?.startsWith('/til/modul/care-'))).toHaveLength(18)
   })
 

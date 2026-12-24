@@ -28,7 +28,7 @@ export default function PhotoFieldPage({ field }: { field: Direction }) {
   const done = modules.filter((m) => isDone(m.id)).length
   const levels = [...new Set(modules.map((m) => m.level))]
   const info = scopeInfo(fieldScope(field, course.id), field, course)
-  const cover = photoOf((now ?? modules[modules.length - 1])?.id ?? '')
+  const cover = photoOf(next?.id ?? modules[modules.length - 1]?.id ?? '')
   return (
     <div className="-mx-4 -mt-[max(1rem,env(safe-area-inset-top))]">
       <div className="relative h-[min(46dvh,400px)] bg-surface-2">

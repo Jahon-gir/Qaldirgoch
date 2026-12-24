@@ -484,7 +484,7 @@ export default function PlayLesson({ lesson }: { lesson: Lesson }) {
   const fx = useFeedback()
   const voice = useVoice()
   const field = playField(lesson.id) ?? UY_FIELD
-  const photo = photoOf(lesson.moduleId)
+  const photo = photoOf(lesson.id)
   const leave = useBackToModule(paths.profession(field as Direction))
   useHistoryAnchor(paths.profession(field as Direction), FROM_MODULE)
   const exercises = course.exercisesOf(lesson.id)
