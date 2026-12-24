@@ -20,10 +20,20 @@ const PHOTOS: Record<string, Record<string, string | readonly string[]>> = {
     oshxona: ['piyoz', 'osh', 'piyoz'], gigiyena: 'qol', masalliq: 'mahsulot', idish: 'idish', allergen: 'allergen', 'jamoa-rejasi': 'yigilish',
     xizmat: 'menyu', buyurtma: 'buyurtma', bar: 'bar', shikoyat: 'shikoyat', bufet: ['bufet', 'bufet', 'toy'],
     mehmonxona: 'kalit', qabulxona: 'karta', 'xona-tozalash': 'xona'
+  },
+  retail: {
+    kassa: 'kassa', javon: ['javon', 'shisha', 'javon'], qabul: 'qabul', bolimlar: 'bolim', non: 'non', kiyim: 'kiyim', tolov: 'tolov',
+    mijoz: 'almashtirish', inventarizatsiya: 'inventar', 'ochish-yopish': 'ochish', xavfsizlik: 'xavfsizlik', reklamatsiya: 'choynak',
+    'mijoz-maslahat': 'maslahat', 'shikoyat-hal': ['fen', 'batareya', 'fen']
   }
 }
 /** Suhbatdosh yuzi (faqat rasmdagi odamning oʻzi boʻlgan rol); qolganlar — bosh harf. */
-const FACES: Record<string, Record<string, string>> = { care: { Hamshira: 'yuz' }, technical: { Usta: 'yuz' }, hospitality: { Oshpaz: 'yuz', 'Bosh oshpaz': 'yuz' } }
+const FACES: Record<string, Record<string, string>> = {
+  care: { Hamshira: 'yuz' },
+  technical: { Usta: 'yuz' },
+  hospitality: { Oshpaz: 'yuz', 'Bosh oshpaz': 'yuz' },
+  retail: { 'Doʻkon mudiri': 'yuz-mudir', Hamkasb: 'yuz-hamkasb' }
+}
 
 const base = (field: string, name: string) => `content/de/scene/${field}/${name}.webp`
 export const isPhotoField = (field: string) => field in PHOTOS
