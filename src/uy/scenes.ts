@@ -15,10 +15,15 @@ const PHOTOS: Record<string, Record<string, string | readonly string[]>> = {
     asboblar: 'furgon', olchov: 'olcham', qurilish: 'gisht', yogoch: 'yogoch', tom: 'tom', chizma: 'chizma',
     elektr: 'shkaf', santexnika: 'quvur', isitish: 'qozon', 'elektr-montaj': 'rozetka', 'boyoq-plitka': ['boyoq', 'plitka', 'boyoq'],
     'mijoz-uyi': 'eshik', 'ish-hisoboti': 'hisobot', 'mijoz-maslahat': ['hammom', 'hammom', 'uy']
+  },
+  hospitality: {
+    oshxona: ['piyoz', 'osh', 'piyoz'], gigiyena: 'qol', masalliq: 'mahsulot', idish: 'idish', allergen: 'allergen', 'jamoa-rejasi': 'yigilish',
+    xizmat: 'menyu', buyurtma: 'buyurtma', bar: 'bar', shikoyat: 'shikoyat', bufet: ['bufet', 'bufet', 'toy'],
+    mehmonxona: 'kalit', qabulxona: 'karta', 'xona-tozalash': 'xona'
   }
 }
 /** Suhbatdosh yuzi (faqat rasmdagi odamning oʻzi boʻlgan rol); qolganlar — bosh harf. */
-const FACES: Record<string, Record<string, string>> = { care: { Hamshira: 'yuz' }, technical: { Usta: 'yuz' } }
+const FACES: Record<string, Record<string, string>> = { care: { Hamshira: 'yuz' }, technical: { Usta: 'yuz' }, hospitality: { Oshpaz: 'yuz', 'Bosh oshpaz': 'yuz' } }
 
 const base = (field: string, name: string) => `content/de/scene/${field}/${name}.webp`
 export const isPhotoField = (field: string) => field in PHOTOS
