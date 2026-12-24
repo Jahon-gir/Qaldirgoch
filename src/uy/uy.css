@@ -21,6 +21,7 @@
 .uy-g4 { flex: 1; min-height: 0; display: grid; grid-template: 1fr 1fr / 1fr 1fr; gap: 12px; }
 .uy-shelf { flex: 1; min-height: 0; display: grid; grid-template: 1fr 1fr / repeat(3, 1fr); gap: 10px; padding: 10px; border-radius: 20px; background: #7d4320; }
 .uy-shelf .uy-tile { border-radius: 14px; }
+.uy-shelf .uy-tile span { padding-inline: 2px; }
 .uy-ear { align-self: center; flex: none; width: 78px; height: 78px; border-radius: 50%; background: #fff; color: #0e3f73; display: grid; place-items: center; animation: uy-pu 0.5s ease 2; }
 @keyframes uy-pu { 50% { transform: scale(1.12); } }
 .uy-say { margin-bottom: 26px; padding: 12px 15px; border-radius: 20px 20px 20px 4px; background: #fff; color: #0b2a4a; font-size: 18px; font-weight: 600; line-height: 1.25; text-align: left; }

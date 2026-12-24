@@ -45,6 +45,11 @@ const PHOTOS: Record<string, Record<string, string | readonly string[]>> = {
     sex: 'tasma', novvoy: ['xamir', 'pech', 'xamir'], qadoq: 'pishloq', xavfsizlik: 'quloqchin', gigiyena: 'qol', sut: 'sut', gosht: 'gosht',
     liniya: 'pult', muzlatish: ['muzxona', 'choy', 'muzxona'], labor: 'labor', tozalash: 'kopik', qabul: 'un', 'sifat-nazorat': 'yogurt',
     'smena-topshirish': 'daftar'
+  },
+  cleaning: {
+    bino: ['zina', 'gilam', 'zina'], vositalar: 'vosita', ofis: 'ofis', kir: 'kir', sanitar: 'rakovina', kasalxona: 'kasalxona',
+    mashinalar: 'mashina', 'ish-tartibi': 'kalit', deraza: ['deraza', 'narvon', 'deraza'], mehmonxona: 'xona', chiqindi: 'chiqindi',
+    qurilish: 'changyutish', 'mijoz-shikoyat': 'shikoyat', 'ish-hisoboti': 'bayonnoma'
   }
 }
 /** Suhbatdosh yuzi (faqat rasmdagi odamning oʻzi boʻlgan rol); qolganlar — bosh harf. */
@@ -56,7 +61,8 @@ const FACES: Record<string, Record<string, string>> = {
   logistics: { 'Ombor boshligʻi': 'yuz-boshliq', Dispetcher: 'yuz-dispetcher' },
   metal: { Usta: 'yuz-usta' },
   agriculture: { Fermer: 'yuz-fermer', Brigadir: 'yuz-fermer', 'Bogʻbon': 'yuz-fermer', Usta: 'yuz-fermer' },
-  food: { 'Smena boshligʻi': 'yuz-boshliq' }
+  food: { 'Smena boshligʻi': 'yuz-boshliq' },
+  cleaning: { Brigadir: 'yuz-brigadir', 'Bino xizmatchisi': 'yuz-xizmatchi' }
 }
 
 const base = (field: string, name: string) => `content/de/scene/${field}/${name}.webp`
