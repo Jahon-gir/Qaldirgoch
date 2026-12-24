@@ -52,9 +52,9 @@ describe('kasbiy soʻz kartasi', () => {
     expect(screen.getByText('Xavfsizlik soʻzi')).toBeTruthy()
   })
 
-  it('otda koʻplik shakli chiqadi, oddiy soʻzda xavfsizlik belgisi yoʻq', () => {
+  it('otda koʻplik shakli chiqadi, oddiy soʻzda xavfsizlik belgisi yoʻq', async () => {
     renderApp('/til/dars/technical-asboblar-l1')
-    expect(screen.getByRole('heading', { name: 'der Hammer' })).toBeTruthy()
+    expect(await screen.findByRole('heading', { name: 'der Hammer' }, { timeout: 8000 })).toBeTruthy()
     expect(screen.getByText('die Hämmer')).toBeTruthy()
     expect(screen.queryByText('Xavfsizlik soʻzi')).toBeNull()
   })

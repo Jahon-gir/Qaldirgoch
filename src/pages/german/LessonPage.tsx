@@ -20,7 +20,12 @@ import { useWords } from '../../german/WordsProvider'
 import { useCourse, useCoursePaths } from '../../lang/CourseContext'
 import { FROM_MODULE, useBackToModule, useHistoryAnchor } from '../../lib/useHistoryAnchor'
 import { coursePaths } from '../../lang/paths'
+import { isUyLesson } from '../../uy/plan'
+import { lazyPage } from '../lazyPage'
 import { HangulText } from '../../components/korean/HangulText'
+
+/** Qurilish sohasi darslari oʻyin koʻrinishida ("Uy quramiz", 0.36.0). */
+const PlayLesson = lazyPage(() => import('../../uy/PlayLesson'))
 
 function ResultView({ lesson, summary }: { lesson: Lesson; summary: ReturnType<typeof summarize> }) {
   const { lang, t } = useI18n()
@@ -184,5 +189,6 @@ export default function LessonPage() {
   const course = useCourse()
   const lesson = course.lessonById(lessonId)
   if (!lesson || course.exercisesOf(lessonId).length === 0) return <Navigate to={coursePaths(course.id).home} replace />
+  if (isUyLesson(lesson.id, course.id)) return <PlayLesson key={lesson.id} lesson={lesson} />
   return <LessonRunner key={lesson.id} lesson={lesson} />
 }
