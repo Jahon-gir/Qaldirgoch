@@ -54,6 +54,8 @@
 .uy-big:active { transform: none; filter: brightness(0.92); }
 .uy-ear { background: #0e3f73; color: #fff; }
 .uy-shelf { padding: 0; background: none; }
+/* Toʻrtta rasm boʻlsa — 2x2, yakka katak qolmaydi */
+.uy-shelf:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); }
 .uy-say { display: block; width: 100%; margin: 0; border: 1px solid rgb(var(--c-border)); border-radius: 16px; }
 .uy-tm { background: rgb(var(--c-surface-2)); }
 .uy-tm i { background: #0e3f73; }
