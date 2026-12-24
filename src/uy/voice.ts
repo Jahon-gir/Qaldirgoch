@@ -2,11 +2,11 @@ import { useCallback, useEffect } from 'react'
 import { useSpeech } from '../german/useSpeech'
 
 /**
- * Oldindan yozilgan nemischa ovoz (public/content/de/audio/technical/*.mp3; Piper "thorsten", CC0).
+ * Oldindan yozilgan nemischa ovoz (public/content/de/audio/<soha>/*.mp3; Piper "thorsten" va "kerstin", CC0).
  * Bitta Audio elementi: birinchi bosishda "ochiladi" va keyin avtomatik oʻqiy oladi (Safari). Fayl boʻlmasa yoki
  * internet yoʻq boʻlsa — telefonning oʻz ovozi. Blob orqali: service worker keshidan ham ishlaydi (Range soʻrovsiz).
  */
-const url = (key: string) => `content/de/audio/technical/${key}.mp3`
+const url = (key: string) => `content/de/audio/${key}.mp3`
 const cache = new Map<string, Promise<string>>()
 let el: HTMLAudioElement | null = null
 let turn = 0

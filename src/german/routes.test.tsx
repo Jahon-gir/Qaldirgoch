@@ -171,14 +171,14 @@ describe('marshrut: Bosh → Til → modul → dars → natija → modulga qayti
     expect(screen.getByRole('heading', { name: 'Nemis tili' })).toBeTruthy()
   })
 
-  it('kasblar: roʻyxat → kasb modullari; tanlangan kasb profilga yoziladi', () => {
+  it('kasblar: roʻyxat → kasb modullari; tanlangan kasb profilga yoziladi', async () => {
     renderApp('/til/de')
     fireEvent.click(screen.getByRole('link', { name: 'Kasblar' }))
     expect(screen.getByRole('heading', { name: 'Kasbingizni tanlang' })).toBeTruthy()
     expect(screen.getByText('Sizniki')).toBeTruthy() // payvandchi → technical
     expect(screen.getByRole('link', { name: /Texnik kasblar/ })).toBeTruthy()
     fireEvent.click(screen.getByRole('link', { name: /Parvarish va tibbiyot/ }))
-    expect(screen.getByRole('heading', { name: 'Parvarish va tibbiyot' })).toBeTruthy()
+    expect(await screen.findByRole('heading', { name: 'Parvarish va tibbiyot' }, { timeout: 8000 })).toBeTruthy()
     expect(JSON.parse(localStorage.getItem('qaldirgoch.profile')!).germanDirection).toBe('care')
     cleanup()
     renderApp('/til/kasblar/general') // umumiy — kasb emas: roʻyxatga qaytadi

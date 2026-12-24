@@ -3,19 +3,21 @@ import { describe, expect, it, vi } from 'vitest'
 vi.unmock('../content/german/packs')
 import { DE_COURSE as C } from '../lang/de'
 import { houseSvg, STAGE_COUNT, STAGES } from './house'
-import { articleOf, builtCount, dialogKey, isLearner, isUyLesson, nextUyLesson, planLesson, uyModuleId } from './plan'
+import { faceOf, photoOf } from './scenes'
+import { articleOf, builtCount, dialogKey, fieldModules, isLearner, isUyLesson, nextOf, nextUyLesson, planLesson, uyModuleId } from './plan'
 
 const mods = C.modules.filter((m) => m.direction === 'technical' && m.id !== 'a1-m3')
 const lessons = C.lessons.filter((l) => isUyLesson(l.id, 'de'))
 const plans = lessons.map((l) => ({ l, ex: C.exercisesOf(l.id), steps: planLesson(l.id, l.moduleId, C.exercisesOf(l.id), C) }))
-const files = new Set(Object.keys(import.meta.glob('../../public/content/de/audio/technical/*.mp3')).map((f) => f.split('/').pop()))
+const files = new Set(Object.keys(import.meta.glob('../../public/content/de/audio/*/*.mp3')).map((f) => f.split('/audio/')[1]))
 const audio = (k: string) => files.has(`${k}.mp3`)
 
 describe('Uy quramiz: reja', () => {
   it('uyning har qismi — bitta mavzu, hammasi bor', () => {
     expect(STAGE_COUNT).toBe(14)
     expect([...STAGES].map(uyModuleId).sort()).toEqual(mods.map((m) => m.id).sort())
-    expect(lessons).toHaveLength(42)
+    expect(lessons.filter((l) => l.id.startsWith('technical-'))).toHaveLength(42)
+    expect(lessons.filter((l) => l.id.startsWith('care-'))).toHaveLength(54)
   })
   it('har darsda barcha soʻzlar tanishtiriladi, boʻshliq va suhbat mashqlari saqlanadi', () => {
     for (const { l, ex, steps } of plans) {
@@ -23,7 +25,7 @@ describe('Uy quramiz: reja', () => {
       expect(steps.filter((s) => s.k === 'meet'), l.id).toHaveLength(n('word'))
       expect(steps.filter((s) => s.k === 'gap'), l.id).toHaveLength(n('choice'))
       expect(steps.filter((s) => s.k === 'chat'), l.id).toHaveLength(n('dialog'))
-      for (const s of steps) if (s.k === 'meet') expect(C.wordIdsOfLesson(l.id)).toContain(`technical-${s.w.key}`)
+      for (const s of steps) if (s.k === 'meet') expect(C.wordIdsOfLesson(l.id)).toContain(s.w.key.replace('/', '-'))
     }
   })
   it('eshitish: 4 xil variant, toʻgʻrisi ichida; rasm yoki tarjima bir xil emas', () => {
@@ -74,6 +76,16 @@ describe('Uy quramiz: reja', () => {
     expect(builtCount(first, C.lessons)).toBe(1)
     expect(nextUyLesson(first, C.lessons)?.id).toBe('technical-olchov-l1')
     expect(nextUyLesson(() => true, C.lessons)).toBeNull()
+  })
+  it('realistik soha: har mavzuga ish joyi rasmi (katta va kichik fayl), tartib A1 → B1', () => {
+    const scenes = new Set(Object.keys(import.meta.glob('../../public/content/de/scene/*/*.webp')).map((f) => f.replace('../../public/', '')))
+    const care = fieldModules('care', C.modules)
+    expect(care).toHaveLength(18)
+    for (const m of care) for (const small of [false, true]) expect(scenes.has(photoOf(m.id, small)!), m.id).toBe(true)
+    expect(scenes.has(faceOf('care', 'Hamshira')!)).toBe(true)
+    expect(care.map((m) => m.level)).toEqual([...care.map((m) => m.level)].sort())
+    expect(photoOf('technical-asboblar')).toBeNull()
+    expect(nextOf(care.map((m) => m.id), () => false, C.lessons)?.id).toBe('care-parvarish-l1')
   })
   it('sahna: qismlar soni boʻyicha', () => {
     const visible = (n: number) => (houseSvg(n).match(/uy-pt "|uy-pt  "/g) ?? []).length

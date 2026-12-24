@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { IconVolume, IconX } from '@tabler/icons-react'
 import { ConfirmExit } from '../components/german/ConfirmExit'
-import type { ChoiceExercise, DialogLine, L3, Lesson } from '../content/german'
+import type { ChoiceExercise, DialogLine, Direction, L3, Lesson } from '../content/german'
 import { useLessons } from '../german/LessonsProvider'
 import { seededShuffle, summarize, type Outcome } from '../german/logic'
 import { useWords } from '../german/WordsProvider'
@@ -12,12 +12,14 @@ import { FROM_MODULE, useBackToModule, useHistoryAnchor } from '../lib/useHistor
 import { useFeedback } from '../ui/useFeedback'
 import { houseSvg, STAGES } from './house'
 import { partName } from './HousePage'
-import { articleOf, builtCount, isLearner, nextUyLesson, planLesson, UY_FIELD, type Step, type Word } from './plan'
+import { articleOf, audioKeyOf, builtCount, fieldModules, isLearner, nextOf, nextUyLesson, planLesson, playField, UY_FIELD, type Step, type Word } from './plan'
+import { faceOf, photoOf } from './scenes'
 import { preloadVoice, useVoice } from './voice'
 import './uy.css'
 
 type Mark = (ok: boolean, key: string, de: string, tr: L3) => void
-type StepProps = { voice: (key: string, text: string) => void; mark: Mark; next: () => void }
+/** photo — realistik soha: mavzu boʻladigan ish joyi rasmi (sokin koʻrinish); null — qurilish. */
+type StepProps = { photo: string | null; field: string; voice: (key: string, text: string) => void; mark: Mark; next: () => void }
 
 const COLORS: Record<Step['k'], string> = { meet: '#b8431a', hear: '#0e3f73', order: '#1f6246', article: '#17324f', gap: '#5b3a8c', chat: '#1f628f' }
 
@@ -135,7 +137,7 @@ function Boss({ client = false }: { client?: boolean }) {
   )
 }
 
-function Order({ rounds, shelf, voice, mark, next }: { rounds: Word[]; shelf: Word[] } & StepProps) {
+function Order({ rounds, shelf, photo, voice, mark, next }: { rounds: Word[]; shelf: Word[] } & StepProps) {
   const { lang, t } = useI18n()
   const later = useLater()
   const [i, setI] = useState(0)
@@ -169,17 +171,20 @@ function Order({ rounds, shelf, voice, mark, next }: { rounds: Word[]; shelf: Wo
   }
   return (
     <>
-      <div className="uy-boss">
-        <div ref={boss}>
-          <Boss />
-        </div>
+      <div className={photo ? '' : 'uy-boss'}>
+        {!photo && (
+          <div ref={boss}>
+            <Boss />
+          </div>
+        )}
         <button type="button" className="uy-say" lang="de" onClick={() => voice(`${w.key}-x`, w.example!.term)}>
+          {photo && <IconVolume size={22} className="mr-2 inline-block align-[-4px]" aria-hidden />}
           {w.example!.term}
           {solved && <small lang={lang}>{w.example!.tr[lang]}</small>}
         </button>
       </div>
       <p className="uy-tip" aria-live="polite">
-        {solved ? t('uy.right') : t('uy.about')}
+        {solved ? t('uy.right') : t(photo ? 'foto.about' : 'uy.about')}
       </p>
       <div className="uy-shelf">
         {shelf.map((o) => (
@@ -297,7 +302,20 @@ function Gap({ ex, mark, next }: { ex: ChoiceExercise } & StepProps) {
   )
 }
 
-function Chat({ step, voice, mark, next }: { step: Extract<Step, { k: 'chat' }> } & StepProps) {
+/** Suhbatdosh: rasmdagi odam yoki rolning bosh harfi. */
+function Face({ field, line }: { field: string; line: DialogLine }) {
+  const { lang } = useI18n()
+  const src = faceOf(field, line.speaker.uz)
+  return src ? (
+    <img src={src} alt="" className="h-10 w-10 shrink-0 rounded-full" />
+  ) : (
+    <span aria-hidden className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#0e3f73] text-base font-semibold text-white">
+      {line.speaker[lang][0]}
+    </span>
+  )
+}
+
+function Chat({ step, photo, field, voice, mark, next }: { step: Extract<Step, { k: 'chat' }> } & StepProps) {
   const { lang, t } = useI18n()
   const later = useLater()
   const { lines } = step.d
@@ -324,12 +342,16 @@ function Chat({ step, voice, mark, next }: { step: Extract<Step, { k: 'chat' }> 
   const client = lines[0].speaker.uz !== 'Usta'
   return (
     <>
+      {photo ? (
+        <img src={photo} alt="" className="uy-place" />
+      ) : (
       <div className="flex items-center justify-center gap-3">
         <span className="h-14 w-14 overflow-hidden rounded-full bg-white/25">
           <Boss client={client && /mijoz|egasi/i.test(lines[0].speaker.uz)} />
         </span>
         <h2 className="!text-xl">{lines[0].speaker[lang]}</h2>
       </div>
+      )}
       <div className="uy-chat" ref={box}>
         {lines.slice(0, n).map((l, i) =>
           isLearner(l) ? (
@@ -338,10 +360,13 @@ function Chat({ step, voice, mark, next }: { step: Extract<Step, { k: 'chat' }> 
               <small lang={lang}>{l.tr[lang]}</small>
             </div>
           ) : (
-            <button key={i} type="button" className="uy-ms" lang="de" onClick={() => voice(`${step.key}-${i + 1}`, l.text)}>
-              {l.text}
-              <small lang={lang}>{l.tr[lang]}</small>
-            </button>
+            <div key={i} className="flex items-end gap-2">
+              {photo && <Face field={field} line={l} />}
+              <button type="button" className="uy-ms" lang="de" onClick={() => voice(`${step.key}-${i + 1}`, l.text)}>
+                {l.text}
+                <small lang={lang}>{photo ? `${l.speaker[lang]}: ${l.tr[lang]}` : l.tr[lang]}</small>
+              </button>
+            </div>
           )
         )}
       </div>
@@ -373,7 +398,7 @@ function Chat({ step, voice, mark, next }: { step: Extract<Step, { k: 'chat' }> 
 
 const CONFETTI = ['#EE6A3A', '#FFC93C', '#0E3F73', '#ffffff', '#2f9a5b']
 
-function Finish({ lesson, summary, built, isNew, seconds, voice }: { lesson: Lesson; summary: ReturnType<typeof summarize>; built: number; isNew: boolean; seconds: number; voice: StepProps['voice'] }) {
+function Finish({ lesson, photo, field, summary, built, isNew, seconds, voice }: { lesson: Lesson; photo: string | null; field: string; summary: ReturnType<typeof summarize>; built: number; isNew: boolean; seconds: number; voice: StepProps['voice'] }) {
   const { lang, t } = useI18n()
   const nav = useNavigate()
   const loc = useLocation()
@@ -381,23 +406,23 @@ function Finish({ lesson, summary, built, isNew, seconds, voice }: { lesson: Les
   const paths = useCoursePaths()
   const { results } = useLessons()
   const { progress } = useWords()
-  const leave = useBackToModule(paths.profession(UY_FIELD))
+  const leave = useBackToModule(paths.profession(field as Direction))
   const has = (id: string) => id === lesson.id || id in results
-  const next = nextUyLesson(has, course.lessons)
+  const next = photo ? nextOf(fieldModules(field, course.modules).map((m) => m.id), has, course.lessons) : nextUyLesson(has, course.lessons)
   const left = course.lessons.filter((l) => l.moduleId === lesson.moduleId && !has(l.id)).length
   const confetti = useMemo(() => (isNew ? Array.from({ length: 30 }, (_, i) => ({ left: `${(i * 37) % 100}%`, background: CONFETTI[i % 5], animationDelay: `${(i % 9) / 10}s` })) : []), [isNew])
   const percent = summary.total ? Math.round((summary.score / summary.total) * 100) : 100
   return (
     <div className="uy-les !p-0" style={{ background: '#8ccbf2' }}>
       <div className="uy-scene relative min-h-0 flex-1">
-        <div className="h-full" dangerouslySetInnerHTML={{ __html: houseSvg(built, isNew ? built : 0, t('uy.sceneLabel', { n: built, total: STAGES.length })) }} />
+        {photo ? <img src={photo} alt="" className="h-full w-full object-cover object-[50%_20%]" /> : <div className="h-full" dangerouslySetInnerHTML={{ __html: houseSvg(built, isNew ? built : 0, t('uy.sceneLabel', { n: built, total: STAGES.length })) }} />}
         {confetti.map((s, i) => (
           <i key={i} className="uy-cf" style={s} aria-hidden />
         ))}
       </div>
       <div className="relative -mt-5 max-h-[62dvh] overflow-y-auto rounded-t-[26px] bg-surface px-4 pb-[max(1rem,env(safe-area-inset-bottom))] pt-5 text-center text-ink">
-        <h1 className="text-2xl font-semibold leading-tight">{isNew ? t(partName(built)) : t('german.done')}</h1>
-        <p className="mt-1 text-base text-ink-2">{isNew ? t('uy.partAdded') : left > 0 ? t('uy.left', { n: left }) : course.moduleById(lesson.moduleId)?.title[lang]}</p>
+        <h1 className="text-2xl font-semibold leading-tight">{photo ? (left > 0 ? t('german.done') : t('foto.topicDone')) : isNew ? t(partName(built)) : t('german.done')}</h1>
+        <p className="mt-1 text-base text-ink-2">{photo ? course.moduleById(lesson.moduleId)?.title[lang] : isNew ? t('uy.partAdded') : left > 0 ? t('uy.left', { n: left }) : course.moduleById(lesson.moduleId)?.title[lang]}</p>
         {progress.met && <p role="status" className="mx-auto mt-2 w-fit rounded-full bg-success-soft px-3 py-1 text-base font-semibold text-success-text">{t('german.goal.done')}</p>}
         <dl className="my-4 grid grid-cols-3">
           {[
@@ -424,7 +449,7 @@ function Finish({ lesson, summary, built, isNew, seconds, voice }: { lesson: Les
                       <span className="block text-base text-ink-2">{m.tr[lang]}</span>
                     </span>
                     {w && (
-                      <button type="button" aria-label={t('german.listenWord', { de: m.de })} onClick={() => voice(w.id.slice(UY_FIELD.length + 1) + (m.key.endsWith(':x') ? '-x' : ''), m.de)} className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-trust-soft text-trust-text">
+                      <button type="button" aria-label={t('german.listenWord', { de: m.de })} onClick={() => voice(audioKeyOf(w.id) + (m.key.endsWith(':x') ? '-x' : ''), m.de)} className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-trust-soft text-trust-text">
                         <IconVolume size={22} aria-hidden />
                       </button>
                     )}
@@ -441,7 +466,7 @@ function Finish({ lesson, summary, built, isNew, seconds, voice }: { lesson: Les
             </button>
           )}
           <button type="button" className="min-h-[48px] w-full text-base font-semibold text-trust-text" onClick={leave}>
-            {t('uy.home')}
+            {t(photo ? 'foto.home' : 'uy.home')}
           </button>
         </div>
       </div>
@@ -458,8 +483,10 @@ export default function PlayLesson({ lesson }: { lesson: Lesson }) {
   const { learn, addDone } = useWords()
   const fx = useFeedback()
   const voice = useVoice()
-  const leave = useBackToModule(paths.profession(UY_FIELD))
-  useHistoryAnchor(paths.profession(UY_FIELD), FROM_MODULE)
+  const field = playField(lesson.id) ?? UY_FIELD
+  const photo = photoOf(lesson.moduleId)
+  const leave = useBackToModule(paths.profession(field as Direction))
+  useHistoryAnchor(paths.profession(field as Direction), FROM_MODULE)
   const exercises = course.exercisesOf(lesson.id)
   const steps = useMemo(() => planLesson(lesson.id, lesson.moduleId, exercises, course), [lesson.id])
   const [i, setI] = useState(0)
@@ -506,10 +533,10 @@ export default function PlayLesson({ lesson }: { lesson: Lesson }) {
     addDone()
     setEnd({ summary, built, isNew: built > before, seconds: Math.round((Date.now() - started.current) / 1000) })
   }
-  if (end) return <Finish lesson={lesson} voice={voice} {...end} />
-  const p: StepProps = { voice, mark, next }
+  if (end) return <Finish lesson={lesson} photo={photo} field={field} voice={voice} {...end} />
+  const p: StepProps = { photo, field, voice, mark, next }
   return (
-    <div className="uy-les" style={{ backgroundColor: COLORS[step.k] }}>
+    <div className={`uy-les ${photo ? 'calm' : ''}`} style={photo ? undefined : { backgroundColor: COLORS[step.k] }}>
       <header className="flex items-center gap-2 pb-1">
         <button type="button" onClick={() => setExit(true)} aria-label={t('german.exit')} className="-ml-2 flex h-11 w-11 shrink-0 items-center justify-center rounded-full">
           <IconX size={26} aria-hidden />

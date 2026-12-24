@@ -37,6 +37,13 @@ describe('Uy quramiz: ekran', () => {
     expect(screen.getAllByRole('link', { name: /^Tom ishlari, / })).toHaveLength(3)
   })
 
+  it('Parvarish: ish joyi rasmi, darajalar, keyingi dars va mavzular', async () => {
+    app('/til/kasblar/care')
+    expect((await screen.findByRole('link', { name: /^Boshlash/ }, { timeout: 8000 })).getAttribute('href')).toBe('/til/dars/care-parvarish-l1')
+    expect(document.querySelector('img')!.getAttribute('src')).toBe('content/de/scene/care/xona.webp')
+    expect(screen.getAllByRole('link').filter((a) => a.getAttribute('href')?.startsWith('/til/modul/care-'))).toHaveLength(18)
+  })
+
   it('dars oxirigacha oʻynaladi: natija, takrorlash qutisi saqlanadi; mavzu tugasa uyga qism qoʻshiladi', async () => {
     const id = 'technical-asboblar-l3'
     const done = (x: string) => ({ lessonId: x, score: 1, total: 1, completedAt: '2026-12-01T00:00:00.000Z' })
