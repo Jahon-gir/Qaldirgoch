@@ -144,20 +144,20 @@ body {
 
 /* VAQTINCHALIK (taqdimot): keng ekranda ilova telefon ramkasi ichida chiqadi. Olib tashlash: shu blokni oʻchirish.
    transform — position:fixed (dialog, oyna) elementlar ham ramka ichida qoladi. */
-@media (min-width: 768px) and (min-height: 640px) {
+@media (min-width: 768px) and (min-height: 480px), (min-width: 768px) and (min-height: 320px) and (hover: hover) and (pointer: fine) {
   html, body { background: #d9d6cf; }
-  body { display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  body { height: 100vh; display: flex; align-items: center; justify-content: center; overflow: hidden; }
   #root {
     @apply bg-bg;
     flex: none;
     box-sizing: content-box;
     width: 390px;
-    height: min(844px, calc(100vh - 56px));
+    height: 844px;
     border: 10px solid #1c1c1e;
     border-radius: 46px;
     overflow-x: hidden;
     overflow-y: auto;
-    transform: translateZ(0);
+    transform: scale(var(--frame-k, 1)); /* PhoneRoot hisoblaydi */
     scrollbar-width: none;
   }
   #root::-webkit-scrollbar { display: none; }

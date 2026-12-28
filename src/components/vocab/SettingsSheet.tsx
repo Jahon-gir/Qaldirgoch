@@ -43,7 +43,8 @@ export function SettingsSheet({ mode, hasNouns = true, canWrite = true, canListe
     onPick(m) // saqlanadi va ekran darhol shu usulga oʻtadi
     if (!still) {
       const r = e.currentTarget.getBoundingClientRect()
-      setRipple({ mode: m, x: e.clientX - r.left, y: e.clientY - r.top, size: Math.max(r.width, r.height) * 2.4, n: Date.now() })
+      const k = r.width / e.currentTarget.offsetWidth || 1 // telefon ramkasi masshtabi
+      setRipple({ mode: m, x: (e.clientX - r.left) / k, y: (e.clientY - r.top) / k, size: Math.max(r.width, r.height) * 2.4, n: Date.now() })
     }
     close(PICK_DELAY_MS)
   }
